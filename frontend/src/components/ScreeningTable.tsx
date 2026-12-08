@@ -40,7 +40,7 @@ export function ScreeningTable({ items, showPatient = true }: { items: Screening
             <td className="md:px-5 md:py-3 col-span-2 md:col-auto whitespace-nowrap">
               <Link to={`/app/screenings/${s.id}`} onClick={(e) => e.stopPropagation()} className="font-semibold hover:underline underline-offset-2">{fmtDate(s.created_at)}</Link>
             </td>
-            {showPatient && <td className="md:px-3 md:py-3 text-ink-2">{s.patient_ref ?? 'Unlinked'}</td>}
+            {showPatient && <td className="md:px-3 md:py-3 text-ink-2 whitespace-nowrap">{s.patient_ref ?? 'Unlinked'}</td>}
             <td className="md:px-3 md:py-3">
               <span className="md:hidden text-micro text-ink-3 mr-1">R</span>{eyeCell(s, 'right')}
               {unknown(s).length > 0 && <span className="ml-1 inline-flex gap-1">{unknown(s).map((e) => <GradeChip key={e.image_id} grade={eyeGrade(e)} size="sm" />)}</span>}

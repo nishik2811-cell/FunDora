@@ -73,7 +73,7 @@ export default function Dashboard() {
         </dl>
       )}
 
-      <div className="grid xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-6 items-start">
+      <div className="grid 2xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-6 items-start">
         <div className="space-y-6">
           <Sheet>
             <SheetHeader title="Waiting for review" aside={<Link to="/app/review" className="text-small text-accent-ink hover:underline">Open queue</Link>} />
