@@ -43,7 +43,7 @@ PYTHONPATH=. .venv/bin/python -m pytest tests app/copilot -q
 
 Core tests cover hashing, input limits, metadata removal, probabilities, real SQL persistence, PDF generation, immutable predictions, approval, retries, ungradable branching, checkpoint restart and migrations. Test-only inference fixtures are clearly isolated under `tests/`; the runtime has no prediction stub.
 
-Normal pytest can hang in the upstream Starlette/AnyIO TestClient portal in the Codex sandbox, reproduced with an empty app. The optional sandbox runner below resolves that wakeup stall and has executed the full backend/Copilot suite locally. Browser checks remain separate; use isolated fixtures rather than the demo database.
+Normal pytest can hang in the upstream Starlette/AnyIO TestClient portal in some sandboxed environments, reproduced with an empty app. The optional sandbox runner below resolves that wakeup stall and has executed the full backend/Copilot suite locally. Browser checks remain separate; use isolated fixtures rather than the demo database.
 
 ## Container deployment
 
@@ -55,7 +55,7 @@ docker compose up --build -d
 docker compose exec fundora python -m app.cli YOUR_USERNAME --name "Your Name" --role reviewer
 ```
 
-Open `http://localhost:8000`. The compose binding is loopback only. Container builds require network access to fetch dependencies; no Docker binary is installed in the current Codex environment, so build/run remains unverified.
+Open `http://localhost:8000`. The compose binding is loopback only. Container builds require network access to fetch dependencies; container build/run has not been verified.
 
 Ollama on the host must be reachable from the container at `host.docker.internal:11434`. A service bound exclusively to host loopback may not be reachable through the bridge. Configure a restricted host interface/firewall or keep the Copilot disabled; do not expose an unauthenticated Ollama service publicly. Native development can use `http://127.0.0.1:11434` directly.
 

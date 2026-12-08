@@ -32,7 +32,7 @@ from preprocess import INPUT_SIZE, MEAN, PREPROCESS_VERSION, STD, crop_square, g
 ROOT = Path(__file__).parent
 GRADES = ["no_dr", "mild", "moderate", "severe_pdr"]
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
-if not os.environ.get("OMP_NUM_THREADS"):  # respect an explicit thread limit (Codex's sandbox), else use the cores
+if not os.environ.get("OMP_NUM_THREADS"):  # respect an explicit thread limit, else use the cores
     torch.set_num_threads(min(16, os.cpu_count() or 1))
 
 

@@ -128,4 +128,4 @@ docker compose up --build -d
 docker compose exec fundora python -m app.cli YOUR_USERNAME --name "Your Name" --role reviewer
 ```
 
-Open `http://localhost:8000`. See [docs/backend.md](docs/backend.md) for local Ollama connectivity, HTTPS configuration and backup instructions. Docker is not installed in Codex's current environment, so container build/run has not been verified. The native application remains the tested demonstration path.
+Open `http://localhost:8000`. See [docs/backend.md](docs/backend.md) for local Ollama connectivity, HTTPS configuration and backup instructions. The container build/run has not been verified. The native application remains the tested demonstration path.

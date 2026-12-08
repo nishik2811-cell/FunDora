@@ -1,5 +1,5 @@
 // End-to-end: sign in → upload both eyes → real model result → clinician review → report.
-// Prereqs: backend + frontend running (see .claude/launch.json), a trained model in ml/models/, accounts seeded with
+// Prereqs: backend + frontend running (see docs/setup.md), a trained model in ml/models/, accounts seeded with
 // e2e/seed_users.py, and decoded dataset images in ml/data/images/ (ml/decode.py).
 // Run: npx playwright test   (from frontend/)
 import { expect, test, type Page } from '@playwright/test'

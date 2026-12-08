@@ -6,7 +6,7 @@
 
 FunDora checks each retinal photo's quality, grades diabetic retinopathy with a CNN ensemble, shows where the model
 looked, and routes uncertain or referable cases to a clinician, who confirms or corrects the result. Every step is
-recorded. Built for the [IITK DHS hackathon](https://cdis.iitk.ac.in/dhs/hackathon/diabetic-retinopathy).
+recorded.
 
 > Research prototype, not a medical device. A clinician makes every decision.
 

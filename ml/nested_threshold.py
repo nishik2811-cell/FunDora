@@ -1,6 +1,6 @@
 """Leak-free (fully nested) estimate of a sensitivity-targeted referable-DR threshold.
 
-Codex's review (AGENT_COORDINATION.md): choosing outer fold A's threshold from the other outer folds' OOF predictions
+Why nested: choosing outer fold A's threshold from the other outer folds' OOF predictions
 leaks, because the models behind those predictions trained on A's patients. Here, for each outer fold A:
   1. inner 4-fold CV *within A's outer-training patients only* (external data appended to inner training folds only),
      each inner model early-stopped and temperature-calibrated on its own inner validation split;

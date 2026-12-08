@@ -13,7 +13,7 @@ flowchart TD
   A -->|committed current review| F[Internal follow-up tracking]
 ```
 
-Quality, classification and explanation call Claude's inference adapter. Images are validated and masked before queueing. The graph checkpoints references, structured outputs and model metadata; it does not store raw image bytes in state. Tool actions record node, record reference, timing, version and sanitized failure code. No LLM decides a disease grade or clinical urgency.
+Quality, classification and explanation call the inference adapter. Images are validated and masked before queueing. The graph checkpoints references, structured outputs and model metadata; it does not store raw image bytes in state. Tool actions record node, record reference, timing, version and sanitized failure code. No LLM decides a disease grade or clinical urgency.
 
 A persistent SQLite checkpointer allows resumption after a process restart. Screening `status` describes image processing; internal `workflow_status` tracks remaining report/approval/follow-up work. Keeping these separate prevents an inference-complete record from losing its remaining workflow after a crash. A single-process lock and orchestrator lock serialize execution.
 
@@ -25,4 +25,4 @@ The preliminary report is available before approval and explicitly identifies re
 
 Sources consulted for persistence and approval behavior: [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts), [persistence](https://docs.langchain.com/oss/python/langgraph/persistence), and [SQLite checkpointer](https://reference.langchain.com/python/langgraph.checkpoint.sqlite/SqliteSaver). `JsonPlusSerializer` disables pickle fallback and restricts MessagePack reconstruction. Checkpoints must still be protected as private application data.
 
-Tests in `backend/tests/test_agents.py` use explicitly labelled model fixtures, exercise real SQL persistence and LangGraph checkpoints, and verify approval, retries, no classification for ungradable images, preserved predictions, PDFs and restart after inference. Real-model browser checks live in Claude's `frontend/e2e/`.
+Tests in `backend/tests/test_agents.py` use explicitly labelled model fixtures, exercise real SQL persistence and LangGraph checkpoints, and verify approval, retries, no classification for ungradable images, preserved predictions, PDFs and restart after inference. Real-model browser checks live in `frontend/e2e/`.

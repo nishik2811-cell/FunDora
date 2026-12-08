@@ -34,3 +34,8 @@ frontend/playwright-report/
 
 # Release archives (attach to GitHub Releases instead)
 *.zip
+
+# AI tooling / agent coordination notes (local only)
+.claude/
+.codex/
+AGENT_COORDINATION.md

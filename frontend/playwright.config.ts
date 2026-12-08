@@ -1,6 +1,6 @@
 import { defineConfig } from '@playwright/test'
 
-// Assumes the dev servers are already running (see .claude/launch.json).
+// Assumes the dev servers are already running (see docs/setup.md).
 export default defineConfig({
   testDir: 'e2e',
   timeout: 120_000,

@@ -1,6 +1,6 @@
 # Clinical policy evidence and activation status
 
-Reviewed by Codex against primary public sources on 2026-11-18. This is engineering source review, **not clinician approval or clinical validation of FunDora**.
+Reviewed against primary public sources on 2026-11-18. This is an engineering source review, **not clinician approval or clinical validation of FunDora**.
 
 ## Current executable policy
 
@@ -18,7 +18,7 @@ The [NHS screening standards](https://www.gov.uk/government/publications/diabeti
 
 The model combines severe NPDR/PDR, has very small minority support, lacks externally validated DME capability and lacks symptom/visual-acuity inputs. Its calibration is transferred from cross-validation and is not a held-out estimate for the exact served checkpoint. Directly mapping those outputs into apparently finalized clinical urgency would overstate what has been verified.
 
-Before activating a clinical policy, obtain a clinician-reviewed mapping for this setting, preserve missing-eye/failed-image flags, version its source and definitions, test mixed-eye and uncertain cases, and present recommendations as pending human review. Any revised category/shape is coordinated with Claude before the UI builds against it.
+Before activating a clinical policy, obtain a clinician-reviewed mapping for this setting, preserve missing-eye/failed-image flags, version its source and definitions, test mixed-eye and uncertain cases, and present recommendations as pending human review.
 
 ## Accuracy round 2 operating-point review — 2026-11-18
 

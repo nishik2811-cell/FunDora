@@ -1,4 +1,4 @@
-"""Retina Copilot (owned by Claude): a read-only, tool-using assistant for clinic staff.
+"""Retina Copilot: a read-only, tool-using assistant for clinic staff.
 
 Safety model
 - Every case-specific fact comes from a tool that calls the authorised read services in app/services.py with

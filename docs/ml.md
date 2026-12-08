@@ -1,6 +1,6 @@
 # Machine learning
 
-Owner: Claude. Code in `ml/` (training, evaluation) and `backend/app/inference/` (serving; the canonical preprocessing
+Code in `ml/` (training, evaluation) and `backend/app/inference/` (serving; the canonical preprocessing
 and model definition live here so training and serving cannot drift).
 
 ## Reproduce

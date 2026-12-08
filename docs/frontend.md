@@ -1,6 +1,6 @@
 # Frontend
 
-React 19 + TypeScript + Vite, Tailwind CSS v4, React Router, TanStack Query, Recharts, Lucide icons. Owner: Claude.
+React 19 + TypeScript + Vite, Tailwind CSS v4, React Router, TanStack Query, Recharts, Lucide icons.
 
 ## Run
 
@@ -11,7 +11,7 @@ npx vite            # http://localhost:5173, proxies /api to http://localhost:80
 ```
 
 Run the backend with `DR_ORIGIN=http://localhost:5173` so its CSRF origin check accepts the dev server
-(see `.claude/launch.json` for both commands). `npx vite build` writes `dist/`.
+(see [setup](setup.md) for both commands). `npx vite build` writes `dist/`.
 
 Local test accounts: `cd backend && PYTHONPATH=. .venv/bin/python ../frontend/e2e/seed_users.py`
 writes generated passwords to `frontend/e2e/test-users.env` (gitignored; SQLite dev database only).

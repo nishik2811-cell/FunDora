@@ -1,4 +1,4 @@
-"""Inference adapter (owned by Claude). Contract: AGENT_COORDINATION.md, section 3 + the agentic amendment.
+"""Inference adapter.
 
 Public API:
     sanitize_image(png) -> png            mask everything outside the retina (burned-in camera text)
