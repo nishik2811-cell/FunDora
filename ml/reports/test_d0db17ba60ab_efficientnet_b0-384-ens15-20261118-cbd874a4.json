@@ -1,0 +1,97 @@
+{
+ "model": "efficientnet_b0-384-ens15-20261118-cbd874a4",
+ "test_file": "dr-sample.parquet",
+ "test_sha": "d0db17ba60ab",
+ "n": 5,
+ "has_labels": true,
+ "errors": 0,
+ "ungradable_flagged": 0,
+ "label_ungradable": 0,
+ "graded_by_model": 5,
+ "referable": {
+  "n": 5,
+  "pos": 4,
+  "f1": 0.6666666666666666,
+  "macro_f1": 0.5833333333333333,
+  "accuracy": 0.6,
+  "auc": 1.0,
+  "sensitivity": 0.5,
+  "specificity": 1.0,
+  "ppv": 1.0,
+  "npv": 0.3333333333333333,
+  "brier": 0.146122214,
+  "ece": 0.3159,
+  "confusion": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ "grade4": {
+  "accuracy": 0.6,
+  "weighted_f1": 0.6333333333333333,
+  "macro_f1": 0.5833333333333333,
+  "qwk": 0.2857142857142857,
+  "confusion": [
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "support": [
+   1,
+   0,
+   4,
+   0
+  ]
+ },
+ "dme": {
+  "n": 5,
+  "pos": 3,
+  "f1": 0.5,
+  "macro_f1": 0.5833333333333333,
+  "accuracy": 0.6,
+  "auc": 1.0,
+  "sensitivity": 0.3333333333333333,
+  "specificity": 1.0,
+  "ppv": 1.0,
+  "npv": 0.5,
+  "brier": 0.195540988,
+  "ece": 0.35512,
+  "confusion": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ }
+}

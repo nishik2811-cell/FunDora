@@ -1,0 +1,145 @@
+{
+  "backbone": "efficientnet_b0.ra_in1k",
+  "size": 384,
+  "device": "cpu",
+  "train_manifest_sha256": "f9e9c9b9077a23b01e1ee738f54ea410e80ed1e1bc8c0e7f98ec51db8aa71257",
+  "train_counts": [
+    1760,
+    331,
+    915,
+    439
+  ],
+  "excluded_near_local": 4,
+  "low_signature_signal": 0,
+  "conflicting_grade_matches": 81,
+  "excluded_repeat_within_eligible": 134,
+  "grade_order": [
+    "no_dr",
+    "mild",
+    "moderate",
+    "severe_pdr"
+  ],
+  "graded_images": 192,
+  "graded_patients": 141,
+  "results": {
+    "baseline": {
+      "confusion": [
+        [
+          23,
+          0,
+          19,
+          0
+        ],
+        [
+          3,
+          0,
+          4,
+          0
+        ],
+        [
+          12,
+          0,
+          119,
+          5
+        ],
+        [
+          0,
+          0,
+          4,
+          3
+        ]
+      ],
+      "accuracy": 0.7552083333333334,
+      "macro_f1": 0.45474290780141846,
+      "qwk": 0.504424778761062,
+      "recall": {
+        "no_dr": 0.5476190476190477,
+        "mild": 0.0,
+        "moderate": 0.875,
+        "severe_pdr": 0.42857142857142855
+      }
+    },
+    "aptos_spatial": {
+      "confusion": [
+        [
+          39,
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          0,
+          0
+        ],
+        [
+          52,
+          0,
+          65,
+          19
+        ],
+        [
+          1,
+          0,
+          2,
+          4
+        ]
+      ],
+      "accuracy": 0.5729166666666666,
+      "macro_f1": 0.4641176243066268,
+      "qwk": 0.4232819074333801,
+      "recall": {
+        "no_dr": 0.9285714285714286,
+        "mild": 0.2857142857142857,
+        "moderate": 0.47794117647058826,
+        "severe_pdr": 0.5714285714285714
+      },
+      "macro_f1_difference_ci95": [
+        -0.12618617797993772,
+        0.11693305415930733
+      ]
+    },
+    "equal_blend": {
+      "confusion": [
+        [
+          38,
+          0,
+          4,
+          0
+        ],
+        [
+          5,
+          0,
+          2,
+          0
+        ],
+        [
+          35,
+          0,
+          92,
+          9
+        ],
+        [
+          1,
+          0,
+          2,
+          4
+        ]
+      ],
+      "accuracy": 0.6979166666666666,
+      "macro_f1": 0.45194004762571793,
+      "qwk": 0.5235925805401889,
+      "recall": {
+        "no_dr": 0.9047619047619048,
+        "mild": 0.0,
+        "moderate": 0.6764705882352942,
+        "severe_pdr": 0.5714285714285714
+      },
+      "macro_f1_difference_ci95": [
+        -0.07111723240288131,
+        0.0682110139886757
+      ]
+    }
+  }
+}

@@ -1,0 +1,6818 @@
+{
+ "dataset": "DeepDRiD regular fundus (CC BY-SA 4.0), splits: Online-Challenge1&2-Evaluation",
+ "model_version": "efficientnet_b0-384-ens15-20261118-823cc532",
+ "threshold_referable": 0.6499999999999999,
+ "grade_support_5class": [
+  200,
+  36,
+  72,
+  72,
+  20
+ ],
+ "all_images": {
+  "subset": "all images (quality gate ignored)",
+  "n_images": 400,
+  "n_patients": 100,
+  "referable_prevalence": 0.41,
+  "referable_auc": 0.937,
+  "referable_auc_ci95": [
+   0.902,
+   0.965
+  ],
+  "referable_sensitivity": 0.555,
+  "referable_specificity": 0.97,
+  "referable_f1": 0.695,
+  "referable_confusion": [
+   [
+    229,
+    7
+   ],
+   [
+    73,
+    91
+   ]
+  ],
+  "any_dr_auc": 0.916,
+  "grade4_weighted_f1": 0.7,
+  "grade4_macro_f1": 0.574,
+  "grade4_qwk": 0.759,
+  "grade4_confusion": [
+   [
+    183,
+    10,
+    6,
+    1
+   ],
+   [
+    25,
+    9,
+    2,
+    0
+   ],
+   [
+    17,
+    23,
+    31,
+    1
+   ],
+   [
+    11,
+    1,
+    22,
+    58
+   ]
+  ]
+ },
+ "gate_passed": {
+  "subset": "images the app's quality gate accepts",
+  "n_images": 59,
+  "n_patients": 37,
+  "referable_prevalence": 0.492,
+  "referable_auc": 0.907,
+  "referable_auc_ci95": [
+   0.781,
+   0.984
+  ],
+  "referable_sensitivity": 0.483,
+  "referable_specificity": 0.933,
+  "referable_f1": 0.622,
+  "referable_confusion": [
+   [
+    28,
+    2
+   ],
+   [
+    15,
+    14
+   ]
+  ],
+  "any_dr_auc": 0.928,
+  "grade4_weighted_f1": 0.65,
+  "grade4_macro_f1": 0.625,
+  "grade4_qwk": 0.763,
+  "grade4_confusion": [
+   [
+    21,
+    1,
+    0,
+    0
+   ],
+   [
+    4,
+    2,
+    2,
+    0
+   ],
+   [
+    3,
+    10,
+    11,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    4
+   ]
+  ]
+ },
+ "quality_gate": {
+  "rejected": 341,
+  "of": 400,
+  "label": "DeepDRiD 'Overall quality' (1 = adequate, 0 = inadequate)",
+  "inadequate_images": 220,
+  "inadequate_rejected": 206,
+  "adequate_rejected": 135
+ },
+ "per_image": [
+  {
+   "image": "347_l1",
+   "patient": "347",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.03178999945521355,
+    0.09043999761343002,
+    0.8028799891471863,
+    0.07487999647855759
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9376
+  },
+  {
+   "image": "347_l2",
+   "patient": "347",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.13853999972343445,
+    0.025030000135302544,
+    0.6930199861526489,
+    0.14340999722480774
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9474
+  },
+  {
+   "image": "347_r1",
+   "patient": "347",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.021700000390410423,
+    0.017020000144839287,
+    0.09100999683141708,
+    0.8702600002288818
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6697
+  },
+  {
+   "image": "347_r2",
+   "patient": "347",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.22259999811649323,
+    0.06898000091314316,
+    0.1957699954509735,
+    0.5126500129699707
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3846
+  },
+  {
+   "image": "353_l1",
+   "patient": "353",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.2197899967432022,
+    0.0873899981379509,
+    0.19009999930858612,
+    0.5027199983596802
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5462
+  },
+  {
+   "image": "353_l2",
+   "patient": "353",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.009630000218749046,
+    0.024700000882148743,
+    0.151309996843338,
+    0.8143600225448608
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5934
+  },
+  {
+   "image": "353_r1",
+   "patient": "353",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.5249000191688538,
+    0.15333999693393707,
+    0.15936000645160675,
+    0.1624000072479248
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2288
+  },
+  {
+   "image": "353_r2",
+   "patient": "353",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.10328999906778336,
+    0.1118599995970726,
+    0.3088499903678894,
+    0.4760099947452545
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3216
+  },
+  {
+   "image": "354_l1",
+   "patient": "354",
+   "grade5": 4,
+   "quality_ok": 1,
+   "probs": [
+    0.007600000128149986,
+    0.00431999983265996,
+    0.019670000299811363,
+    0.9684200286865234
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8478
+  },
+  {
+   "image": "354_l2",
+   "patient": "354",
+   "grade5": 4,
+   "quality_ok": 1,
+   "probs": [
+    0.0040699997916817665,
+    0.009469999931752682,
+    0.10875999927520752,
+    0.8776999711990356
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8838
+  },
+  {
+   "image": "354_r1",
+   "patient": "354",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.05138999968767166,
+    0.03610999882221222,
+    0.11400999873876572,
+    0.7984799742698669
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7046
+  },
+  {
+   "image": "354_r2",
+   "patient": "354",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.018650000914931297,
+    0.0705299973487854,
+    0.24527999758720398,
+    0.6655499935150146
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.795
+  },
+  {
+   "image": "366_l1",
+   "patient": "366",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.01066999975591898,
+    0.006769999861717224,
+    0.05192999914288521,
+    0.930620014667511
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8368
+  },
+  {
+   "image": "366_l2",
+   "patient": "366",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.01278000045567751,
+    0.006560000125318766,
+    0.046209998428821564,
+    0.9344599843025208
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7911
+  },
+  {
+   "image": "366_r1",
+   "patient": "366",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.008489999920129776,
+    0.009449999779462814,
+    0.11693999916315079,
+    0.865119993686676
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8487
+  },
+  {
+   "image": "366_r2",
+   "patient": "366",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.003370000049471855,
+    0.004650000017136335,
+    0.08100000023841858,
+    0.9109899997711182
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8773
+  },
+  {
+   "image": "368_l1",
+   "patient": "368",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.013509999960660934,
+    0.03771999850869179,
+    0.2299399971961975,
+    0.7188299894332886
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7162
+  },
+  {
+   "image": "368_l2",
+   "patient": "368",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.2913599908351898,
+    0.16198000311851501,
+    0.28470999002456665,
+    0.26194998621940613
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2355
+  },
+  {
+   "image": "368_r1",
+   "patient": "368",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.01351999957114458,
+    0.04343999922275543,
+    0.1971299946308136,
+    0.7459099888801575
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7404
+  },
+  {
+   "image": "368_r2",
+   "patient": "368",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.022789999842643738,
+    0.21731999516487122,
+    0.38523000478744507,
+    0.3746599853038788
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.601
+  },
+  {
+   "image": "371_l1",
+   "patient": "371",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.06926000118255615,
+    0.031069999560713768,
+    0.041450001299381256,
+    0.858210027217865
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5396
+  },
+  {
+   "image": "371_l2",
+   "patient": "371",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.19214999675750732,
+    0.16120000183582306,
+    0.17455999553203583,
+    0.4720900058746338
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3099
+  },
+  {
+   "image": "371_r1",
+   "patient": "371",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.03568999841809273,
+    0.08355999737977982,
+    0.1464499980211258,
+    0.7342900037765503
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.4278
+  },
+  {
+   "image": "371_r2",
+   "patient": "371",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.049219999462366104,
+    0.23823000490665436,
+    0.3658199906349182,
+    0.34672999382019043
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4335
+  },
+  {
+   "image": "377_l1",
+   "patient": "377",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.14328999817371368,
+    0.13891999423503876,
+    0.336760014295578,
+    0.3810400068759918
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3209
+  },
+  {
+   "image": "377_l2",
+   "patient": "377",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.14712999761104584,
+    0.092009998857975,
+    0.2963300049304962,
+    0.4645400047302246
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3317
+  },
+  {
+   "image": "377_r1",
+   "patient": "377",
+   "grade5": 4,
+   "quality_ok": 1,
+   "probs": [
+    0.030249999836087227,
+    0.0412600003182888,
+    0.10305999964475632,
+    0.8254299759864807
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4451
+  },
+  {
+   "image": "377_r2",
+   "patient": "377",
+   "grade5": 4,
+   "quality_ok": 1,
+   "probs": [
+    0.03943999856710434,
+    0.04261000081896782,
+    0.31589001417160034,
+    0.6020600199699402
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4989
+  },
+  {
+   "image": "383_l1",
+   "patient": "383",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.014560000039637089,
+    0.5131000280380249,
+    0.4059799909591675,
+    0.06637000292539597
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9241
+  },
+  {
+   "image": "383_l2",
+   "patient": "383",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.02181999944150448,
+    0.24782000482082367,
+    0.5989099740982056,
+    0.13144999742507935
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9408
+  },
+  {
+   "image": "383_r1",
+   "patient": "383",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.04207000136375427,
+    0.28586000204086304,
+    0.4381999969482422,
+    0.2338699996471405
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.919
+  },
+  {
+   "image": "383_r2",
+   "patient": "383",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.011219999752938747,
+    0.30783000588417053,
+    0.5764899849891663,
+    0.10446000099182129
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9125
+  },
+  {
+   "image": "384_l1",
+   "patient": "384",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.02143999934196472,
+    0.0129399998113513,
+    0.09804999828338623,
+    0.867579996585846
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7965
+  },
+  {
+   "image": "384_l2",
+   "patient": "384",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.013989999890327454,
+    0.02223999984562397,
+    0.19339999556541443,
+    0.7703700065612793
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7838
+  },
+  {
+   "image": "384_r1",
+   "patient": "384",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.3965199887752533,
+    0.25543999671936035,
+    0.19686999917030334,
+    0.15117999911308289
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3917
+  },
+  {
+   "image": "384_r2",
+   "patient": "384",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.004029999952763319,
+    0.011509999632835388,
+    0.08997000008821487,
+    0.8944900035858154
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7043
+  },
+  {
+   "image": "386_l1",
+   "patient": "386",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.6670699715614319,
+    0.11308000236749649,
+    0.13102999329566956,
+    0.08882000297307968
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7815
+  },
+  {
+   "image": "386_l2",
+   "patient": "386",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.736240029335022,
+    0.1497499942779541,
+    0.07788000255823135,
+    0.03612000122666359
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6634
+  },
+  {
+   "image": "386_r1",
+   "patient": "386",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7713099718093872,
+    0.08341000229120255,
+    0.07535000145435333,
+    0.06993000209331512
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4373
+  },
+  {
+   "image": "386_r2",
+   "patient": "386",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8981299996376038,
+    0.06644000113010406,
+    0.020109999924898148,
+    0.015320000238716602
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.641
+  },
+  {
+   "image": "387_l1",
+   "patient": "387",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.014170000329613686,
+    0.3417600095272064,
+    0.4582499861717224,
+    0.1858299970626831
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.741
+  },
+  {
+   "image": "387_l2",
+   "patient": "387",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.01310999970883131,
+    0.04029000177979469,
+    0.22844000160694122,
+    0.7181599736213684
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7569
+  },
+  {
+   "image": "387_r1",
+   "patient": "387",
+   "grade5": 4,
+   "quality_ok": 1,
+   "probs": [
+    0.08719000220298767,
+    0.5732600092887878,
+    0.24150000512599945,
+    0.09804999828338623
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7459
+  },
+  {
+   "image": "387_r2",
+   "patient": "387",
+   "grade5": 4,
+   "quality_ok": 1,
+   "probs": [
+    0.011819999665021896,
+    0.15148000419139862,
+    0.6450300216674805,
+    0.1916700005531311
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7457
+  },
+  {
+   "image": "389_l1",
+   "patient": "389",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.30156999826431274,
+    0.1425500065088272,
+    0.2070000022649765,
+    0.34887000918388367
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2419
+  },
+  {
+   "image": "389_l2",
+   "patient": "389",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.42236000299453735,
+    0.16812999546527863,
+    0.17768000066280365,
+    0.23183000087738037
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.234
+  },
+  {
+   "image": "389_r1",
+   "patient": "389",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.463809996843338,
+    0.16418999433517456,
+    0.22310000658035278,
+    0.14890000224113464
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3199
+  },
+  {
+   "image": "389_r2",
+   "patient": "389",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.11287999898195267,
+    0.20592999458312988,
+    0.4932500123977661,
+    0.187950000166893
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4125
+  },
+  {
+   "image": "391_l1",
+   "patient": "391",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.3511599898338318,
+    0.24759000539779663,
+    0.21839000284671783,
+    0.18285000324249268
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2177
+  },
+  {
+   "image": "391_l2",
+   "patient": "391",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.2743600010871887,
+    0.12696999311447144,
+    0.19226999580860138,
+    0.40639999508857727
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "blur"
+   ],
+   "quality_score": 0.2429
+  },
+  {
+   "image": "391_r1",
+   "patient": "391",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9419900178909302,
+    0.03367000073194504,
+    0.01671000011265278,
+    0.0076299998909235
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8029
+  },
+  {
+   "image": "391_r2",
+   "patient": "391",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9365500211715698,
+    0.042500000447034836,
+    0.011429999954998493,
+    0.009519999846816063
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9015
+  },
+  {
+   "image": "396_l1",
+   "patient": "396",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.0626399964094162,
+    0.565779983997345,
+    0.3089900016784668,
+    0.06259000301361084
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7976
+  },
+  {
+   "image": "396_l2",
+   "patient": "396",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.004619999788701534,
+    0.08715000003576279,
+    0.8610799908638,
+    0.04715000092983246
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9394
+  },
+  {
+   "image": "396_r1",
+   "patient": "396",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.5127000212669373,
+    0.2320600003004074,
+    0.1497499942779541,
+    0.1054999977350235
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6609
+  },
+  {
+   "image": "396_r2",
+   "patient": "396",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.020400000736117363,
+    0.24332000315189362,
+    0.6101899743080139,
+    0.12609000504016876
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6824
+  },
+  {
+   "image": "398_l1",
+   "patient": "398",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.0037499999161809683,
+    0.023660000413656235,
+    0.48636001348495483,
+    0.48622000217437744
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8073
+  },
+  {
+   "image": "398_l2",
+   "patient": "398",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.0027199999894946814,
+    0.008390000090003014,
+    0.2943800091743469,
+    0.6945099830627441
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8386
+  },
+  {
+   "image": "398_r1",
+   "patient": "398",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.007660000119358301,
+    0.11246000230312347,
+    0.7506099939346313,
+    0.12927000224590302
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8309
+  },
+  {
+   "image": "398_r2",
+   "patient": "398",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.021369999274611473,
+    0.05542999878525734,
+    0.4576900005340576,
+    0.4655199944972992
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6383
+  },
+  {
+   "image": "403_l1",
+   "patient": "403",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.01039000041782856,
+    0.07774999737739563,
+    0.14881999790668488,
+    0.7630299925804138
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6817
+  },
+  {
+   "image": "403_l2",
+   "patient": "403",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.0040699997916817665,
+    0.020400000736117363,
+    0.06122000142931938,
+    0.9143199920654297
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6579
+  },
+  {
+   "image": "403_r1",
+   "patient": "403",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.006219999864697456,
+    0.008329999633133411,
+    0.04343000054359436,
+    0.9420199990272522
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6773
+  },
+  {
+   "image": "403_r2",
+   "patient": "403",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.004889999981969595,
+    0.012659999541938305,
+    0.057670000940561295,
+    0.924780011177063
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5909
+  },
+  {
+   "image": "408_l1",
+   "patient": "408",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.017139999195933342,
+    0.7081599831581116,
+    0.24133999645709991,
+    0.03336000069975853
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8148
+  },
+  {
+   "image": "408_l2",
+   "patient": "408",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.7653700113296509,
+    0.11251000314950943,
+    0.07767000049352646,
+    0.044449999928474426
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6476
+  },
+  {
+   "image": "408_r1",
+   "patient": "408",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.17791999876499176,
+    0.45026999711990356,
+    0.2903900146484375,
+    0.08143000304698944
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7009
+  },
+  {
+   "image": "408_r2",
+   "patient": "408",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.6786999702453613,
+    0.1920199990272522,
+    0.09145999699831009,
+    0.03781000152230263
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9148
+  },
+  {
+   "image": "409_l1",
+   "patient": "409",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.0362900011241436,
+    0.06659000366926193,
+    0.1787700057029724,
+    0.7183499932289124
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.453
+  },
+  {
+   "image": "409_l2",
+   "patient": "409",
+   "grade5": 4,
+   "quality_ok": 0,
+   "probs": [
+    0.05624999850988388,
+    0.06293000280857086,
+    0.17086000740528107,
+    0.7099499702453613
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3645
+  },
+  {
+   "image": "409_r1",
+   "patient": "409",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.00686000008136034,
+    0.005319999996572733,
+    0.04205000028014183,
+    0.9457600116729736
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8205
+  },
+  {
+   "image": "409_r2",
+   "patient": "409",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.006639999803155661,
+    0.010490000247955322,
+    0.07717999815940857,
+    0.9056900143623352
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7835
+  },
+  {
+   "image": "411_l1",
+   "patient": "411",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.006380000151693821,
+    0.009759999811649323,
+    0.035670001059770584,
+    0.9481899738311768
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4249
+  },
+  {
+   "image": "411_l2",
+   "patient": "411",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.01042999979108572,
+    0.015690000727772713,
+    0.065420001745224,
+    0.9084699749946594
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4013
+  },
+  {
+   "image": "411_r1",
+   "patient": "411",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.005499999970197678,
+    0.0674000009894371,
+    0.15803000330924988,
+    0.769070029258728
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7716
+  },
+  {
+   "image": "411_r2",
+   "patient": "411",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.0036800000816583633,
+    0.01095999963581562,
+    0.0799499973654747,
+    0.9054099917411804
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8219
+  },
+  {
+   "image": "412_l1",
+   "patient": "412",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.28077998757362366,
+    0.13574999570846558,
+    0.36660999059677124,
+    0.21685999631881714
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6533
+  },
+  {
+   "image": "412_l2",
+   "patient": "412",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.07501000165939331,
+    0.06273999810218811,
+    0.2015800029039383,
+    0.6606699824333191
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8154
+  },
+  {
+   "image": "412_r1",
+   "patient": "412",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.014510000124573708,
+    0.06853999942541122,
+    0.34049999713897705,
+    0.5764600038528442
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6692
+  },
+  {
+   "image": "412_r2",
+   "patient": "412",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.011769999749958515,
+    0.03180000185966492,
+    0.24818000197410583,
+    0.7082499861717224
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7176
+  },
+  {
+   "image": "417_l1",
+   "patient": "417",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8979300260543823,
+    0.041179999709129333,
+    0.03912999853491783,
+    0.02175999991595745
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6615
+  },
+  {
+   "image": "417_l2",
+   "patient": "417",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.6514899730682373,
+    0.08231999725103378,
+    0.15458999574184418,
+    0.11159999668598175
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5174
+  },
+  {
+   "image": "417_r1",
+   "patient": "417",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7185099720954895,
+    0.07350999861955643,
+    0.10446999967098236,
+    0.10350999981164932
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4273
+  },
+  {
+   "image": "417_r2",
+   "patient": "417",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9254800081253052,
+    0.02841000072658062,
+    0.02338000014424324,
+    0.02273000031709671
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5645
+  },
+  {
+   "image": "418_l1",
+   "patient": "418",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.21907000243663788,
+    0.08823999762535095,
+    0.08474999666213989,
+    0.6079400181770325
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2173
+  },
+  {
+   "image": "418_l2",
+   "patient": "418",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.1027899980545044,
+    0.09341999888420105,
+    0.1784300059080124,
+    0.6253600120544434
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2482
+  },
+  {
+   "image": "418_r1",
+   "patient": "418",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.18133999407291412,
+    0.7071200013160706,
+    0.09939999878406525,
+    0.012149999849498272
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8923
+  },
+  {
+   "image": "418_r2",
+   "patient": "418",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.22256000339984894,
+    0.672569990158081,
+    0.0778300017118454,
+    0.02703999914228916
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9258
+  },
+  {
+   "image": "419_l1",
+   "patient": "419",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7394300103187561,
+    0.04496999830007553,
+    0.08053000271320343,
+    0.13506999611854553
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6633
+  },
+  {
+   "image": "419_l2",
+   "patient": "419",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9669700264930725,
+    0.024630000814795494,
+    0.0020699999295175076,
+    0.006339999847114086
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6123
+  },
+  {
+   "image": "419_r1",
+   "patient": "419",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9163100123405457,
+    0.06366000324487686,
+    0.008050000295042992,
+    0.011979999952018261
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5177
+  },
+  {
+   "image": "419_r2",
+   "patient": "419",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9539300203323364,
+    0.031539998948574066,
+    0.0049600000493228436,
+    0.009569999761879444
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5889
+  },
+  {
+   "image": "420_l1",
+   "patient": "420",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8326600193977356,
+    0.05626999959349632,
+    0.054090000689029694,
+    0.05697999894618988
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5546
+  },
+  {
+   "image": "420_l2",
+   "patient": "420",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.824679970741272,
+    0.12995000183582306,
+    0.03034999966621399,
+    0.01501999981701374
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7896
+  },
+  {
+   "image": "420_r1",
+   "patient": "420",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8812900185585022,
+    0.04634999856352806,
+    0.03863999992609024,
+    0.033720001578330994
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4619
+  },
+  {
+   "image": "420_r2",
+   "patient": "420",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7595099806785583,
+    0.046140000224113464,
+    0.08948999643325806,
+    0.10486999899148941
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.498
+  },
+  {
+   "image": "421_l1",
+   "patient": "421",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9643999934196472,
+    0.02776999957859516,
+    0.003100000089034438,
+    0.004739999771118164
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.728
+  },
+  {
+   "image": "421_l2",
+   "patient": "421",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9623799920082092,
+    0.024769999086856842,
+    0.005369999911636114,
+    0.007470000069588423
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6122
+  },
+  {
+   "image": "421_r1",
+   "patient": "421",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9414799809455872,
+    0.04317000135779381,
+    0.006889999844133854,
+    0.008460000157356262
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6379
+  },
+  {
+   "image": "421_r2",
+   "patient": "421",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9508699774742126,
+    0.03485000133514404,
+    0.005319999996572733,
+    0.008960000239312649
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5277
+  },
+  {
+   "image": "423_l1",
+   "patient": "423",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.3629299998283386,
+    0.4290199875831604,
+    0.14653000235557556,
+    0.06153000146150589
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8212
+  },
+  {
+   "image": "423_l2",
+   "patient": "423",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.6616600155830383,
+    0.1592099964618683,
+    0.1135300025343895,
+    0.06560000032186508
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6292
+  },
+  {
+   "image": "423_r1",
+   "patient": "423",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.7526999711990356,
+    0.1599999964237213,
+    0.0560000017285347,
+    0.03130999952554703
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7884
+  },
+  {
+   "image": "423_r2",
+   "patient": "423",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.8390700221061707,
+    0.06727000325918198,
+    0.04219000041484833,
+    0.05147000029683113
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5166
+  },
+  {
+   "image": "424_l1",
+   "patient": "424",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9468100070953369,
+    0.03545999899506569,
+    0.008899999782443047,
+    0.008820000104606152
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6441
+  },
+  {
+   "image": "424_l2",
+   "patient": "424",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9449899792671204,
+    0.030060000717639923,
+    0.012480000033974648,
+    0.012470000423491001
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4857
+  },
+  {
+   "image": "424_r1",
+   "patient": "424",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.5170000195503235,
+    0.08648999780416489,
+    0.14047999680042267,
+    0.2560200095176697
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3469
+  },
+  {
+   "image": "424_r2",
+   "patient": "424",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6794899702072144,
+    0.0836699977517128,
+    0.098860003054142,
+    0.13797999918460846
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4447
+  },
+  {
+   "image": "425_l1",
+   "patient": "425",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7015100121498108,
+    0.13590000569820404,
+    0.09358999878168106,
+    0.06898999959230423
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6495
+  },
+  {
+   "image": "425_l2",
+   "patient": "425",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9464399814605713,
+    0.03539000079035759,
+    0.009970000013709068,
+    0.008200000040233135
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7257
+  },
+  {
+   "image": "425_r1",
+   "patient": "425",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.16982999444007874,
+    0.09594999998807907,
+    0.5279300212860107,
+    0.20629000663757324
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8005
+  },
+  {
+   "image": "425_r2",
+   "patient": "425",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6456400156021118,
+    0.13948999345302582,
+    0.164110004901886,
+    0.05076000094413757
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8244
+  },
+  {
+   "image": "426_l1",
+   "patient": "426",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.12991000711917877,
+    0.15678000450134277,
+    0.21663999557495117,
+    0.4966700077056885
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.6203
+  },
+  {
+   "image": "426_l2",
+   "patient": "426",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.010739999823272228,
+    0.04188000038266182,
+    0.5803800225257874,
+    0.3670099973678589
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7824
+  },
+  {
+   "image": "426_r1",
+   "patient": "426",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.14717000722885132,
+    0.24824999272823334,
+    0.34762001037597656,
+    0.2569600045681
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7834
+  },
+  {
+   "image": "426_r2",
+   "patient": "426",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.009060000069439411,
+    0.02938999980688095,
+    0.4117499887943268,
+    0.549809992313385
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8545
+  },
+  {
+   "image": "427_l1",
+   "patient": "427",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.21527999639511108,
+    0.41100001335144043,
+    0.2859500050544739,
+    0.0877700001001358
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8831
+  },
+  {
+   "image": "427_l2",
+   "patient": "427",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.001500000013038516,
+    0.08319000154733658,
+    0.8059800267219543,
+    0.10932999849319458
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8888
+  },
+  {
+   "image": "427_r1",
+   "patient": "427",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.18821999430656433,
+    0.3991999924182892,
+    0.29210999608039856,
+    0.12047000229358673
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7682
+  },
+  {
+   "image": "427_r2",
+   "patient": "427",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.0069599999114871025,
+    0.40213000774383545,
+    0.5390700101852417,
+    0.051830001175403595
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8522
+  },
+  {
+   "image": "428_l1",
+   "patient": "428",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.12714000046253204,
+    0.24640999734401703,
+    0.5142300128936768,
+    0.1122099980711937
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8009
+  },
+  {
+   "image": "428_l2",
+   "patient": "428",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.052310001105070114,
+    0.17549000680446625,
+    0.6597999930381775,
+    0.11240000277757645
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9576
+  },
+  {
+   "image": "428_r1",
+   "patient": "428",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.7128000259399414,
+    0.21717999875545502,
+    0.04610000178217888,
+    0.023919999599456787
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8176
+  },
+  {
+   "image": "428_r2",
+   "patient": "428",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.25505998730659485,
+    0.6248599886894226,
+    0.08732999861240387,
+    0.032749999314546585
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8771
+  },
+  {
+   "image": "429_l1",
+   "patient": "429",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8909500241279602,
+    0.04839000105857849,
+    0.03553999960422516,
+    0.025119999423623085
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5037
+  },
+  {
+   "image": "429_l2",
+   "patient": "429",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.807919979095459,
+    0.06273999810218811,
+    0.07336000353097916,
+    0.055980000644922256
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4725
+  },
+  {
+   "image": "429_r1",
+   "patient": "429",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8395100235939026,
+    0.05319000035524368,
+    0.05090000107884407,
+    0.05640000104904175
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4424
+  },
+  {
+   "image": "429_r2",
+   "patient": "429",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7887600064277649,
+    0.11202999949455261,
+    0.06191999837756157,
+    0.037289999425411224
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.559
+  },
+  {
+   "image": "432_l1",
+   "patient": "432",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.13864000141620636,
+    0.24071000516414642,
+    0.47738000750541687,
+    0.14327000081539154
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8022
+  },
+  {
+   "image": "432_l2",
+   "patient": "432",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.8232399821281433,
+    0.061039999127388,
+    0.06339000165462494,
+    0.05232999846339226
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.5416
+  },
+  {
+   "image": "432_r1",
+   "patient": "432",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7953100204467773,
+    0.08956000208854675,
+    0.0768899992108345,
+    0.03824000060558319
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.7001
+  },
+  {
+   "image": "432_r2",
+   "patient": "432",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.16401000320911407,
+    0.4567300081253052,
+    0.3366599977016449,
+    0.04261000081896782
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.799
+  },
+  {
+   "image": "434_l1",
+   "patient": "434",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9141600131988525,
+    0.0730699971318245,
+    0.005330000072717667,
+    0.007430000230669975
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7222
+  },
+  {
+   "image": "434_l2",
+   "patient": "434",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9580199718475342,
+    0.03613999858498573,
+    0.0017000000225380063,
+    0.004139999859035015
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8254
+  },
+  {
+   "image": "434_r1",
+   "patient": "434",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9424200057983398,
+    0.04909000173211098,
+    0.00279000005684793,
+    0.00570000009611249
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7452
+  },
+  {
+   "image": "434_r2",
+   "patient": "434",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9277600049972534,
+    0.040139999240636826,
+    0.014039999805390835,
+    0.018050000071525574
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3435
+  },
+  {
+   "image": "435_l1",
+   "patient": "435",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.6700199842453003,
+    0.18624000251293182,
+    0.1084899976849556,
+    0.03523999825119972
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8692
+  },
+  {
+   "image": "435_l2",
+   "patient": "435",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.39250999689102173,
+    0.17715999484062195,
+    0.3153800070285797,
+    0.11495000123977661
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.547
+  },
+  {
+   "image": "435_r1",
+   "patient": "435",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.00698000006377697,
+    0.004900000058114529,
+    0.12633000314235687,
+    0.8617900013923645
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9325
+  },
+  {
+   "image": "435_r2",
+   "patient": "435",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.01233999989926815,
+    0.011060000397264957,
+    0.31964999437332153,
+    0.6569399833679199
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9264
+  },
+  {
+   "image": "436_l1",
+   "patient": "436",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.1846799999475479,
+    0.5391499996185303,
+    0.23892000317573547,
+    0.03725000098347664
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8895
+  },
+  {
+   "image": "436_l2",
+   "patient": "436",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.0926399976015091,
+    0.7473300099372864,
+    0.12929999828338623,
+    0.030729999765753746
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9002
+  },
+  {
+   "image": "436_r1",
+   "patient": "436",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8258299827575684,
+    0.11819999665021896,
+    0.03637000173330307,
+    0.019600000232458115
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7194
+  },
+  {
+   "image": "436_r2",
+   "patient": "436",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.21493999660015106,
+    0.7258800268173218,
+    0.046149998903274536,
+    0.013030000030994415
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.836
+  },
+  {
+   "image": "437_l1",
+   "patient": "437",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8303800225257874,
+    0.1320600062608719,
+    0.02174999937415123,
+    0.01582000032067299
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7577
+  },
+  {
+   "image": "437_l2",
+   "patient": "437",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9350600242614746,
+    0.04805999994277954,
+    0.0062699997797608376,
+    0.010610000230371952
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5043
+  },
+  {
+   "image": "437_r1",
+   "patient": "437",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.925000011920929,
+    0.06346999853849411,
+    0.005419999826699495,
+    0.006099999882280827
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6095
+  },
+  {
+   "image": "437_r2",
+   "patient": "437",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9038400053977966,
+    0.03970000147819519,
+    0.03136000037193298,
+    0.025100000202655792
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3139
+  },
+  {
+   "image": "438_l1",
+   "patient": "438",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.918470025062561,
+    0.04242999851703644,
+    0.019750000908970833,
+    0.019339999184012413
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4616
+  },
+  {
+   "image": "438_l2",
+   "patient": "438",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8182799816131592,
+    0.058970000594854355,
+    0.060520000755786896,
+    0.06224000081419945
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6423
+  },
+  {
+   "image": "438_r1",
+   "patient": "438",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8385199904441833,
+    0.0771000012755394,
+    0.04280000180006027,
+    0.04157000035047531
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3299
+  },
+  {
+   "image": "438_r2",
+   "patient": "438",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9394699931144714,
+    0.0364300012588501,
+    0.01080000028014183,
+    0.013299999758601189
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4274
+  },
+  {
+   "image": "439_l1",
+   "patient": "439",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.05868000164628029,
+    0.2427700012922287,
+    0.529670000076294,
+    0.16888000071048737
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8435
+  },
+  {
+   "image": "439_l2",
+   "patient": "439",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.006390000227838755,
+    0.1471100002527237,
+    0.6072099804878235,
+    0.2392899990081787
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8877
+  },
+  {
+   "image": "439_r1",
+   "patient": "439",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.1276399940252304,
+    0.43661999702453613,
+    0.3308899998664856,
+    0.10485000163316727
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7361
+  },
+  {
+   "image": "439_r2",
+   "patient": "439",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.02013999968767166,
+    0.23898999392986298,
+    0.6667500138282776,
+    0.07412000000476837
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9269
+  },
+  {
+   "image": "440_l1",
+   "patient": "440",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.007290000095963478,
+    0.6787700057029724,
+    0.29436999559402466,
+    0.0195700004696846
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8903
+  },
+  {
+   "image": "440_l2",
+   "patient": "440",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.00875999964773655,
+    0.5965200066566467,
+    0.3595699965953827,
+    0.03514999896287918
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.927
+  },
+  {
+   "image": "440_r1",
+   "patient": "440",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.594510018825531,
+    0.28328999876976013,
+    0.09331999719142914,
+    0.028880000114440918
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5702
+  },
+  {
+   "image": "440_r2",
+   "patient": "440",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.8333500027656555,
+    0.10457000136375427,
+    0.04236000031232834,
+    0.01971999928355217
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5231
+  },
+  {
+   "image": "441_l1",
+   "patient": "441",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.279229998588562,
+    0.5097900032997131,
+    0.17779000103473663,
+    0.03319000080227852
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9052
+  },
+  {
+   "image": "441_l2",
+   "patient": "441",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.01561999972909689,
+    0.7034299969673157,
+    0.24809999763965607,
+    0.032839998602867126
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9301
+  },
+  {
+   "image": "441_r1",
+   "patient": "441",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.7257999777793884,
+    0.2194100022315979,
+    0.041430000215768814,
+    0.01336000021547079
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8212
+  },
+  {
+   "image": "441_r2",
+   "patient": "441",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.027860000729560852,
+    0.713450014591217,
+    0.21264000236988068,
+    0.04605000093579292
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9022
+  },
+  {
+   "image": "442_l1",
+   "patient": "442",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.022870000451803207,
+    0.480569988489151,
+    0.45465999841690063,
+    0.04191000014543533
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9616
+  },
+  {
+   "image": "442_l2",
+   "patient": "442",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.010169999673962593,
+    0.4519599974155426,
+    0.5133399963378906,
+    0.02452000044286251
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9098
+  },
+  {
+   "image": "442_r1",
+   "patient": "442",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.10159000009298325,
+    0.15914000570774078,
+    0.6020500063896179,
+    0.13721999526023865
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9227
+  },
+  {
+   "image": "442_r2",
+   "patient": "442",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.10452999919652939,
+    0.597790002822876,
+    0.271340012550354,
+    0.026340000331401825
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9158
+  },
+  {
+   "image": "443_l1",
+   "patient": "443",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.23091000318527222,
+    0.2078000009059906,
+    0.2917799949645996,
+    0.2695100009441376
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.3037
+  },
+  {
+   "image": "443_l2",
+   "patient": "443",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.15937000513076782,
+    0.16041000187397003,
+    0.29462000727653503,
+    0.38558998703956604
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2447
+  },
+  {
+   "image": "443_r1",
+   "patient": "443",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.08285000175237656,
+    0.1904599964618683,
+    0.3948799967765808,
+    0.33180999755859375
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5579
+  },
+  {
+   "image": "443_r2",
+   "patient": "443",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.021970000118017197,
+    0.0177800003439188,
+    0.05649999901652336,
+    0.9037500023841858
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.5701
+  },
+  {
+   "image": "444_l1",
+   "patient": "444",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.01769999973475933,
+    0.015960000455379486,
+    0.041689999401569366,
+    0.9246500134468079
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7508
+  },
+  {
+   "image": "444_l2",
+   "patient": "444",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.03666999936103821,
+    0.023310000076889992,
+    0.06791999936103821,
+    0.8720999956130981
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4543
+  },
+  {
+   "image": "444_r1",
+   "patient": "444",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.025989999994635582,
+    0.01769999973475933,
+    0.04190000146627426,
+    0.9144200086593628
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6537
+  },
+  {
+   "image": "444_r2",
+   "patient": "444",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.014469999819993973,
+    0.011380000039935112,
+    0.049890000373125076,
+    0.9242600202560425
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.807
+  },
+  {
+   "image": "445_l1",
+   "patient": "445",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.4402500092983246,
+    0.3030099868774414,
+    0.13739000260829926,
+    0.11935000121593475
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4339
+  },
+  {
+   "image": "445_l2",
+   "patient": "445",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9579600095748901,
+    0.0318400003015995,
+    0.0038799999747425318,
+    0.006320000160485506
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5174
+  },
+  {
+   "image": "445_r1",
+   "patient": "445",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.21491000056266785,
+    0.29875999689102173,
+    0.21337999403476715,
+    0.2729400098323822
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4464
+  },
+  {
+   "image": "445_r2",
+   "patient": "445",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8633300065994263,
+    0.08549000322818756,
+    0.021560000255703926,
+    0.02961999922990799
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4007
+  },
+  {
+   "image": "446_l1",
+   "patient": "446",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.6299099922180176,
+    0.12263999879360199,
+    0.1355299949645996,
+    0.11191999912261963
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4801
+  },
+  {
+   "image": "446_l2",
+   "patient": "446",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.30281999707221985,
+    0.10743000358343124,
+    0.15497000515460968,
+    0.4347899854183197
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2956
+  },
+  {
+   "image": "446_r1",
+   "patient": "446",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.07013999670743942,
+    0.12917999923229218,
+    0.4087499976158142,
+    0.3919300138950348
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6428
+  },
+  {
+   "image": "446_r2",
+   "patient": "446",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.42645999789237976,
+    0.09798000007867813,
+    0.14690999686717987,
+    0.32864999771118164
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3725
+  },
+  {
+   "image": "447_l1",
+   "patient": "447",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.37279999256134033,
+    0.40321001410484314,
+    0.1844100058078766,
+    0.03957999870181084
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7912
+  },
+  {
+   "image": "447_l2",
+   "patient": "447",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.7837299704551697,
+    0.17434999346733093,
+    0.0264699999243021,
+    0.015449999831616879
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8198
+  },
+  {
+   "image": "447_r1",
+   "patient": "447",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7254499793052673,
+    0.1846799999475479,
+    0.04307999834418297,
+    0.046799998730421066
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4546
+  },
+  {
+   "image": "447_r2",
+   "patient": "447",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8980500102043152,
+    0.07566999644041061,
+    0.011749999597668648,
+    0.014530000276863575
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6038
+  },
+  {
+   "image": "448_l1",
+   "patient": "448",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9098799824714661,
+    0.05903000012040138,
+    0.014449999667704105,
+    0.01664000004529953
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5473
+  },
+  {
+   "image": "448_l2",
+   "patient": "448",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.3043600022792816,
+    0.4432600140571594,
+    0.16540999710559845,
+    0.0869700014591217
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7545
+  },
+  {
+   "image": "448_r1",
+   "patient": "448",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9156200289726257,
+    0.048170000314712524,
+    0.015850000083446503,
+    0.020349999889731407
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.546
+  },
+  {
+   "image": "448_r2",
+   "patient": "448",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9066399931907654,
+    0.06162000074982643,
+    0.014919999986886978,
+    0.016820000484585762
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7009
+  },
+  {
+   "image": "449_l1",
+   "patient": "449",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7111700177192688,
+    0.08629000186920166,
+    0.1064700037240982,
+    0.09606999903917313
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8439
+  },
+  {
+   "image": "449_l2",
+   "patient": "449",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9460499882698059,
+    0.040389999747276306,
+    0.006089999806135893,
+    0.0074800001457333565
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8302
+  },
+  {
+   "image": "449_r1",
+   "patient": "449",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9172700047492981,
+    0.06981000304222107,
+    0.006300000008195639,
+    0.0066200001165270805
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7381
+  },
+  {
+   "image": "449_r2",
+   "patient": "449",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9577400088310242,
+    0.030379999428987503,
+    0.004809999838471413,
+    0.007079999893903732
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8401
+  },
+  {
+   "image": "450_l1",
+   "patient": "450",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.0052999998442828655,
+    0.06617999821901321,
+    0.8167399764060974,
+    0.11178000271320343
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "blur"
+   ],
+   "quality_score": 0.8212
+  },
+  {
+   "image": "450_l2",
+   "patient": "450",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.002570000011473894,
+    0.045010000467300415,
+    0.7587699890136719,
+    0.1936500072479248
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "blur"
+   ],
+   "quality_score": 0.7406
+  },
+  {
+   "image": "450_r1",
+   "patient": "450",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.10965000092983246,
+    0.26030001044273376,
+    0.31898999214172363,
+    0.31106001138687134
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8868
+  },
+  {
+   "image": "450_r2",
+   "patient": "450",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.04188000038266182,
+    0.335889995098114,
+    0.5714399814605713,
+    0.05079000070691109
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8274
+  },
+  {
+   "image": "451_l1",
+   "patient": "451",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8757100105285645,
+    0.04709000140428543,
+    0.036660000681877136,
+    0.040539998561143875
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5183
+  },
+  {
+   "image": "451_l2",
+   "patient": "451",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9345999956130981,
+    0.037039998918771744,
+    0.014759999699890614,
+    0.013609999790787697
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5329
+  },
+  {
+   "image": "451_r1",
+   "patient": "451",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8735600113868713,
+    0.04552999883890152,
+    0.031550001353025436,
+    0.0493599995970726
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5457
+  },
+  {
+   "image": "451_r2",
+   "patient": "451",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9256500005722046,
+    0.03060000017285347,
+    0.017570000141859055,
+    0.026179999113082886
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5833
+  },
+  {
+   "image": "452_l1",
+   "patient": "452",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9207000136375427,
+    0.06917999684810638,
+    0.004139999859035015,
+    0.005979999899864197
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7906
+  },
+  {
+   "image": "452_l2",
+   "patient": "452",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8385000228881836,
+    0.14796000719070435,
+    0.006089999806135893,
+    0.007459999993443489
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8407
+  },
+  {
+   "image": "452_r1",
+   "patient": "452",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9088199734687805,
+    0.08049999922513962,
+    0.004290000069886446,
+    0.006390000227838755
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7532
+  },
+  {
+   "image": "452_r2",
+   "patient": "452",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8829399943351746,
+    0.10863000154495239,
+    0.003019999945536256,
+    0.005410000216215849
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.842
+  },
+  {
+   "image": "453_l1",
+   "patient": "453",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9042900204658508,
+    0.0408799983561039,
+    0.025769999250769615,
+    0.02905000001192093
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5361
+  },
+  {
+   "image": "453_l2",
+   "patient": "453",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8376799821853638,
+    0.06846000254154205,
+    0.05341000109910965,
+    0.040449999272823334
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3939
+  },
+  {
+   "image": "453_r1",
+   "patient": "453",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6958600282669067,
+    0.10271000117063522,
+    0.10388000309467316,
+    0.09754999727010727
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2386
+  },
+  {
+   "image": "453_r2",
+   "patient": "453",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7026900053024292,
+    0.09995000064373016,
+    0.10221000015735626,
+    0.09515000134706497
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2408
+  },
+  {
+   "image": "454_l1",
+   "patient": "454",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8764299750328064,
+    0.06086000055074692,
+    0.03725999966263771,
+    0.025450000539422035
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4291
+  },
+  {
+   "image": "454_l2",
+   "patient": "454",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9367899894714355,
+    0.03454999998211861,
+    0.018060000613331795,
+    0.010590000078082085
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6057
+  },
+  {
+   "image": "454_r1",
+   "patient": "454",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.1294099986553192,
+    0.16368000209331512,
+    0.4100799858570099,
+    0.2968200147151947
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.46
+  },
+  {
+   "image": "454_r2",
+   "patient": "454",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.454039990901947,
+    0.14560000598430634,
+    0.24491000175476074,
+    0.15544000267982483
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4565
+  },
+  {
+   "image": "455_l1",
+   "patient": "455",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.6910899877548218,
+    0.2072100043296814,
+    0.07808999717235565,
+    0.02360999956727028
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9055
+  },
+  {
+   "image": "455_l2",
+   "patient": "455",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.7394899725914001,
+    0.16867999732494354,
+    0.06614000350236893,
+    0.025690000504255295
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9294
+  },
+  {
+   "image": "455_r1",
+   "patient": "455",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.6647599935531616,
+    0.12409999966621399,
+    0.16976000368595123,
+    0.04139000177383423
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9381
+  },
+  {
+   "image": "455_r2",
+   "patient": "455",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.8370299935340881,
+    0.08940999954938889,
+    0.046879999339580536,
+    0.026669999584555626
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9033
+  },
+  {
+   "image": "456_l1",
+   "patient": "456",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8438400030136108,
+    0.054110001772642136,
+    0.058320000767707825,
+    0.0437299981713295
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.448
+  },
+  {
+   "image": "456_l2",
+   "patient": "456",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8880500197410583,
+    0.050280001014471054,
+    0.03320999816060066,
+    0.028470000252127647
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3104
+  },
+  {
+   "image": "456_r1",
+   "patient": "456",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6547399759292603,
+    0.13147999346256256,
+    0.08246999979019165,
+    0.13131999969482422
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2633
+  },
+  {
+   "image": "456_r2",
+   "patient": "456",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9129899740219116,
+    0.037620000541210175,
+    0.02734999917447567,
+    0.022029999643564224
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4171
+  },
+  {
+   "image": "457_l1",
+   "patient": "457",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.011169999837875366,
+    0.26899001002311707,
+    0.6380400061607361,
+    0.08179999887943268
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9196
+  },
+  {
+   "image": "457_l2",
+   "patient": "457",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.028139999136328697,
+    0.4777800142765045,
+    0.42607998847961426,
+    0.06800000369548798
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8865
+  },
+  {
+   "image": "457_r1",
+   "patient": "457",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.014580000191926956,
+    0.17461000382900238,
+    0.6826500296592712,
+    0.1281599998474121
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.8551
+  },
+  {
+   "image": "457_r2",
+   "patient": "457",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.017230000346899033,
+    0.5258200168609619,
+    0.4270800054073334,
+    0.02988000027835369
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9537
+  },
+  {
+   "image": "458_l1",
+   "patient": "458",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7824199795722961,
+    0.17133000493049622,
+    0.0327799990773201,
+    0.0134699996560812
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9078
+  },
+  {
+   "image": "458_l2",
+   "patient": "458",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8493499755859375,
+    0.1212799996137619,
+    0.01271000038832426,
+    0.016659999266266823
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8668
+  },
+  {
+   "image": "458_r1",
+   "patient": "458",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.7539799809455872,
+    0.18116000294685364,
+    0.03920000046491623,
+    0.02566000074148178
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7875
+  },
+  {
+   "image": "458_r2",
+   "patient": "458",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.46682000160217285,
+    0.42493999004364014,
+    0.06058000028133392,
+    0.04766000062227249
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8192
+  },
+  {
+   "image": "459_l1",
+   "patient": "459",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.25835999846458435,
+    0.1491599977016449,
+    0.4534600079059601,
+    0.13901999592781067
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8402
+  },
+  {
+   "image": "459_l2",
+   "patient": "459",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.28610000014305115,
+    0.17003999650478363,
+    0.24311000108718872,
+    0.3007600009441376
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.711
+  },
+  {
+   "image": "459_r1",
+   "patient": "459",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.08978000283241272,
+    0.1702599972486496,
+    0.4852299988269806,
+    0.254720002412796
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9118
+  },
+  {
+   "image": "459_r2",
+   "patient": "459",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.22484000027179718,
+    0.4547399878501892,
+    0.1715800017118454,
+    0.14883999526500702
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8535
+  },
+  {
+   "image": "460_l1",
+   "patient": "460",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8975300192832947,
+    0.08006999641656876,
+    0.011839999817311764,
+    0.01056000031530857
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.71
+  },
+  {
+   "image": "460_l2",
+   "patient": "460",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9077000021934509,
+    0.04605000093579292,
+    0.023669999092817307,
+    0.022579999640583992
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3599
+  },
+  {
+   "image": "460_r1",
+   "patient": "460",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.4413299858570099,
+    0.3849399983882904,
+    0.13911999762058258,
+    0.034609999507665634
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7251
+  },
+  {
+   "image": "460_r2",
+   "patient": "460",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6904100179672241,
+    0.10080000013113022,
+    0.12037999927997589,
+    0.08840999752283096
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4112
+  },
+  {
+   "image": "461_l1",
+   "patient": "461",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.51323002576828,
+    0.38611000776290894,
+    0.06362000107765198,
+    0.037039998918771744
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5303
+  },
+  {
+   "image": "461_l2",
+   "patient": "461",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.7506200075149536,
+    0.13989000022411346,
+    0.06224999949336052,
+    0.047240000218153
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8943
+  },
+  {
+   "image": "461_r1",
+   "patient": "461",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.8509399890899658,
+    0.06896000355482101,
+    0.039659999310970306,
+    0.04042999818921089
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6706
+  },
+  {
+   "image": "461_r2",
+   "patient": "461",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.6280199885368347,
+    0.28481999039649963,
+    0.05469999834895134,
+    0.03246000036597252
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8687
+  },
+  {
+   "image": "462_l1",
+   "patient": "462",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.725350022315979,
+    0.24457000195980072,
+    0.0181099995970726,
+    0.011959999799728394
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8189
+  },
+  {
+   "image": "462_l2",
+   "patient": "462",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.5257099866867065,
+    0.32291001081466675,
+    0.11957000195980072,
+    0.03181999921798706
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8806
+  },
+  {
+   "image": "462_r1",
+   "patient": "462",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.753059983253479,
+    0.11027999967336655,
+    0.06965000182390213,
+    0.0670199990272522
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7094
+  },
+  {
+   "image": "462_r2",
+   "patient": "462",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6840599775314331,
+    0.13325999677181244,
+    0.11032000184059143,
+    0.07236000150442123
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7158
+  },
+  {
+   "image": "463_l1",
+   "patient": "463",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.7159000039100647,
+    0.1291700005531311,
+    0.07670000195503235,
+    0.07823000103235245
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7256
+  },
+  {
+   "image": "463_l2",
+   "patient": "463",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.6074000000953674,
+    0.12897999584674835,
+    0.11281000077724457,
+    0.15081000328063965
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4294
+  },
+  {
+   "image": "463_r1",
+   "patient": "463",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.2659299969673157,
+    0.14424000680446625,
+    0.3729900121688843,
+    0.216839998960495
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4302
+  },
+  {
+   "image": "463_r2",
+   "patient": "463",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6014999747276306,
+    0.10790000110864639,
+    0.12297999858856201,
+    0.1676200032234192
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3747
+  },
+  {
+   "image": "464_l1",
+   "patient": "464",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8412399888038635,
+    0.06168999895453453,
+    0.05383000150322914,
+    0.04323999956250191
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4436
+  },
+  {
+   "image": "464_l2",
+   "patient": "464",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8603000044822693,
+    0.06785000115633011,
+    0.02865000069141388,
+    0.04320000112056732
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2409
+  },
+  {
+   "image": "464_r1",
+   "patient": "464",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9548599720001221,
+    0.03440999984741211,
+    0.004360000137239695,
+    0.006370000075548887
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6451
+  },
+  {
+   "image": "464_r2",
+   "patient": "464",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9061999917030334,
+    0.06948000192642212,
+    0.008170000277459621,
+    0.01614999957382679
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6448
+  },
+  {
+   "image": "465_l1",
+   "patient": "465",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.4744099974632263,
+    0.3641600012779236,
+    0.12212999910116196,
+    0.03928999975323677
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6938
+  },
+  {
+   "image": "465_l2",
+   "patient": "465",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.34431999921798706,
+    0.40786999464035034,
+    0.1720000058412552,
+    0.07581000030040741
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7521
+  },
+  {
+   "image": "465_r1",
+   "patient": "465",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.012919999659061432,
+    0.2815999984741211,
+    0.5788599848747253,
+    0.12661999464035034
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.837
+  },
+  {
+   "image": "465_r2",
+   "patient": "465",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.050850000232458115,
+    0.263729989528656,
+    0.5224599838256836,
+    0.16297000646591187
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8647
+  },
+  {
+   "image": "466_l1",
+   "patient": "466",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.7824000120162964,
+    0.15873000025749207,
+    0.036249998956918716,
+    0.022609999403357506
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7905
+  },
+  {
+   "image": "466_l2",
+   "patient": "466",
+   "grade5": 1,
+   "quality_ok": 0,
+   "probs": [
+    0.36893001198768616,
+    0.5269899964332581,
+    0.06992000341415405,
+    0.03415999934077263
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8509
+  },
+  {
+   "image": "466_r1",
+   "patient": "466",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.1785299926996231,
+    0.5326200127601624,
+    0.24178999662399292,
+    0.04706000164151192
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6775
+  },
+  {
+   "image": "466_r2",
+   "patient": "466",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.13283999264240265,
+    0.5595700144767761,
+    0.24674999713897705,
+    0.060830000787973404
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7535
+  },
+  {
+   "image": "467_l1",
+   "patient": "467",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7526400089263916,
+    0.16213999688625336,
+    0.06655000150203705,
+    0.01867000013589859
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7914
+  },
+  {
+   "image": "467_l2",
+   "patient": "467",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8116999864578247,
+    0.12257000058889389,
+    0.03488999977707863,
+    0.03085000067949295
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4397
+  },
+  {
+   "image": "467_r1",
+   "patient": "467",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9177799820899963,
+    0.049890000373125076,
+    0.017240000888705254,
+    0.015080000273883343
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5755
+  },
+  {
+   "image": "467_r2",
+   "patient": "467",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8877900242805481,
+    0.0434500016272068,
+    0.03719000145792961,
+    0.03156999871134758
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4077
+  },
+  {
+   "image": "468_l1",
+   "patient": "468",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.028780000284314156,
+    0.22793999314308167,
+    0.6110000014305115,
+    0.13228000700473785
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5647
+  },
+  {
+   "image": "468_l2",
+   "patient": "468",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.059130001813173294,
+    0.39186999201774597,
+    0.47047001123428345,
+    0.07852999866008759
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7119
+  },
+  {
+   "image": "468_r1",
+   "patient": "468",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.0693499967455864,
+    0.37435999512672424,
+    0.47551000118255615,
+    0.08077999949455261
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6769
+  },
+  {
+   "image": "468_r2",
+   "patient": "468",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.0025100000202655792,
+    0.08270999789237976,
+    0.8305400013923645,
+    0.08423999696969986
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8965
+  },
+  {
+   "image": "469_l1",
+   "patient": "469",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.96697998046875,
+    0.02402999997138977,
+    0.003930000122636557,
+    0.005059999879449606
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7792
+  },
+  {
+   "image": "469_l2",
+   "patient": "469",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9478700160980225,
+    0.039730001240968704,
+    0.00610999995842576,
+    0.006289999932050705
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7804
+  },
+  {
+   "image": "469_r1",
+   "patient": "469",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8792099952697754,
+    0.0841900035738945,
+    0.018689999356865883,
+    0.017909999936819077
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.652
+  },
+  {
+   "image": "469_r2",
+   "patient": "469",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9646700024604797,
+    0.022779999300837517,
+    0.004519999958574772,
+    0.008030000142753124
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.556
+  },
+  {
+   "image": "470_l1",
+   "patient": "470",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.6611599922180176,
+    0.17371000349521637,
+    0.10626000165939331,
+    0.058880001306533813
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6095
+  },
+  {
+   "image": "470_l2",
+   "patient": "470",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.5803999900817871,
+    0.2648800015449524,
+    0.12898999452590942,
+    0.02572000026702881
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9144
+  },
+  {
+   "image": "470_r1",
+   "patient": "470",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.6013500094413757,
+    0.11145000159740448,
+    0.25334998965263367,
+    0.03384999930858612
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8881
+  },
+  {
+   "image": "470_r2",
+   "patient": "470",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7388799786567688,
+    0.132750004529953,
+    0.10001999884843826,
+    0.028349999338388443
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.92
+  },
+  {
+   "image": "471_l1",
+   "patient": "471",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.842989981174469,
+    0.09784000366926193,
+    0.028289999812841415,
+    0.030880000442266464
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.628
+  },
+  {
+   "image": "471_l2",
+   "patient": "471",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8801199793815613,
+    0.06485000252723694,
+    0.022910000756382942,
+    0.0321200005710125
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6028
+  },
+  {
+   "image": "471_r1",
+   "patient": "471",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.10123000293970108,
+    0.18411999940872192,
+    0.4581199884414673,
+    0.2565400004386902
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6982
+  },
+  {
+   "image": "471_r2",
+   "patient": "471",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.75559002161026,
+    0.07511000335216522,
+    0.059700001031160355,
+    0.1096000000834465
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4824
+  },
+  {
+   "image": "472_l1",
+   "patient": "472",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7061600089073181,
+    0.2585499882698059,
+    0.02679000049829483,
+    0.008489999920129776
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.8307
+  },
+  {
+   "image": "472_l2",
+   "patient": "472",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9578499794006348,
+    0.036490000784397125,
+    0.0019600000232458115,
+    0.003700000001117587
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.8186
+  },
+  {
+   "image": "472_r1",
+   "patient": "472",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9274399876594543,
+    0.044690001755952835,
+    0.014519999735057354,
+    0.01334999967366457
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.8089
+  },
+  {
+   "image": "472_r2",
+   "patient": "472",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8728100061416626,
+    0.11720000207424164,
+    0.004569999873638153,
+    0.005419999826699495
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9213
+  },
+  {
+   "image": "473_l1",
+   "patient": "473",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.08156000077724457,
+    0.6987699866294861,
+    0.17531000077724457,
+    0.044360000640153885
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7977
+  },
+  {
+   "image": "473_l2",
+   "patient": "473",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.061069998890161514,
+    0.8349599838256836,
+    0.08218999952077866,
+    0.021779999136924744
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8328
+  },
+  {
+   "image": "473_r1",
+   "patient": "473",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.5979899764060974,
+    0.22367000579833984,
+    0.11116000264883041,
+    0.06718999892473221
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.577
+  },
+  {
+   "image": "473_r2",
+   "patient": "473",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.14439000189304352,
+    0.6574100255966187,
+    0.16537000238895416,
+    0.032829999923706055
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5644
+  },
+  {
+   "image": "474_l1",
+   "patient": "474",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.10468000173568726,
+    0.29745998978614807,
+    0.4065999984741211,
+    0.19125999510288239
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.669
+  },
+  {
+   "image": "474_l2",
+   "patient": "474",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.02070000022649765,
+    0.09675999730825424,
+    0.4693300127983093,
+    0.4132100045681
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8646
+  },
+  {
+   "image": "474_r1",
+   "patient": "474",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.8819900155067444,
+    0.08890999853610992,
+    0.019190000370144844,
+    0.009909999556839466
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8257
+  },
+  {
+   "image": "474_r2",
+   "patient": "474",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.9189599752426147,
+    0.05906999856233597,
+    0.01257999986410141,
+    0.009390000253915787
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8046
+  },
+  {
+   "image": "475_l1",
+   "patient": "475",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8986200094223022,
+    0.08675999939441681,
+    0.008510000072419643,
+    0.00610999995842576
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.65
+  },
+  {
+   "image": "475_l2",
+   "patient": "475",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.1656399965286255,
+    0.7010499835014343,
+    0.10836999863386154,
+    0.024949999526143074
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7142
+  },
+  {
+   "image": "475_r1",
+   "patient": "475",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8920300006866455,
+    0.08868999779224396,
+    0.010739999823272228,
+    0.008539999835193157
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.712
+  },
+  {
+   "image": "475_r2",
+   "patient": "475",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.6358399987220764,
+    0.2128800004720688,
+    0.10864999890327454,
+    0.04261999949812889
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9001
+  },
+  {
+   "image": "476_l1",
+   "patient": "476",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8404899835586548,
+    0.12351000308990479,
+    0.02281999960541725,
+    0.013179999776184559
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8634
+  },
+  {
+   "image": "476_l2",
+   "patient": "476",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7341799736022949,
+    0.22362999618053436,
+    0.023420000448822975,
+    0.018769999966025352
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9025
+  },
+  {
+   "image": "476_r1",
+   "patient": "476",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.846560001373291,
+    0.10847000032663345,
+    0.025599999353289604,
+    0.019379999488592148
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6128
+  },
+  {
+   "image": "476_r2",
+   "patient": "476",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.5469099879264832,
+    0.3726300001144409,
+    0.05372000113129616,
+    0.026729999110102654
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8624
+  },
+  {
+   "image": "477_l1",
+   "patient": "477",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9076899886131287,
+    0.07051999866962433,
+    0.010710000060498714,
+    0.011070000007748604
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4985
+  },
+  {
+   "image": "477_l2",
+   "patient": "477",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9468700289726257,
+    0.03886000066995621,
+    0.007000000216066837,
+    0.007269999943673611
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6785
+  },
+  {
+   "image": "477_r1",
+   "patient": "477",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9348000288009644,
+    0.04707999899983406,
+    0.00798999983817339,
+    0.010130000300705433
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6396
+  },
+  {
+   "image": "477_r2",
+   "patient": "477",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9150199890136719,
+    0.06582000106573105,
+    0.010479999706149101,
+    0.0086899995803833
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.746
+  },
+  {
+   "image": "478_l1",
+   "patient": "478",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8631299734115601,
+    0.09527000039815903,
+    0.021530000492930412,
+    0.020069999620318413
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.559
+  },
+  {
+   "image": "478_l2",
+   "patient": "478",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7860999703407288,
+    0.13646000623703003,
+    0.043310001492500305,
+    0.03413999825716019
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6161
+  },
+  {
+   "image": "478_r1",
+   "patient": "478",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8289899826049805,
+    0.09532999992370605,
+    0.04193999990820885,
+    0.03375000134110451
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5243
+  },
+  {
+   "image": "478_r2",
+   "patient": "478",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9009100198745728,
+    0.048250000923871994,
+    0.027140000835061073,
+    0.02370000071823597
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5612
+  },
+  {
+   "image": "479_l1",
+   "patient": "479",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7030500173568726,
+    0.10785999894142151,
+    0.09853000193834305,
+    0.09055999666452408
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4853
+  },
+  {
+   "image": "479_l2",
+   "patient": "479",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8779199719429016,
+    0.04656999930739403,
+    0.0488400012254715,
+    0.026669999584555626
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7185
+  },
+  {
+   "image": "479_r1",
+   "patient": "479",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.825439989566803,
+    0.06857000291347504,
+    0.06312000006437302,
+    0.04287000000476837
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6614
+  },
+  {
+   "image": "479_r2",
+   "patient": "479",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8604599833488464,
+    0.055410001426935196,
+    0.053119998425245285,
+    0.03101000003516674
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6681
+  },
+  {
+   "image": "480_l1",
+   "patient": "480",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.27344998717308044,
+    0.31540998816490173,
+    0.3591099977493286,
+    0.05203999951481819
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7813
+  },
+  {
+   "image": "480_l2",
+   "patient": "480",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.363180011510849,
+    0.22464999556541443,
+    0.27524998784065247,
+    0.13691000640392303
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.2351
+  },
+  {
+   "image": "480_r1",
+   "patient": "480",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.6096100211143494,
+    0.2558499872684479,
+    0.09775999933481216,
+    0.03677999973297119
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8881
+  },
+  {
+   "image": "480_r2",
+   "patient": "480",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.9018800258636475,
+    0.05502999946475029,
+    0.024219999089837074,
+    0.018869999796152115
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6136
+  },
+  {
+   "image": "481_l1",
+   "patient": "481",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.10548999905586243,
+    0.22123000025749207,
+    0.32774999737739563,
+    0.3455300033092499
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.6588
+  },
+  {
+   "image": "481_l2",
+   "patient": "481",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.03068999946117401,
+    0.10123000293970108,
+    0.49156999588012695,
+    0.37650999426841736
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7072
+  },
+  {
+   "image": "481_r1",
+   "patient": "481",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.3065199851989746,
+    0.19609999656677246,
+    0.3115899860858917,
+    0.18579000234603882
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4295
+  },
+  {
+   "image": "481_r2",
+   "patient": "481",
+   "grade5": 3,
+   "quality_ok": 0,
+   "probs": [
+    0.02263999916613102,
+    0.2726899981498718,
+    0.620419979095459,
+    0.08425000309944153
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.809
+  },
+  {
+   "image": "482_l1",
+   "patient": "482",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.06746000051498413,
+    0.7971799969673157,
+    0.11242999881505966,
+    0.022929999977350235
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7843
+  },
+  {
+   "image": "482_l2",
+   "patient": "482",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.31812000274658203,
+    0.582360029220581,
+    0.06857000291347504,
+    0.030950000509619713
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7728
+  },
+  {
+   "image": "482_r1",
+   "patient": "482",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.6839900016784668,
+    0.2661600112915039,
+    0.025340000167489052,
+    0.02450999990105629
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.735
+  },
+  {
+   "image": "482_r2",
+   "patient": "482",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.7619500160217285,
+    0.17949000000953674,
+    0.034049998968839645,
+    0.02452000044286251
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7484
+  },
+  {
+   "image": "483_l1",
+   "patient": "483",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9650800228118896,
+    0.023420000448822975,
+    0.004629999864846468,
+    0.00687999976798892
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8169
+  },
+  {
+   "image": "483_l2",
+   "patient": "483",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9769099950790405,
+    0.013880000449717045,
+    0.0027699999045580626,
+    0.006440000142902136
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5938
+  },
+  {
+   "image": "483_r1",
+   "patient": "483",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9419500231742859,
+    0.030260000377893448,
+    0.01090999972075224,
+    0.01686999946832657
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.4357
+  },
+  {
+   "image": "483_r2",
+   "patient": "483",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9773600101470947,
+    0.014840000309050083,
+    0.0026599999982863665,
+    0.0051299999468028545
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7735
+  },
+  {
+   "image": "484_l1",
+   "patient": "484",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.6971700191497803,
+    0.16625000536441803,
+    0.1054299995303154,
+    0.03116000071167946
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9159
+  },
+  {
+   "image": "484_l2",
+   "patient": "484",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7513800263404846,
+    0.12947000563144684,
+    0.09064000099897385,
+    0.028510000556707382
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.915
+  },
+  {
+   "image": "484_r1",
+   "patient": "484",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6301800012588501,
+    0.08313000202178955,
+    0.15115000307559967,
+    0.13553999364376068
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3301
+  },
+  {
+   "image": "484_r2",
+   "patient": "484",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8307899832725525,
+    0.08698999881744385,
+    0.04399000108242035,
+    0.03822999820113182
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4644
+  },
+  {
+   "image": "485_l1",
+   "patient": "485",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.5094299912452698,
+    0.44648998975753784,
+    0.03254000097513199,
+    0.011529999785125256
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9257
+  },
+  {
+   "image": "485_l2",
+   "patient": "485",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8768699765205383,
+    0.10044000297784805,
+    0.011070000007748604,
+    0.011629999615252018
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6897
+  },
+  {
+   "image": "485_r1",
+   "patient": "485",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.7501699924468994,
+    0.22145000100135803,
+    0.019519999623298645,
+    0.008849999867379665
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8072
+  },
+  {
+   "image": "485_r2",
+   "patient": "485",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.7976700067520142,
+    0.1667799949645996,
+    0.019929999485611916,
+    0.015610000118613243
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8526
+  },
+  {
+   "image": "486_l1",
+   "patient": "486",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9144700169563293,
+    0.0354899987578392,
+    0.03116999939084053,
+    0.018869999796152115
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7813
+  },
+  {
+   "image": "486_l2",
+   "patient": "486",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9527699947357178,
+    0.025949999690055847,
+    0.011380000039935112,
+    0.009909999556839466
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7252
+  },
+  {
+   "image": "486_r1",
+   "patient": "486",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.3334699869155884,
+    0.19176000356674194,
+    0.28192999958992004,
+    0.19283999502658844
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3988
+  },
+  {
+   "image": "486_r2",
+   "patient": "486",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6725599765777588,
+    0.09494999796152115,
+    0.13548000156879425,
+    0.09701000154018402
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4457
+  },
+  {
+   "image": "487_l1",
+   "patient": "487",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8081700205802917,
+    0.07096999883651733,
+    0.07992000132799149,
+    0.04094000160694122
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5878
+  },
+  {
+   "image": "487_l2",
+   "patient": "487",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8204200267791748,
+    0.05000999942421913,
+    0.06437999755144119,
+    0.06518000364303589
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5696
+  },
+  {
+   "image": "487_r1",
+   "patient": "487",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.3587599992752075,
+    0.14729000627994537,
+    0.21247999370098114,
+    0.28147000074386597
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3485
+  },
+  {
+   "image": "487_r2",
+   "patient": "487",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6936299800872803,
+    0.091839998960495,
+    0.11382000148296356,
+    0.10070999711751938
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.4024
+  },
+  {
+   "image": "488_l1",
+   "patient": "488",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9577800035476685,
+    0.0221599992364645,
+    0.01051000040024519,
+    0.009560000151395798
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7308
+  },
+  {
+   "image": "488_l2",
+   "patient": "488",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9709200263023376,
+    0.02142000012099743,
+    0.002529999939724803,
+    0.0051299999468028545
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6177
+  },
+  {
+   "image": "488_r1",
+   "patient": "488",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8859800100326538,
+    0.07677000015974045,
+    0.024620000272989273,
+    0.012629999779164791
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7748
+  },
+  {
+   "image": "488_r2",
+   "patient": "488",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8047500252723694,
+    0.1155799999833107,
+    0.039329998195171356,
+    0.04033999890089035
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.6326
+  },
+  {
+   "image": "489_l1",
+   "patient": "489",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8743000030517578,
+    0.06689000129699707,
+    0.038770001381635666,
+    0.0200399998575449
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7859
+  },
+  {
+   "image": "489_l2",
+   "patient": "489",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8573099970817566,
+    0.04170000180602074,
+    0.04619999974966049,
+    0.05479000136256218
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5745
+  },
+  {
+   "image": "489_r1",
+   "patient": "489",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.842739999294281,
+    0.03246999904513359,
+    0.04500000178813934,
+    0.07979000359773636
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.68
+  },
+  {
+   "image": "489_r2",
+   "patient": "489",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8836899995803833,
+    0.06421999633312225,
+    0.02597999945282936,
+    0.026110000908374786
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.5497
+  },
+  {
+   "image": "490_l1",
+   "patient": "490",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7058899998664856,
+    0.18095000088214874,
+    0.05618000030517578,
+    0.05697999894618988
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9078
+  },
+  {
+   "image": "490_l2",
+   "patient": "490",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7171000242233276,
+    0.18065999448299408,
+    0.07457999885082245,
+    0.027659999206662178
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9162
+  },
+  {
+   "image": "490_r1",
+   "patient": "490",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.9034299850463867,
+    0.07280000299215317,
+    0.01561999972909689,
+    0.008150000125169754
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8458
+  },
+  {
+   "image": "490_r2",
+   "patient": "490",
+   "grade5": 1,
+   "quality_ok": 1,
+   "probs": [
+    0.7217599749565125,
+    0.2097100019454956,
+    0.04340000078082085,
+    0.025119999423623085
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9416
+  },
+  {
+   "image": "491_l1",
+   "patient": "491",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8680899739265442,
+    0.1080700010061264,
+    0.014600000344216824,
+    0.009239999577403069
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7458
+  },
+  {
+   "image": "491_l2",
+   "patient": "491",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7734699845314026,
+    0.19469000399112701,
+    0.017349999397993088,
+    0.01448999997228384
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8041
+  },
+  {
+   "image": "491_r1",
+   "patient": "491",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.5964199900627136,
+    0.23943999409675598,
+    0.11037000268697739,
+    0.053769998252391815
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8004
+  },
+  {
+   "image": "491_r2",
+   "patient": "491",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8016300201416016,
+    0.15622000396251678,
+    0.021609999239444733,
+    0.02054000087082386
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8993
+  },
+  {
+   "image": "492_l1",
+   "patient": "492",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.26642999053001404,
+    0.47350001335144043,
+    0.22484999895095825,
+    0.03522000089287758
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7924
+  },
+  {
+   "image": "492_l2",
+   "patient": "492",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.03864999860525131,
+    0.22201000154018402,
+    0.6624299883842468,
+    0.07689999788999557
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8428
+  },
+  {
+   "image": "492_r1",
+   "patient": "492",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.019290000200271606,
+    0.3225800096988678,
+    0.5766100287437439,
+    0.08150999993085861
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8942
+  },
+  {
+   "image": "492_r2",
+   "patient": "492",
+   "grade5": 3,
+   "quality_ok": 1,
+   "probs": [
+    0.0024999999441206455,
+    0.05861999839544296,
+    0.6705399751663208,
+    0.26833000779151917
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7475
+  },
+  {
+   "image": "493_l1",
+   "patient": "493",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.8309100270271301,
+    0.062300000339746475,
+    0.0771000012755394,
+    0.029689999297261238
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9059
+  },
+  {
+   "image": "493_l2",
+   "patient": "493",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9707099795341492,
+    0.020430000498890877,
+    0.003389999968931079,
+    0.00546000013127923
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.779
+  },
+  {
+   "image": "493_r1",
+   "patient": "493",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.93545001745224,
+    0.03413999825716019,
+    0.017839999869465828,
+    0.012570000253617764
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7263
+  },
+  {
+   "image": "493_r2",
+   "patient": "493",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.940750002861023,
+    0.035610001534223557,
+    0.013319999910891056,
+    0.010329999960958958
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.7422
+  },
+  {
+   "image": "494_l1",
+   "patient": "494",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9362800121307373,
+    0.03013000078499317,
+    0.020400000736117363,
+    0.01319000031799078
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9058
+  },
+  {
+   "image": "494_l2",
+   "patient": "494",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9557399749755859,
+    0.03271999955177307,
+    0.005009999964386225,
+    0.0065299998968839645
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.863
+  },
+  {
+   "image": "494_r1",
+   "patient": "494",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9243299961090088,
+    0.0466499999165535,
+    0.017160000279545784,
+    0.011869999580085278
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8693
+  },
+  {
+   "image": "494_r2",
+   "patient": "494",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.9415900111198425,
+    0.039239998906850815,
+    0.010259999893605709,
+    0.008910000324249268
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9153
+  },
+  {
+   "image": "495_l1",
+   "patient": "495",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.4936000108718872,
+    0.37097999453544617,
+    0.11396999657154083,
+    0.021449999883770943
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9091
+  },
+  {
+   "image": "495_l2",
+   "patient": "495",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7923200130462646,
+    0.14749999344348907,
+    0.04165999963879585,
+    0.018519999459385872
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9467
+  },
+  {
+   "image": "495_r1",
+   "patient": "495",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7939599752426147,
+    0.14698000252246857,
+    0.04512999951839447,
+    0.013919999822974205
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8822
+  },
+  {
+   "image": "495_r2",
+   "patient": "495",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6011899709701538,
+    0.2697699964046478,
+    0.10350000113248825,
+    0.025539999827742577
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.93
+  },
+  {
+   "image": "496_l1",
+   "patient": "496",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9166200160980225,
+    0.05781000107526779,
+    0.014310000464320183,
+    0.011250000447034836
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8209
+  },
+  {
+   "image": "496_l2",
+   "patient": "496",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8648999929428101,
+    0.0801599994301796,
+    0.02223999984562397,
+    0.03269999846816063
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.7099
+  },
+  {
+   "image": "496_r1",
+   "patient": "496",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7609300017356873,
+    0.10127999633550644,
+    0.09443999826908112,
+    0.04334999993443489
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.7973
+  },
+  {
+   "image": "496_r2",
+   "patient": "496",
+   "grade5": 0,
+   "quality_ok": 1,
+   "probs": [
+    0.7471299767494202,
+    0.19181999564170837,
+    0.02483999915421009,
+    0.03621000051498413
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8539
+  },
+  {
+   "image": "497_l1",
+   "patient": "497",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8833500146865845,
+    0.06894999742507935,
+    0.023029999807476997,
+    0.02466999925673008
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3365
+  },
+  {
+   "image": "497_l2",
+   "patient": "497",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.6749500036239624,
+    0.08186999708414078,
+    0.11879000067710876,
+    0.12438999861478806
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3943
+  },
+  {
+   "image": "497_r1",
+   "patient": "497",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.7150800228118896,
+    0.10417000204324722,
+    0.09425999969244003,
+    0.08649999648332596
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.3683
+  },
+  {
+   "image": "497_r2",
+   "patient": "497",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9302499890327454,
+    0.03853999823331833,
+    0.01348000019788742,
+    0.017729999497532845
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.3138
+  },
+  {
+   "image": "498_l1",
+   "patient": "498",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.2918800115585327,
+    0.379720002412796,
+    0.26579999923706055,
+    0.06261000037193298
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7951
+  },
+  {
+   "image": "498_l2",
+   "patient": "498",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.005249999929219484,
+    0.1139099970459938,
+    0.7288399934768677,
+    0.15199999511241913
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8515
+  },
+  {
+   "image": "498_r1",
+   "patient": "498",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.03545999899506569,
+    0.33776000142097473,
+    0.5532199740409851,
+    0.07355000078678131
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.881
+  },
+  {
+   "image": "498_r2",
+   "patient": "498",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.0037499999161809683,
+    0.11407999694347382,
+    0.7651500105857849,
+    0.11702000349760056
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.8338
+  },
+  {
+   "image": "499_l1",
+   "patient": "499",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.5485000014305115,
+    0.273499995470047,
+    0.1308099925518036,
+    0.047189999371767044
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.7762
+  },
+  {
+   "image": "499_l2",
+   "patient": "499",
+   "grade5": 2,
+   "quality_ok": 1,
+   "probs": [
+    0.269679993391037,
+    0.44769999384880066,
+    0.23243999481201172,
+    0.05017999932169914
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8788
+  },
+  {
+   "image": "499_r1",
+   "patient": "499",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.26840999722480774,
+    0.40832000970840454,
+    0.24598999321460724,
+    0.07727999985218048
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8438
+  },
+  {
+   "image": "499_r2",
+   "patient": "499",
+   "grade5": 2,
+   "quality_ok": 0,
+   "probs": [
+    0.017570000141859055,
+    0.3292500078678131,
+    0.6097699999809265,
+    0.04340999945998192
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8978
+  },
+  {
+   "image": "500_l1",
+   "patient": "500",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9289000034332275,
+    0.03272999823093414,
+    0.021959999576210976,
+    0.01641000062227249
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5488
+  },
+  {
+   "image": "500_l2",
+   "patient": "500",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.8970100283622742,
+    0.034449998289346695,
+    0.0400100015103817,
+    0.028529999777674675
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5044
+  },
+  {
+   "image": "500_r1",
+   "patient": "500",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9217000007629395,
+    0.029090000316500664,
+    0.024150000885128975,
+    0.025059999898076057
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5325
+  },
+  {
+   "image": "500_r2",
+   "patient": "500",
+   "grade5": 0,
+   "quality_ok": 0,
+   "probs": [
+    0.9161700010299683,
+    0.03130999952554703,
+    0.02831999957561493,
+    0.024210000410676003
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.5243
+  }
+ ]
+}

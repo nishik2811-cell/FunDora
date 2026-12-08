@@ -1,0 +1,6 @@
+dme_label,dme_prob,error,gradable,grade,id,issues,label,needs_review,referable,referable_prob,row,uncertainty
+No,0.1776,,True,no_dr,1915,,No DR,True,False,0.1757,0,high
+Yes,0.382,,True,moderate,1648,,Moderate NPDR,True,True,0.7417,1,moderate
+Yes,0.9315,,True,moderate,1219,,Moderate NPDR,True,True,0.9782,2,moderate
+No,0.1873,,True,no_dr,1261,,Moderate NPDR,True,False,0.4137,3,high
+Yes,0.2758,,True,no_dr,1132,,Moderate NPDR,True,False,0.4626,4,high

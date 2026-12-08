@@ -1,0 +1,22 @@
+services:
+  fundora:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DR_ORIGIN: ${DR_ORIGIN:-http://localhost:8000}
+      DR_SECURE_COOKIES: ${DR_SECURE_COOKIES:-false}
+      DR_COPILOT_PROVIDER: ${DR_COPILOT_PROVIDER:-ollama}
+      DR_COPILOT_OLLAMA_MODEL: ${DR_COPILOT_OLLAMA_MODEL:-qwen3:8b}
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - fundora-data:/app/data
+      - ./ml/models:/app/models:ro
+    restart: unless-stopped
+    stop_grace_period: 2m
+volumes:
+  fundora-data:

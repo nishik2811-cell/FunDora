@@ -1,0 +1,94 @@
+@import "@fontsource/atkinson-hyperlegible-next/400.css";
+@import "@fontsource/atkinson-hyperlegible-next/600.css";
+@import "@fontsource/atkinson-hyperlegible-next/700.css";
+@import "@fontsource/atkinson-hyperlegible-mono/400.css";
+@import "@fontsource/noto-sans-devanagari/400.css";
+@import "@fontsource/noto-sans-devanagari/600.css";
+@import "tailwindcss";
+
+/*
+  Design tokens. Identity: a clinical instrument. Cool mineral paper for the record, a dark capture pane
+  for the fundus (like the camera's own screen), fluorescein teal as the single accent.
+  Severity colours are ordered and used only for grades, never as decoration.
+*/
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+
+  --color-paper: #eef1ef;       /* page ground */
+  --color-sheet: #fbfcfb;       /* raised surfaces: record sheets, tables */
+  --color-ink: #13232a;         /* primary text */
+  --color-ink-2: #4f6169;       /* secondary text */
+  --color-ink-3: #7b8b91;       /* tertiary, placeholders */
+  --color-rule: #d3dbd8;        /* borders, dividers */
+  --color-rule-2: #e3e8e6;
+  --color-accent: #0b7a68;      /* fluorescein teal: primary actions, focus, links */
+  --color-accent-ink: #075a4d;
+  --color-accent-wash: #dcefea;
+  --color-pane: #0c1417;        /* image viewer */
+  --color-pane-2: #172227;
+  --color-pane-ink: #c9d6d6;
+
+  /* Ordered severity scale (ICDR): none -> mild -> moderate -> severe/PDR. Plus 'unassessed'. */
+  --color-g0: #2f7d5b;
+  --color-g0-wash: #dff0e6;
+  --color-g1: #7f8a1e;
+  --color-g1-wash: #eef0d4;
+  --color-g2: #b7790a;
+  --color-g2-wash: #f8ebcf;
+  --color-g3: #b8400e;
+  --color-g3-wash: #f8e0d4;
+  --color-gx: #67757b;
+  --color-gx-wash: #e5eaeb;
+
+  --color-danger: #a3271f;
+  --color-danger-wash: #f7e1de;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+}
+
+:root {
+  color-scheme: light;
+  font-size: 16px;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "tnum" 1; /* tabular numerals: values line up in tables and readouts */
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--color-accent-wash);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Type scale (1.2 minor third on 16px). Headings stay in the same family; weight carries hierarchy. */
+@utility text-display { font-size: 2.488rem; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; }
+@utility text-h1 { font-size: 1.728rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; }
+@utility text-h2 { font-size: 1.2rem; line-height: 1.3; font-weight: 600; }
+@utility text-body { font-size: 1rem; line-height: 1.55; }
+@utility text-small { font-size: 0.875rem; line-height: 1.45; }
+@utility text-micro { font-size: 0.75rem; line-height: 1.35; }

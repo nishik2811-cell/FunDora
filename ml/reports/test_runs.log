@@ -1,0 +1,2 @@
+2026-11-18T01:41:03 file=dr-sample.parquet sha=d0db17ba60ab model=efficientnet_b0-384-ens15-20261118-cbd874a4
+  NOTE: dr-sample.parquet = training rows 0-4 (byte-identical images). Format/pipeline check only, NOT a held-out accuracy estimate.

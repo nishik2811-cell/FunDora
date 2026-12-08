@@ -1,0 +1,36 @@
+scripts/.demo-logs/
+
+# Python / Node build and environments (also ignored per-folder)
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.pytest_cache/
+
+# Secrets and local config. Commit .env.example, never .env
+.env
+.env.*
+!.env.example
+frontend/e2e/test-users.env
+
+# Datasets, databases, uploaded images: never commit patient-derived or licensed data
+ml/data/
+backend/data/
+*.parquet
+*.db
+*.sqlite
+
+# Trained weights and training outputs: too large for git; publish the served model as a GitHub Release asset
+ml/models/*
+!ml/models/README.md
+ml/runs/
+*.pt
+*.pth
+*.npy
+
+# Test artifacts
+frontend/test-results/
+frontend/playwright-report/
+
+# Release archives (attach to GitHub Releases instead)
+*.zip
