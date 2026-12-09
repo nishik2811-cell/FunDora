@@ -34,7 +34,7 @@ placeholder.
 ```bash
 cd backend
 python3 -m venv .venv
-.venv/bin/pip install -e '.[test,agents]'
+.venv/bin/pip install -c constraints.txt -e '.[test,agents]'   # constraints.txt = the versions CI tests
 .venv/bin/pip install -r ../ml/requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
 mkdir -p data && .venv/bin/alembic upgrade head
 .venv/bin/python -m app.cli YOUR_USERNAME --name "Your Name" --role reviewer   # prompts for a password
@@ -114,6 +114,10 @@ cd backend && PYTHONPATH=. .venv/bin/python -m pytest app tests -q   # backend, 
 cd frontend && npx playwright install chromium                        # once
 cd frontend && e2e/run_isolated.sh                                    # end-to-end tests on a throwaway database
 ```
+
+CI (`.github/workflows/ci.yml`) runs on every push to `main` and every pull request: backend and API tests, ML inference
+contract tests, migrations, an OpenAPI drift check, and frontend lint and build. It needs no secrets or model weights;
+the weight-dependent tests (`test_live_inference`, `test_parity`) and the end-to-end tests run locally only.
 
 The end-to-end tests drive the real app and model: upload both eyes, check results, review, and download the PDF;
 reject a corrupt image; mark a non-fundus image ungradable. `run_isolated.sh` starts its own backend and frontend on a

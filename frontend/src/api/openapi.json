@@ -81,6 +81,891 @@
     }
    }
   },
+  "/api/screenings": {
+   "post": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Submit",
+    "operationId": "submit_api_screenings_post",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "multipart/form-data": {
+       "schema": {
+        "$ref": "#/components/schemas/Body_submit_api_screenings_post"
+       }
+      }
+     }
+    },
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScreeningOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Screenings",
+    "operationId": "screenings_api_screenings_get",
+    "parameters": [
+     {
+      "name": "status",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Status"
+      }
+     },
+     {
+      "name": "grade",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Grade"
+      }
+     },
+     {
+      "name": "referral",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Referral"
+      }
+     },
+     {
+      "name": "review_status",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "enum": [
+          "not_required",
+          "pending",
+          "reviewed"
+         ],
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Review Status"
+      }
+     },
+     {
+      "name": "q",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string",
+         "maxLength": 100
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Q"
+      }
+     },
+     {
+      "name": "page",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "default": 1,
+       "title": "Page"
+      }
+     },
+     {
+      "name": "page_size",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "maximum": 100,
+       "minimum": 1,
+       "default": 20,
+       "title": "Page Size"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScreeningPage"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/screenings/batch": {
+   "post": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Batch Submit",
+    "operationId": "batch_submit_api_screenings_batch_post",
+    "requestBody": {
+     "content": {
+      "multipart/form-data": {
+       "schema": {
+        "$ref": "#/components/schemas/Body_batch_submit_api_screenings_batch_post"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/BatchOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/screenings/{id}": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Screening",
+    "operationId": "screening_api_screenings__id__get",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScreeningOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/patients": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Patients",
+    "operationId": "patients_api_patients_get",
+    "parameters": [
+     {
+      "name": "q",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string",
+         "maxLength": 100
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Q"
+      }
+     },
+     {
+      "name": "page",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "default": 1,
+       "title": "Page"
+      }
+     },
+     {
+      "name": "page_size",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "maximum": 100,
+       "minimum": 1,
+       "default": 20,
+       "title": "Page Size"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/PatientPage"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/patients/{id}/screenings": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "History",
+    "operationId": "history_api_patients__id__screenings_get",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     },
+     {
+      "name": "page",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "default": 1,
+       "title": "Page"
+      }
+     },
+     {
+      "name": "page_size",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "maximum": 100,
+       "minimum": 1,
+       "default": 20,
+       "title": "Page Size"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScreeningPage"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/images/{id}/{kind}": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Image",
+    "operationId": "image_api_images__id___kind__get",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     },
+     {
+      "name": "kind",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Kind"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/screenings/{id}/reviews": {
+   "post": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Review",
+    "operationId": "review_api_screenings__id__reviews_post",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ReviewInput"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ReviewOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/screenings/{id}/report.pdf": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Report",
+    "operationId": "report_api_screenings__id__report_pdf_get",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/batches/{id}": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Batch",
+    "operationId": "batch_api_batches__id__get",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/BatchOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/batches/{id}/results.csv": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Batch Csv",
+    "operationId": "batch_csv_api_batches__id__results_csv_get",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/analytics": {
+   "get": {
+    "tags": [
+     "screenings"
+    ],
+    "summary": "Analytics",
+    "operationId": "analytics_api_analytics_get",
+    "parameters": [
+     {
+      "name": "from",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "From"
+      }
+     },
+     {
+      "name": "to",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "date-time"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "To"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/screenings/{id}/agent-run": {
+   "get": {
+    "tags": [
+     "workflow"
+    ],
+    "summary": "Agent Run",
+    "operationId": "agent_run_api_screenings__id__agent_run_get",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/screenings/{id}/workflow/resume": {
+   "post": {
+    "tags": [
+     "workflow"
+    ],
+    "summary": "Resume",
+    "operationId": "resume_api_screenings__id__workflow_resume_post",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Id"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ResumeInput"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/followups": {
+   "get": {
+    "tags": [
+     "workflow"
+    ],
+    "summary": "Followups",
+    "operationId": "followups_api_followups_get",
+    "parameters": [
+     {
+      "name": "status",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Status"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/copilot/status": {
+   "get": {
+    "tags": [
+     "copilot"
+    ],
+    "summary": "Status",
+    "operationId": "status_api_copilot_status_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/copilot/messages": {
+   "post": {
+    "tags": [
+     "copilot"
+    ],
+    "summary": "Messages",
+    "operationId": "messages_api_copilot_messages_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/MessageIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "/api/health": {
    "get": {
     "tags": [
@@ -134,6 +1019,271 @@
     ],
     "title": "AuthOut"
    },
+   "BatchItemOut": {
+    "properties": {
+     "index": {
+      "type": "integer",
+      "title": "Index"
+     },
+     "screening_id": {
+      "type": "string",
+      "title": "Screening Id"
+     },
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "error": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Error"
+     }
+    },
+    "type": "object",
+    "required": [
+     "index",
+     "screening_id",
+     "status",
+     "error"
+    ],
+    "title": "BatchItemOut"
+   },
+   "BatchOut": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "total": {
+      "type": "integer",
+      "title": "Total"
+     },
+     "completed": {
+      "type": "integer",
+      "title": "Completed"
+     },
+     "failed": {
+      "type": "integer",
+      "title": "Failed"
+     },
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/BatchItemOut"
+      },
+      "type": "array",
+      "title": "Items"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "status",
+     "total",
+     "completed",
+     "failed",
+     "items"
+    ],
+    "title": "BatchOut"
+   },
+   "Body_batch_submit_api_screenings_batch_post": {
+    "properties": {
+     "manifest": {
+      "type": "string",
+      "maxLength": 20000,
+      "title": "Manifest"
+     },
+     "consent_recorded": {
+      "type": "boolean",
+      "title": "Consent Recorded"
+     },
+     "files[]": {
+      "items": {
+       "type": "string",
+       "format": "binary",
+       "contentMediaType": "application/octet-stream"
+      },
+      "type": "array",
+      "title": "Files[]"
+     }
+    },
+    "type": "object",
+    "required": [
+     "manifest",
+     "consent_recorded",
+     "files[]"
+    ],
+    "title": "Body_batch_submit_api_screenings_batch_post"
+   },
+   "Body_submit_api_screenings_post": {
+    "properties": {
+     "consent_recorded": {
+      "type": "boolean",
+      "title": "Consent Recorded"
+     },
+     "patient_ref": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 100
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Patient Ref"
+     },
+     "left": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "binary",
+        "contentMediaType": "application/octet-stream"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Left"
+     },
+     "right": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "binary",
+        "contentMediaType": "application/octet-stream"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Right"
+     }
+    },
+    "type": "object",
+    "required": [
+     "consent_recorded"
+    ],
+    "title": "Body_submit_api_screenings_post"
+   },
+   "EyeResult": {
+    "properties": {
+     "image_id": {
+      "type": "string",
+      "title": "Image Id"
+     },
+     "eye": {
+      "type": "string",
+      "enum": [
+       "left",
+       "right",
+       "unknown"
+      ],
+      "title": "Eye"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "queued",
+       "processing",
+       "completed",
+       "failed"
+      ],
+      "title": "Status"
+     },
+     "analysis": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Analysis"
+     },
+     "original_url": {
+      "type": "string",
+      "title": "Original Url"
+     },
+     "cam_url": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Cam Url"
+     },
+     "error": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Error"
+     }
+    },
+    "type": "object",
+    "required": [
+     "image_id",
+     "eye",
+     "status",
+     "analysis",
+     "original_url",
+     "cam_url",
+     "error"
+    ],
+    "title": "EyeResult"
+   },
+   "EyeReview": {
+    "properties": {
+     "image_id": {
+      "type": "string",
+      "title": "Image Id"
+     },
+     "grade": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Grade"
+     },
+     "comment": {
+      "type": "string",
+      "maxLength": 4000,
+      "title": "Comment",
+      "default": ""
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+     "image_id"
+    ],
+    "title": "EyeReview"
+   },
    "HTTPValidationError": {
     "properties": {
      "detail": {
@@ -169,6 +1319,357 @@
      "password"
     ],
     "title": "Login"
+   },
+   "MessageIn": {
+    "properties": {
+     "conversation_id": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 64
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Conversation Id"
+     },
+     "screening_id": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 64
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Screening Id"
+     },
+     "message": {
+      "type": "string",
+      "maxLength": 4000,
+      "minLength": 1,
+      "title": "Message"
+     }
+    },
+    "type": "object",
+    "required": [
+     "message"
+    ],
+    "title": "MessageIn"
+   },
+   "PatientPage": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/PatientSummary"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "total": {
+      "type": "integer",
+      "title": "Total"
+     },
+     "page": {
+      "type": "integer",
+      "title": "Page"
+     },
+     "page_size": {
+      "type": "integer",
+      "title": "Page Size"
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "total",
+     "page",
+     "page_size"
+    ],
+    "title": "PatientPage"
+   },
+   "PatientSummary": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "reference": {
+      "type": "string",
+      "title": "Reference"
+     },
+     "screenings": {
+      "type": "integer",
+      "title": "Screenings"
+     },
+     "last_screened_at": {
+      "type": "string",
+      "title": "Last Screened At"
+     },
+     "last_status": {
+      "type": "string",
+      "title": "Last Status"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "reference",
+     "screenings",
+     "last_screened_at",
+     "last_status"
+    ],
+    "title": "PatientSummary"
+   },
+   "ResumeInput": {
+    "properties": {
+     "expected_revision": {
+      "type": "integer",
+      "minimum": 1.0,
+      "title": "Expected Revision"
+     },
+     "review_id": {
+      "type": "string",
+      "title": "Review Id"
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+     "expected_revision",
+     "review_id"
+    ],
+    "title": "ResumeInput"
+   },
+   "ReviewInput": {
+    "properties": {
+     "expected_revision": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Expected Revision"
+     },
+     "eye_results": {
+      "items": {
+       "$ref": "#/components/schemas/EyeReview"
+      },
+      "type": "array",
+      "maxItems": 50,
+      "minItems": 1,
+      "title": "Eye Results"
+     },
+     "referral_status": {
+      "type": "string",
+      "enum": [
+       "none",
+       "referred",
+       "seen",
+       "declined"
+      ],
+      "title": "Referral Status"
+     },
+     "comment": {
+      "type": "string",
+      "maxLength": 4000,
+      "title": "Comment",
+      "default": ""
+     }
+    },
+    "additionalProperties": false,
+    "type": "object",
+    "required": [
+     "expected_revision",
+     "eye_results",
+     "referral_status"
+    ],
+    "title": "ReviewInput"
+   },
+   "ReviewOut": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "screening_id": {
+      "type": "string",
+      "title": "Screening Id"
+     },
+     "revision": {
+      "type": "integer",
+      "title": "Revision"
+     },
+     "reviewer_id": {
+      "type": "string",
+      "title": "Reviewer Id"
+     },
+     "created_at": {
+      "type": "string",
+      "title": "Created At"
+     },
+     "eye_results": {
+      "items": {
+       "$ref": "#/components/schemas/EyeReview"
+      },
+      "type": "array",
+      "title": "Eye Results"
+     },
+     "referral_status": {
+      "type": "string",
+      "enum": [
+       "none",
+       "referred",
+       "seen",
+       "declined"
+      ],
+      "title": "Referral Status"
+     },
+     "comment": {
+      "type": "string",
+      "title": "Comment"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "screening_id",
+     "revision",
+     "reviewer_id",
+     "created_at",
+     "eye_results",
+     "referral_status",
+     "comment"
+    ],
+    "title": "ReviewOut"
+   },
+   "ScreeningOut": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "patient_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Patient Id"
+     },
+     "patient_ref": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Patient Ref"
+     },
+     "created_at": {
+      "type": "string",
+      "title": "Created At"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "queued",
+       "processing",
+       "completed",
+       "partially_failed",
+       "failed"
+      ],
+      "title": "Status"
+     },
+     "revision": {
+      "type": "integer",
+      "title": "Revision"
+     },
+     "eyes": {
+      "items": {
+       "$ref": "#/components/schemas/EyeResult"
+      },
+      "type": "array",
+      "title": "Eyes"
+     },
+     "referral": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Referral"
+     },
+     "review_status": {
+      "type": "string",
+      "enum": [
+       "not_required",
+       "pending",
+       "reviewed"
+      ],
+      "title": "Review Status"
+     },
+     "reviews": {
+      "items": {
+       "$ref": "#/components/schemas/ReviewOut"
+      },
+      "type": "array",
+      "title": "Reviews"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "patient_id",
+     "patient_ref",
+     "created_at",
+     "status",
+     "revision",
+     "eyes",
+     "referral",
+     "review_status",
+     "reviews"
+    ],
+    "title": "ScreeningOut"
+   },
+   "ScreeningPage": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/ScreeningOut"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "total": {
+      "type": "integer",
+      "title": "Total"
+     },
+     "page": {
+      "type": "integer",
+      "title": "Page"
+     },
+     "page_size": {
+      "type": "integer",
+      "title": "Page Size"
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "total",
+     "page",
+     "page_size"
+    ],
+    "title": "ScreeningPage"
    },
    "UserOut": {
     "properties": {

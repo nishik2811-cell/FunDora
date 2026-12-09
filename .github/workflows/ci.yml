@@ -1,0 +1,93 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  backend:
+    name: Backend, API and inference contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      PYTHONPATH: .
+      # No weights in CI: ml/models holds only a README, so the model reports "not ready" and the
+      # weight-dependent tests (test_live_inference, test_parity) skip. No API keys or Ollama are needed.
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14" # matches Dockerfile.backend
+          cache: pip
+          cache-dependency-path: |
+            backend/pyproject.toml
+            backend/constraints.txt
+            ml/requirements.txt
+
+      - name: Install pinned dependencies (CPU-only PyTorch)
+        run: >-
+          pip install -c constraints.txt -e '.[test,agents]' -r ../ml/requirements.txt
+          --extra-index-url https://download.pytorch.org/whl/cpu
+
+      - name: Check inference dependencies import
+        # The contract tests use pytest.importorskip; fail loudly instead of skipping silently.
+        run: python -c "import torch, torchvision, timm, cv2, numpy; print('torch', torch.__version__)"
+
+      - name: ML inference contract tests
+        run: python -m pytest tests/test_inference_contract.py -q -rs
+
+      - name: Backend and API tests
+        run: python -m pytest tests app -q -rs --deselect tests/test_inference_contract.py
+
+      - name: Database migrations apply cleanly
+        env:
+          DR_DATABASE_URL: sqlite:///${{ runner.temp }}/ci.db
+        run: alembic upgrade head && alembic check
+
+      - name: OpenAPI schema is up to date
+        working-directory: .
+        run: |
+          PYTHONPATH=backend python scripts/export_openapi.py
+          git diff --exit-code -- frontend/src/api/openapi.json || {
+            echo "::error file=frontend/src/api/openapi.json::Stale API schema. Run scripts/export_openapi.py and 'npm run api:types', then commit."
+            exit 1
+          }
+
+  frontend:
+    name: Frontend lint and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24 # matches Dockerfile.backend
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - run: npm ci
+      - run: npm run lint
+      - name: Type-check and build
+        run: npm run build

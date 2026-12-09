@@ -47,11 +47,11 @@ src/pages/      Landing, Login, Dashboard, NewScreening, Results, ReviewQueue, P
 src/i18n.tsx    English + Hindi copy (Hindi clinical text is flagged as not yet clinically reviewed)
 ```
 
-Regenerate API types after backend schema changes:
+Regenerate API types after backend schema changes (CI fails if `openapi.json` is stale):
 
 ```bash
-cd backend && PYTHONPATH=. .venv/bin/python -c "import json; from app.main import create_app; from app.config import Settings; json.dump(create_app(Settings(database_url='sqlite://'), run_worker=False).openapi(), open('../frontend/src/api/openapi.json','w'), indent=1)"
-cd ../frontend && npm run api:types
+PYTHONPATH=backend backend/.venv/bin/python scripts/export_openapi.py
+cd frontend && npm run api:types
 ```
 
 ## Behaviour notes

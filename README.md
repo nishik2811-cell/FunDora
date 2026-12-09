@@ -1,5 +1,7 @@
 # FunDora
 
+[![CI](https://github.com/nishik2811-cell/fundora/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nishik2811-cell/fundora/actions/workflows/ci.yml)
+
 **AI-assisted diabetic retinopathy screening, from fundus photo to clinician sign-off.**
 
 ![FunDora landing page](docs/screenshots/landing.png)
@@ -50,7 +52,7 @@ for new cameras. Full evaluation: [docs/ml.md](docs/ml.md).
 ```bash
 # backend (Python 3.12+)
 cd backend && python3 -m venv .venv
-.venv/bin/pip install -e '.[test,agents]' -r ../ml/requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+.venv/bin/pip install -c constraints.txt -e '.[test,agents]' -r ../ml/requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
 mkdir -p data && .venv/bin/alembic upgrade head
 .venv/bin/python -m app.cli admin --name "Admin" --role admin
 DR_ORIGIN=http://localhost:5173 PYTHONPATH=. .venv/bin/uvicorn app.main:create_app --factory --port 8000
