@@ -48,7 +48,7 @@ def _prep(args):
     clean = rgb.copy()
     clean[~m] = 0
     crop, _ = crop_square(clean, geometry(m))
-    return np.asarray(Image.fromarray(crop).resize((size, size), Image.BICUBIC))
+    return np.asarray(Image.fromarray(crop).resize((size, size), Image.BICUBIC)).transpose(2, 0, 1)
 
 
 def load(data: Path, size: int):
@@ -56,12 +56,14 @@ def load(data: Path, size: int):
     from multiprocessing import Pool
     rows = list(csv.DictReader(open(data / "labels.csv")))
     jobs = [(data / "images" / r["file"], size) for r in rows]
+    x = torch.empty((len(jobs), 3, size, size), dtype=torch.uint8)  # filled in place: thousands of images, one copy
     if len(jobs) > 500:
         with Pool(12) as pool:
-            imgs = pool.map(_prep, jobs, chunksize=32)
+            for i, im in enumerate(pool.imap(_prep, jobs, chunksize=32)):
+                x[i] = torch.from_numpy(im.copy())
     else:
-        imgs = [_prep(j) for j in jobs]
-    x = torch.from_numpy(np.stack(imgs)).permute(0, 3, 1, 2).contiguous()  # uint8 N,3,H,W
+        for i, j in enumerate(jobs):
+            x[i] = torch.from_numpy(_prep(j).copy())
     grade = torch.tensor([GRADES.index(GRADE4[r["dr_category"]]) if r["dr_category"] in GRADE5 else -1 for r in rows])
     dme = torch.tensor([{"Yes": 1, "No": 0}.get(r["macular_edema"], -1) for r in rows])
     # Gradability: 0/1 where known, -1 (masked from the loss) for external images that carry no quality label
@@ -69,6 +71,23 @@ def load(data: Path, size: int):
     gradable = torch.tensor([0 if r["dr_category"] == "Ungradable" else
                              (-1 if r.get("source") and not r.get("image_quality") else 1) for r in rows])
     return rows, x, grade, dme, gradable
+
+
+def add_external(extra: str, size: int, x, *labels):
+    """Append comma-separated external dataset dirs after our own images."""
+    dirs = [Path(e) for e in extra.split(",")]
+    at = len(x)
+    total = at + sum(len(list(csv.DictReader(open(d / "labels.csv")))) for d in dirs)
+    own, x = x, torch.empty((total, *x.shape[1:]), dtype=torch.uint8)
+    x[:at] = own
+    for d in dirs:  # one set at a time, so memory never holds every set twice
+        _, xe, *more = load(d, size)
+        x[at:at + len(xe)] = xe
+        at += len(xe)
+        labels = [torch.cat([a, b]) for a, b in zip(labels, more)]
+        del xe
+    assert at == total == len(labels[0])
+    return x, *labels
 
 
 import importlib.util as _ilu  # noqa: E402
@@ -235,26 +254,28 @@ def derived(out, cal):
     }
 
 
-def run_cv(name, size, epochs, data, seeds=1, tag=None, extra=None, save=False, lr=2e-4, bs=16):
+def run_cv(name, size, epochs, data, seeds=1, tag=None, extra=None, save=False, lr=2e-4, bs=16, resume=False):
     """Nested grouped CV. With seeds>1 each fold trains several models and evaluates their averaged outputs
     (the ensemble that would be served). `extra` = a decoded external dataset (same labels.csv layout) that is
-    appended to the *training* part of every fold only: never to inner validation or the outer test fold."""
+    appended to the *training* part of every fold only: never to inner validation or the outer test fold.
+    `resume` reuses the fold models already in the run folder. Every model is seeded on its own, so the rest train as
+    they would have; pass the same settings as the interrupted run."""
     tag = tag or f"{name}_{size}" + (f"_s{seeds}" if seeds > 1 else "") + ("_x" + "+".join(Path(e).name for e in extra.split(",")) if extra else "")
     rows, x, grade, dme, gradable = load(data, size)
     n = len(rows)
     ids = np.array([r["id"] for r in rows])
     strat = np.where(grade.numpy() >= 2, 1, np.where(grade.numpy() >= 0, 0, 2))  # non-ref / ref / ungradable
     if extra:  # one or more external dataset dirs, comma-separated
-        parts = [load(Path(e), size)[1:] for e in extra.split(",")]
-        x = torch.cat([x] + [p[0] for p in parts])
-        grade, dme, gradable = (torch.cat([t] + [p[i] for p in parts]) for i, t in ((1, grade), (2, dme), (3, gradable)))
+        x, grade, dme, gradable = add_external(extra, size, x, grade, dme, gradable)
         extra_idx = np.arange(n, len(x))
     else:
         extra_idx = np.arange(0)
     save_dir = ROOT / "runs" / f"cv_{tag}"
     if save:
         save_dir.mkdir(parents=True, exist_ok=True)
-    logf = open(ROOT / "runs" / f"finetune_{tag}.log", "w")
+    ep_path = save_dir / "epochs.json"  # best epoch of each saved model
+    ep_done = json.loads(ep_path.read_text()) if resume else {}
+    logf = open(ROOT / "runs" / f"finetune_{tag}.log", "a" if resume else "w")
 
     def log(s):
         print(s, flush=True)
@@ -273,12 +294,21 @@ def run_cv(name, size, epochs, data, seeds=1, tag=None, extra=None, save=False, 
         log(f"fold {k}: train {len(itr)} ({len(extra_idx)} external) / inner-val {len(iva)} / test {len(te)}")
         va_outs, te_outs, eps = [], [], []
         for s_ in range(seeds):
-            model, ep = train(name, x, grade, dme, gradable, itr, iva, epochs, seed=k * 100 + s_, log=log, lr=lr, bs=bs)
+            key = f"fold{k}_seed{s_}"
+            reuse = key in ep_done
+            if reuse:
+                model, ep = Net(name).to(DEVICE).to(memory_format=torch.channels_last), ep_done[key]
+                model.load_state_dict(torch.load(save_dir / f"{key}.pt", map_location=DEVICE, weights_only=True))
+                log(f"  {key}: reusing saved model (best epoch {ep})")
+            else:
+                model, ep = train(name, x, grade, dme, gradable, itr, iva, epochs, seed=k * 100 + s_, log=log, lr=lr, bs=bs)
             va_outs.append(predict(model, x[iva]))
             te_outs.append(predict(model, x[te]))
             eps.append(ep)
-            if save:
-                torch.save(model.state_dict(), save_dir / f"fold{k}_seed{s_}.pt")
+            if save and not reuse:
+                torch.save(model.state_dict(), save_dir / f"{key}.pt")
+                ep_done[key] = ep
+                ep_path.write_text(json.dumps(ep_done))  # written after the weights, so a listed model is complete
             del model
             torch.cuda.empty_cache() if DEVICE == "cuda" else None
         ep = int(np.median(eps))
@@ -416,6 +446,7 @@ if __name__ == "__main__":
     ap.add_argument("--tag")
     ap.add_argument("--extra", help="decoded external dataset dir, training folds only")
     ap.add_argument("--save", action="store_true", help="keep fold models for export")
+    ap.add_argument("--resume", action="store_true", help="continue an interrupted --save run (same settings)")
     ap.add_argument("--lr", type=float, default=2e-4)
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--note", default="dr-training-dataset.parquet (204 images, 146 patients)")
@@ -424,7 +455,7 @@ if __name__ == "__main__":
     ap.add_argument("--data", default=str(ROOT / "data"))
     a = ap.parse_args()
     if a.mode == "cv":
-        run_cv(a.name, a.size, a.epochs or 25, Path(a.data), a.seeds, a.tag, a.extra, a.save, a.lr, a.bs)
+        run_cv(a.name, a.size, a.epochs or 25, Path(a.data), a.seeds, a.tag, a.extra, a.save, a.lr, a.bs, a.resume)
     elif a.mode == "export":
         run_export(a.name, a.note)
     else:

@@ -1,0 +1,129 @@
+{
+ "dataset": "Messidor-2, adjudicated grades (research and education only)",
+ "model_version": "efficientnet_b0-384-ens15-20261225-a02e1998",
+ "threshold_referable": 0.59,
+ "grade_support_5class": [
+  1017,
+  270,
+  347,
+  75,
+  35
+ ],
+ "all_images": {
+  "subset": "all images (quality gate ignored)",
+  "n_images": 1744,
+  "n_patients": 874,
+  "referable_prevalence": 0.262,
+  "referable_auc": 0.946,
+  "referable_auc_ci95": [
+   0.932,
+   0.958
+  ],
+  "referable_sensitivity": 0.67,
+  "referable_specificity": 0.965,
+  "referable_f1": 0.757,
+  "referable_confusion": [
+   [
+    1242,
+    45
+   ],
+   [
+    151,
+    306
+   ]
+  ],
+  "any_dr_auc": 0.871,
+  "grade4_weighted_f1": 0.695,
+  "grade4_macro_f1": 0.549,
+  "grade4_qwk": 0.749,
+  "grade4_confusion": [
+   [
+    921,
+    39,
+    56,
+    1
+   ],
+   [
+    182,
+    68,
+    20,
+    0
+   ],
+   [
+    31,
+    89,
+    227,
+    0
+   ],
+   [
+    1,
+    0,
+    79,
+    30
+   ]
+  ]
+ },
+ "gate_passed": {
+  "subset": "images the app's quality gate accepts",
+  "n_images": 1480,
+  "n_patients": 776,
+  "referable_prevalence": 0.257,
+  "referable_auc": 0.953,
+  "referable_auc_ci95": [
+   0.939,
+   0.965
+  ],
+  "referable_sensitivity": 0.656,
+  "referable_specificity": 0.975,
+  "referable_f1": 0.76,
+  "referable_confusion": [
+   [
+    1072,
+    27
+   ],
+   [
+    131,
+    250
+   ]
+  ],
+  "any_dr_auc": 0.868,
+  "grade4_weighted_f1": 0.692,
+  "grade4_macro_f1": 0.555,
+  "grade4_qwk": 0.76,
+  "grade4_confusion": [
+   [
+    782,
+    36,
+    36,
+    1
+   ],
+   [
+    169,
+    62,
+    13,
+    0
+   ],
+   [
+    25,
+    81,
+    183,
+    0
+   ],
+   [
+    0,
+    0,
+    65,
+    27
+   ]
+  ]
+ },
+ "quality_gate": {
+  "rejected": 267,
+  "of": 1748,
+  "label": "Messidor-2 adjudicated as ungradable",
+  "inadequate_images": 4,
+  "inadequate_rejected": 3,
+  "adequate_rejected": 264
+ },
+ "per_image_note": "Per-image rows are kept out of git: Messidor-2 may not be redistributed. Rerun ml/external_eval.py to regenerate them."
+}

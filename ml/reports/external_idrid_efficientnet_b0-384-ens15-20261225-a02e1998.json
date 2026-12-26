@@ -1,0 +1,7813 @@
+{
+ "dataset": "IDRiD disease grading, both parts (CC BY 4.0)",
+ "model_version": "efficientnet_b0-384-ens15-20261225-a02e1998",
+ "threshold_referable": 0.59,
+ "grade_support_5class": [
+  167,
+  23,
+  165,
+  91,
+  62
+ ],
+ "all_images": {
+  "subset": "all images (quality gate ignored)",
+  "n_images": 508,
+  "n_patients": 508,
+  "referable_prevalence": 0.626,
+  "referable_auc": 0.954,
+  "referable_auc_ci95": [
+   0.938,
+   0.968
+  ],
+  "referable_sensitivity": 0.84,
+  "referable_specificity": 0.968,
+  "referable_f1": 0.904,
+  "referable_confusion": [
+   [
+    184,
+    6
+   ],
+   [
+    51,
+    267
+   ]
+  ],
+  "any_dr_auc": 0.954,
+  "grade4_weighted_f1": 0.661,
+  "grade4_macro_f1": 0.571,
+  "grade4_qwk": 0.806,
+  "grade4_confusion": [
+   [
+    87,
+    68,
+    11,
+    1
+   ],
+   [
+    5,
+    18,
+    0,
+    0
+   ],
+   [
+    1,
+    39,
+    118,
+    7
+   ],
+   [
+    0,
+    2,
+    62,
+    89
+   ]
+  ]
+ },
+ "gate_passed": {
+  "subset": "images the app's quality gate accepts",
+  "n_images": 476,
+  "n_patients": 476,
+  "referable_prevalence": 0.618,
+  "referable_auc": 0.956,
+  "referable_auc_ci95": [
+   0.94,
+   0.97
+  ],
+  "referable_sensitivity": 0.837,
+  "referable_specificity": 0.984,
+  "referable_f1": 0.906,
+  "referable_confusion": [
+   [
+    179,
+    3
+   ],
+   [
+    48,
+    246
+   ]
+  ],
+  "any_dr_auc": 0.955,
+  "grade4_weighted_f1": 0.667,
+  "grade4_macro_f1": 0.579,
+  "grade4_qwk": 0.82,
+  "grade4_confusion": [
+   [
+    86,
+    64,
+    9,
+    0
+   ],
+   [
+    5,
+    18,
+    0,
+    0
+   ],
+   [
+    1,
+    36,
+    107,
+    5
+   ],
+   [
+    0,
+    2,
+    59,
+    84
+   ]
+  ]
+ },
+ "quality_gate": {
+  "rejected": 32,
+  "of": 508
+ },
+ "per_image": [
+  {
+   "image": "idrid_training_IDRiD_001",
+   "patient": "idrid_training_IDRiD_001",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0007699999841861427,
+    0.014240000396966934,
+    0.5595300197601318,
+    0.42546001076698303
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9739
+  },
+  {
+   "image": "idrid_training_IDRiD_002",
+   "patient": "idrid_training_IDRiD_002",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0015300000086426735,
+    0.03395000100135803,
+    0.6866700053215027,
+    0.2778500020503998
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9833
+  },
+  {
+   "image": "idrid_training_IDRiD_003",
+   "patient": "idrid_training_IDRiD_003",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0010300000431016088,
+    0.35444000363349915,
+    0.6273599863052368,
+    0.017179999500513077
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9897
+  },
+  {
+   "image": "idrid_training_IDRiD_004",
+   "patient": "idrid_training_IDRiD_004",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001230000052601099,
+    0.028389999642968178,
+    0.4011000096797943,
+    0.5692800283432007
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9849
+  },
+  {
+   "image": "idrid_training_IDRiD_005",
+   "patient": "idrid_training_IDRiD_005",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001120000029914081,
+    0.007269999943673611,
+    0.0023499999660998583,
+    0.9892600178718567
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9936
+  },
+  {
+   "image": "idrid_training_IDRiD_006",
+   "patient": "idrid_training_IDRiD_006",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002899999963119626,
+    0.08735000342130661,
+    0.5046300292015076,
+    0.40511998534202576
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9889
+  },
+  {
+   "image": "idrid_training_IDRiD_007",
+   "patient": "idrid_training_IDRiD_007",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.004769999999552965,
+    0.026690000668168068,
+    0.18025000393390656,
+    0.7882900238037109
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9755
+  },
+  {
+   "image": "idrid_training_IDRiD_008",
+   "patient": "idrid_training_IDRiD_008",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0013899999903514981,
+    0.017149999737739563,
+    0.4123699963092804,
+    0.5690900087356567
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9864
+  },
+  {
+   "image": "idrid_training_IDRiD_009",
+   "patient": "idrid_training_IDRiD_009",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0006200000061653554,
+    0.07442999631166458,
+    0.8112000226974487,
+    0.11375000327825546
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9865
+  },
+  {
+   "image": "idrid_training_IDRiD_010",
+   "patient": "idrid_training_IDRiD_010",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.000910000002477318,
+    0.009920000098645687,
+    0.22025999426841736,
+    0.7689099907875061
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9771
+  },
+  {
+   "image": "idrid_training_IDRiD_011",
+   "patient": "idrid_training_IDRiD_011",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0010499999625608325,
+    0.020729999989271164,
+    0.5364699959754944,
+    0.4417499899864197
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9661
+  },
+  {
+   "image": "idrid_training_IDRiD_012",
+   "patient": "idrid_training_IDRiD_012",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003220000071451068,
+    0.022600000724196434,
+    0.5473600029945374,
+    0.4268200099468231
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "idrid_training_IDRiD_013",
+   "patient": "idrid_training_IDRiD_013",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.00279999990016222,
+    0.046640001237392426,
+    0.6792500019073486,
+    0.2713100016117096
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9859
+  },
+  {
+   "image": "idrid_training_IDRiD_014",
+   "patient": "idrid_training_IDRiD_014",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0010999999940395355,
+    0.004569999873638153,
+    0.01865999959409237,
+    0.9756600260734558
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9835
+  },
+  {
+   "image": "idrid_training_IDRiD_015",
+   "patient": "idrid_training_IDRiD_015",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0009299999801442027,
+    0.005510000046342611,
+    0.008080000057816505,
+    0.985480010509491
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.992
+  },
+  {
+   "image": "idrid_training_IDRiD_016",
+   "patient": "idrid_training_IDRiD_016",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0020699999295175076,
+    0.0463699996471405,
+    0.7120699882507324,
+    0.2395000010728836
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9622
+  },
+  {
+   "image": "idrid_training_IDRiD_017",
+   "patient": "idrid_training_IDRiD_017",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0018700000364333391,
+    0.034690000116825104,
+    0.664900004863739,
+    0.29853999614715576
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9625
+  },
+  {
+   "image": "idrid_training_IDRiD_018",
+   "patient": "idrid_training_IDRiD_018",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0017600000137463212,
+    0.11952999979257584,
+    0.7872499823570251,
+    0.09145999699831009
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9808
+  },
+  {
+   "image": "idrid_training_IDRiD_019",
+   "patient": "idrid_training_IDRiD_019",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0013500000350177288,
+    0.038440000265836716,
+    0.7257800102233887,
+    0.2344300001859665
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9821
+  },
+  {
+   "image": "idrid_training_IDRiD_020",
+   "patient": "idrid_training_IDRiD_020",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0006799999973736703,
+    0.05034000054001808,
+    0.8859400153160095,
+    0.06305000185966492
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "idrid_training_IDRiD_022",
+   "patient": "idrid_training_IDRiD_022",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0013099999632686377,
+    0.0026199999265372753,
+    0.06021000072360039,
+    0.9358599781990051
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9834
+  },
+  {
+   "image": "idrid_training_IDRiD_023",
+   "patient": "idrid_training_IDRiD_023",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0010100000072270632,
+    0.1441500037908554,
+    0.6946399807929993,
+    0.1602099984884262
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9855
+  },
+  {
+   "image": "idrid_training_IDRiD_024",
+   "patient": "idrid_training_IDRiD_024",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0010000000474974513,
+    0.042580001056194305,
+    0.8471599817276001,
+    0.10926000028848648
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9757
+  },
+  {
+   "image": "idrid_training_IDRiD_025",
+   "patient": "idrid_training_IDRiD_025",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.006519999820739031,
+    0.07322999835014343,
+    0.8254200220108032,
+    0.09482000023126602
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9746
+  },
+  {
+   "image": "idrid_training_IDRiD_026",
+   "patient": "idrid_training_IDRiD_026",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003229999914765358,
+    0.038509998470544815,
+    0.5864899754524231,
+    0.3717699944972992
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9106
+  },
+  {
+   "image": "idrid_training_IDRiD_027",
+   "patient": "idrid_training_IDRiD_027",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001820000004954636,
+    0.00761000020429492,
+    0.22000999748706818,
+    0.7705600261688232
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9776
+  },
+  {
+   "image": "idrid_training_IDRiD_028",
+   "patient": "idrid_training_IDRiD_028",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0015200000489130616,
+    0.007199999876320362,
+    0.12564000487327576,
+    0.8656399846076965
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9821
+  },
+  {
+   "image": "idrid_training_IDRiD_029",
+   "patient": "idrid_training_IDRiD_029",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0011099999537691474,
+    0.021570000797510147,
+    0.46834999322891235,
+    0.5089700222015381
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9598
+  },
+  {
+   "image": "idrid_training_IDRiD_030",
+   "patient": "idrid_training_IDRiD_030",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.000750000006519258,
+    0.007089999970048666,
+    0.13439999520778656,
+    0.8577700257301331
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9705
+  },
+  {
+   "image": "idrid_training_IDRiD_031",
+   "patient": "idrid_training_IDRiD_031",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002460000105202198,
+    0.026319999247789383,
+    0.22060999274253845,
+    0.7506200075149536
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.8278
+  },
+  {
+   "image": "idrid_training_IDRiD_032",
+   "patient": "idrid_training_IDRiD_032",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0014799999771639705,
+    0.010540000163018703,
+    0.04018000140786171,
+    0.9477999806404114
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9902
+  },
+  {
+   "image": "idrid_training_IDRiD_033",
+   "patient": "idrid_training_IDRiD_033",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0014900000533089042,
+    0.019370000809431076,
+    0.15479999780654907,
+    0.8243399858474731
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9865
+  },
+  {
+   "image": "idrid_training_IDRiD_034",
+   "patient": "idrid_training_IDRiD_034",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0031300000846385956,
+    0.01537999976426363,
+    0.47672000527381897,
+    0.5047699809074402
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9812
+  },
+  {
+   "image": "idrid_training_IDRiD_035",
+   "patient": "idrid_training_IDRiD_035",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0009899999713525176,
+    0.003700000001117587,
+    0.16777999699115753,
+    0.827530026435852
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9652
+  },
+  {
+   "image": "idrid_training_IDRiD_036",
+   "patient": "idrid_training_IDRiD_036",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002300000051036477,
+    0.01616000011563301,
+    0.43393000960350037,
+    0.5476199984550476
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9754
+  },
+  {
+   "image": "idrid_training_IDRiD_037",
+   "patient": "idrid_training_IDRiD_037",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.010809999890625477,
+    0.6208599805831909,
+    0.3519900143146515,
+    0.016330000013113022
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9906
+  },
+  {
+   "image": "idrid_training_IDRiD_038",
+   "patient": "idrid_training_IDRiD_038",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.003590000094845891,
+    0.29802000522613525,
+    0.6320499777793884,
+    0.06633999943733215
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9873
+  },
+  {
+   "image": "idrid_training_IDRiD_039",
+   "patient": "idrid_training_IDRiD_039",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002369999885559082,
+    0.07925999909639359,
+    0.5037000179290771,
+    0.4146699905395508
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9805
+  },
+  {
+   "image": "idrid_training_IDRiD_040",
+   "patient": "idrid_training_IDRiD_040",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0028099999763071537,
+    0.1881600022315979,
+    0.7039200067520142,
+    0.10510999709367752
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9725
+  },
+  {
+   "image": "idrid_training_IDRiD_041",
+   "patient": "idrid_training_IDRiD_041",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0020000000949949026,
+    0.15095999836921692,
+    0.7373600006103516,
+    0.10967999696731567
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9802
+  },
+  {
+   "image": "idrid_training_IDRiD_042",
+   "patient": "idrid_training_IDRiD_042",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001019999966956675,
+    0.1325100064277649,
+    0.8070799708366394,
+    0.059390000998973846
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9834
+  },
+  {
+   "image": "idrid_training_IDRiD_043",
+   "patient": "idrid_training_IDRiD_043",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0041600000113248825,
+    0.37432000041007996,
+    0.5632699728012085,
+    0.058240000158548355
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9768
+  },
+  {
+   "image": "idrid_training_IDRiD_044",
+   "patient": "idrid_training_IDRiD_044",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0020800000056624413,
+    0.05212999880313873,
+    0.7728000283241272,
+    0.17298999428749084
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9612
+  },
+  {
+   "image": "idrid_training_IDRiD_045",
+   "patient": "idrid_training_IDRiD_045",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.004639999940991402,
+    0.44258999824523926,
+    0.5153099894523621,
+    0.037459999322891235
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9899
+  },
+  {
+   "image": "idrid_training_IDRiD_046",
+   "patient": "idrid_training_IDRiD_046",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002199999988079071,
+    0.09729000180959702,
+    0.8160399794578552,
+    0.08445999771356583
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9907
+  },
+  {
+   "image": "idrid_training_IDRiD_047",
+   "patient": "idrid_training_IDRiD_047",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0003100000030826777,
+    0.0062699997797608376,
+    0.8154900074005127,
+    0.17791999876499176
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9898
+  },
+  {
+   "image": "idrid_training_IDRiD_048",
+   "patient": "idrid_training_IDRiD_048",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0006799999973736703,
+    0.012889999896287918,
+    0.7441800236701965,
+    0.24225999414920807
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "idrid_training_IDRiD_049",
+   "patient": "idrid_training_IDRiD_049",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0014600000577047467,
+    0.020400000736117363,
+    0.5001000165939331,
+    0.4780299961566925
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9644
+  },
+  {
+   "image": "idrid_training_IDRiD_050",
+   "patient": "idrid_training_IDRiD_050",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0015999999595806003,
+    0.026969999074935913,
+    0.718500018119812,
+    0.2529299855232239
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9849
+  },
+  {
+   "image": "idrid_training_IDRiD_051",
+   "patient": "idrid_training_IDRiD_051",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0023799999617040157,
+    0.6796900033950806,
+    0.30432000756263733,
+    0.013609999790787697
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9937
+  },
+  {
+   "image": "idrid_training_IDRiD_052",
+   "patient": "idrid_training_IDRiD_052",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0025500000920146704,
+    0.4955900013446808,
+    0.447519987821579,
+    0.054340001195669174
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9857
+  },
+  {
+   "image": "idrid_training_IDRiD_053",
+   "patient": "idrid_training_IDRiD_053",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0007800000021234155,
+    0.005369999911636114,
+    0.18887999653816223,
+    0.8049700260162354
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9695
+  },
+  {
+   "image": "idrid_training_IDRiD_054",
+   "patient": "idrid_training_IDRiD_054",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0008500000112690032,
+    0.0034199999645352364,
+    0.006409999914467335,
+    0.9893199801445007
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9876
+  },
+  {
+   "image": "idrid_training_IDRiD_055",
+   "patient": "idrid_training_IDRiD_055",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0013699999544769526,
+    0.008249999955296516,
+    0.3580299913883209,
+    0.6323500275611877
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9907
+  },
+  {
+   "image": "idrid_training_IDRiD_056",
+   "patient": "idrid_training_IDRiD_056",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0008800000068731606,
+    0.09153000265359879,
+    0.8298500180244446,
+    0.07773000001907349
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.992
+  },
+  {
+   "image": "idrid_training_IDRiD_057",
+   "patient": "idrid_training_IDRiD_057",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0008800000068731606,
+    0.035259999334812164,
+    0.8240699768066406,
+    0.13978999853134155
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9915
+  },
+  {
+   "image": "idrid_training_IDRiD_058",
+   "patient": "idrid_training_IDRiD_058",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0017600000137463212,
+    0.04239000007510185,
+    0.7877799868583679,
+    0.16808000206947327
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9903
+  },
+  {
+   "image": "idrid_training_IDRiD_059",
+   "patient": "idrid_training_IDRiD_059",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00203000009059906,
+    0.07062000036239624,
+    0.8002600073814392,
+    0.12709000706672668
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9836
+  },
+  {
+   "image": "idrid_training_IDRiD_060",
+   "patient": "idrid_training_IDRiD_060",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.018379999324679375,
+    0.75559002161026,
+    0.20645000040531158,
+    0.019579999148845673
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.992
+  },
+  {
+   "image": "idrid_training_IDRiD_061",
+   "patient": "idrid_training_IDRiD_061",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.10978999733924866,
+    0.3440999984741211,
+    0.4739600121974945,
+    0.07214999943971634
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.983
+  },
+  {
+   "image": "idrid_training_IDRiD_062",
+   "patient": "idrid_training_IDRiD_062",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0012400000123307109,
+    0.00937000010162592,
+    0.19101999700069427,
+    0.7983700037002563
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9771
+  },
+  {
+   "image": "idrid_training_IDRiD_063",
+   "patient": "idrid_training_IDRiD_063",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0015300000086426735,
+    0.25562000274658203,
+    0.664330005645752,
+    0.07851999998092651
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9889
+  },
+  {
+   "image": "idrid_training_IDRiD_064",
+   "patient": "idrid_training_IDRiD_064",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0015999999595806003,
+    0.04459000006318092,
+    0.785319983959198,
+    0.1684899926185608
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.983
+  },
+  {
+   "image": "idrid_training_IDRiD_065",
+   "patient": "idrid_training_IDRiD_065",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0030700000934302807,
+    0.12244000285863876,
+    0.5787500143051147,
+    0.29572999477386475
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9885
+  },
+  {
+   "image": "idrid_training_IDRiD_066",
+   "patient": "idrid_training_IDRiD_066",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0014900000533089042,
+    0.0147299999371171,
+    0.6382499933242798,
+    0.3455300033092499
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9755
+  },
+  {
+   "image": "idrid_training_IDRiD_067",
+   "patient": "idrid_training_IDRiD_067",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0008200000156648457,
+    0.0027000000700354576,
+    0.0011599999852478504,
+    0.9953100085258484
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9869
+  },
+  {
+   "image": "idrid_training_IDRiD_068",
+   "patient": "idrid_training_IDRiD_068",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0021699999924749136,
+    0.0552700012922287,
+    0.3844299912452698,
+    0.5581300258636475
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9524
+  },
+  {
+   "image": "idrid_training_IDRiD_069",
+   "patient": "idrid_training_IDRiD_069",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00039999998989515007,
+    0.02044999971985817,
+    0.8581100106239319,
+    0.12104000151157379
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9953
+  },
+  {
+   "image": "idrid_training_IDRiD_070",
+   "patient": "idrid_training_IDRiD_070",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.016790000721812248,
+    0.18574999272823334,
+    0.464819997549057,
+    0.33263999223709106
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9856
+  },
+  {
+   "image": "idrid_training_IDRiD_071",
+   "patient": "idrid_training_IDRiD_071",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0007699999841861427,
+    0.10127999633550644,
+    0.8744300007820129,
+    0.023520000278949738
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9943
+  },
+  {
+   "image": "idrid_training_IDRiD_072",
+   "patient": "idrid_training_IDRiD_072",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0012199999764561653,
+    0.05243999883532524,
+    0.8320000171661377,
+    0.11433999985456467
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9936
+  },
+  {
+   "image": "idrid_training_IDRiD_073",
+   "patient": "idrid_training_IDRiD_073",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0034600000362843275,
+    0.17414000630378723,
+    0.7565199732780457,
+    0.06588000059127808
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9838
+  },
+  {
+   "image": "idrid_training_IDRiD_074",
+   "patient": "idrid_training_IDRiD_074",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0020000000949949026,
+    0.12128999829292297,
+    0.8197100162506104,
+    0.05700000002980232
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9793
+  },
+  {
+   "image": "idrid_training_IDRiD_075",
+   "patient": "idrid_training_IDRiD_075",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0018500000005587935,
+    0.049800001084804535,
+    0.7391800284385681,
+    0.2091600000858307
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9706
+  },
+  {
+   "image": "idrid_training_IDRiD_076",
+   "patient": "idrid_training_IDRiD_076",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0013899999903514981,
+    0.0597199983894825,
+    0.7853400111198425,
+    0.15354999899864197
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9532
+  },
+  {
+   "image": "idrid_training_IDRiD_077",
+   "patient": "idrid_training_IDRiD_077",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002460000105202198,
+    0.008270000107586384,
+    0.322160005569458,
+    0.667110025882721
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9802
+  },
+  {
+   "image": "idrid_training_IDRiD_078",
+   "patient": "idrid_training_IDRiD_078",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0009399999980814755,
+    0.0066999997943639755,
+    0.6081100106239319,
+    0.3842499852180481
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.988
+  },
+  {
+   "image": "idrid_training_IDRiD_079",
+   "patient": "idrid_training_IDRiD_079",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.004269999917596579,
+    0.8325799703598022,
+    0.15547999739646912,
+    0.007679999805986881
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9937
+  },
+  {
+   "image": "idrid_training_IDRiD_080",
+   "patient": "idrid_training_IDRiD_080",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.005900000222027302,
+    0.3961299955844879,
+    0.546459972858429,
+    0.05150999873876572
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9882
+  },
+  {
+   "image": "idrid_training_IDRiD_081",
+   "patient": "idrid_training_IDRiD_081",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.003160000080242753,
+    0.02418000064790249,
+    0.10971000045537949,
+    0.8629500269889832
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8359
+  },
+  {
+   "image": "idrid_training_IDRiD_082",
+   "patient": "idrid_training_IDRiD_082",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.006649999879300594,
+    0.2340400069952011,
+    0.6692900061607361,
+    0.09001000225543976
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9931
+  },
+  {
+   "image": "idrid_training_IDRiD_083",
+   "patient": "idrid_training_IDRiD_083",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0014700000174343586,
+    0.028370000422000885,
+    0.7724199891090393,
+    0.19774000346660614
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9679
+  },
+  {
+   "image": "idrid_training_IDRiD_084",
+   "patient": "idrid_training_IDRiD_084",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.006120000034570694,
+    0.11581999808549881,
+    0.8566499948501587,
+    0.021409999579191208
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9971
+  },
+  {
+   "image": "idrid_training_IDRiD_085",
+   "patient": "idrid_training_IDRiD_085",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0037499999161809683,
+    0.06468000262975693,
+    0.8958200216293335,
+    0.035760000348091125
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9972
+  },
+  {
+   "image": "idrid_training_IDRiD_086",
+   "patient": "idrid_training_IDRiD_086",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0019199999514967203,
+    0.01915000006556511,
+    0.028680000454187393,
+    0.9502500295639038
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9802
+  },
+  {
+   "image": "idrid_training_IDRiD_087",
+   "patient": "idrid_training_IDRiD_087",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001550000044517219,
+    0.024299999698996544,
+    0.8119500279426575,
+    0.16221000254154205
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9761
+  },
+  {
+   "image": "idrid_training_IDRiD_088",
+   "patient": "idrid_training_IDRiD_088",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0013099999632686377,
+    0.03886999934911728,
+    0.7257400155067444,
+    0.2340800017118454
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9914
+  },
+  {
+   "image": "idrid_training_IDRiD_089",
+   "patient": "idrid_training_IDRiD_089",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0024300001095980406,
+    0.006829999852925539,
+    0.019220000132918358,
+    0.9715200066566467
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9638
+  },
+  {
+   "image": "idrid_training_IDRiD_090",
+   "patient": "idrid_training_IDRiD_090",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0018400000408291817,
+    0.028960000723600388,
+    0.47964999079704285,
+    0.48954999446868896
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.959
+  },
+  {
+   "image": "idrid_training_IDRiD_091",
+   "patient": "idrid_training_IDRiD_091",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.015639999881386757,
+    0.5982800126075745,
+    0.3587599992752075,
+    0.027319999411702156
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9927
+  },
+  {
+   "image": "idrid_training_IDRiD_092",
+   "patient": "idrid_training_IDRiD_092",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00215999991632998,
+    0.09412000328302383,
+    0.8365200161933899,
+    0.06719999760389328
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9895
+  },
+  {
+   "image": "idrid_training_IDRiD_093",
+   "patient": "idrid_training_IDRiD_093",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001339999958872795,
+    0.1883399933576584,
+    0.7369300127029419,
+    0.0733800008893013
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9829
+  },
+  {
+   "image": "idrid_training_IDRiD_094",
+   "patient": "idrid_training_IDRiD_094",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0015800000401213765,
+    0.05503999814391136,
+    0.5671499967575073,
+    0.37623998522758484
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9582
+  },
+  {
+   "image": "idrid_training_IDRiD_095",
+   "patient": "idrid_training_IDRiD_095",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0007999999797903001,
+    0.0188400000333786,
+    0.7996199727058411,
+    0.18073999881744385
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9906
+  },
+  {
+   "image": "idrid_training_IDRiD_096",
+   "patient": "idrid_training_IDRiD_096",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0005200000014156103,
+    0.014000000432133675,
+    0.2083899974822998,
+    0.7770900130271912
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.972
+  },
+  {
+   "image": "idrid_training_IDRiD_097",
+   "patient": "idrid_training_IDRiD_097",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0007300000288523734,
+    0.019710000604391098,
+    0.706570029258728,
+    0.2729800045490265
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9778
+  },
+  {
+   "image": "idrid_training_IDRiD_098",
+   "patient": "idrid_training_IDRiD_098",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.00139999995008111,
+    0.009890000335872173,
+    0.2296299934387207,
+    0.7590799927711487
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9738
+  },
+  {
+   "image": "idrid_training_IDRiD_099",
+   "patient": "idrid_training_IDRiD_099",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0013599999947473407,
+    0.00925000011920929,
+    0.2978399991989136,
+    0.6915500164031982
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9769
+  },
+  {
+   "image": "idrid_training_IDRiD_100",
+   "patient": "idrid_training_IDRiD_100",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0012199999764561653,
+    0.008009999990463257,
+    0.12163999676704407,
+    0.86913001537323
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9549
+  },
+  {
+   "image": "idrid_training_IDRiD_101",
+   "patient": "idrid_training_IDRiD_101",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002309999894350767,
+    0.010499999858438969,
+    0.4504599869251251,
+    0.5367299914360046
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.984
+  },
+  {
+   "image": "idrid_training_IDRiD_102",
+   "patient": "idrid_training_IDRiD_102",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0006000000284984708,
+    0.04910999909043312,
+    0.8794400095939636,
+    0.07084999978542328
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9935
+  },
+  {
+   "image": "idrid_training_IDRiD_103",
+   "patient": "idrid_training_IDRiD_103",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0021200000774115324,
+    0.11279000341892242,
+    0.8405699729919434,
+    0.044520001858472824
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.993
+  },
+  {
+   "image": "idrid_training_IDRiD_104",
+   "patient": "idrid_training_IDRiD_104",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0006600000197067857,
+    0.004209999926388264,
+    0.0010600000387057662,
+    0.9940699934959412
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "idrid_training_IDRiD_105",
+   "patient": "idrid_training_IDRiD_105",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.009429999627172947,
+    0.5297200083732605,
+    0.4342699944972992,
+    0.026580000296235085
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9875
+  },
+  {
+   "image": "idrid_training_IDRiD_106",
+   "patient": "idrid_training_IDRiD_106",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00901000015437603,
+    0.4602600038051605,
+    0.46404001116752625,
+    0.06668999791145325
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9715
+  },
+  {
+   "image": "idrid_training_IDRiD_107",
+   "patient": "idrid_training_IDRiD_107",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0014199999859556556,
+    0.19916999340057373,
+    0.7791000008583069,
+    0.0203000009059906
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.985
+  },
+  {
+   "image": "idrid_training_IDRiD_108",
+   "patient": "idrid_training_IDRiD_108",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.005609999876469374,
+    0.429390013217926,
+    0.4610399901866913,
+    0.1039699986577034
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9742
+  },
+  {
+   "image": "idrid_training_IDRiD_109",
+   "patient": "idrid_training_IDRiD_109",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00107999995816499,
+    0.18795999884605408,
+    0.7577900290489197,
+    0.05316999927163124
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9697
+  },
+  {
+   "image": "idrid_training_IDRiD_110",
+   "patient": "idrid_training_IDRiD_110",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0017000000225380063,
+    0.019840000197291374,
+    0.28891998529434204,
+    0.6895400285720825
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.944
+  },
+  {
+   "image": "idrid_training_IDRiD_111",
+   "patient": "idrid_training_IDRiD_111",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0195700004696846,
+    0.3782300055027008,
+    0.4200499951839447,
+    0.18216000497341156
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9518
+  },
+  {
+   "image": "idrid_training_IDRiD_112",
+   "patient": "idrid_training_IDRiD_112",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.00107999995816499,
+    0.02768000029027462,
+    0.619159996509552,
+    0.3520900011062622
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9796
+  },
+  {
+   "image": "idrid_training_IDRiD_113",
+   "patient": "idrid_training_IDRiD_113",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0013800000306218863,
+    0.017389999702572823,
+    0.6539400219917297,
+    0.32728999853134155
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9866
+  },
+  {
+   "image": "idrid_training_IDRiD_114",
+   "patient": "idrid_training_IDRiD_114",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002589999930933118,
+    0.014580000191926956,
+    0.5872399806976318,
+    0.39559000730514526
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9595
+  },
+  {
+   "image": "idrid_training_IDRiD_115",
+   "patient": "idrid_training_IDRiD_115",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0023799999617040157,
+    0.006630000192672014,
+    0.28630000352859497,
+    0.7046899795532227
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9829
+  },
+  {
+   "image": "idrid_training_IDRiD_116",
+   "patient": "idrid_training_IDRiD_116",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0015699999639764428,
+    0.126010000705719,
+    0.8168799877166748,
+    0.05555000156164169
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9873
+  },
+  {
+   "image": "idrid_training_IDRiD_117",
+   "patient": "idrid_training_IDRiD_117",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0032099999953061342,
+    0.16931000351905823,
+    0.7953900098800659,
+    0.03207999840378761
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9915
+  },
+  {
+   "image": "idrid_training_IDRiD_119",
+   "patient": "idrid_training_IDRiD_119",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0014299999456852674,
+    0.00674000009894371,
+    0.06556999683380127,
+    0.9262599945068359
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9763
+  },
+  {
+   "image": "idrid_training_IDRiD_120",
+   "patient": "idrid_training_IDRiD_120",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0025599999353289604,
+    0.06185000017285347,
+    0.743910014629364,
+    0.19167999923229218
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9687
+  },
+  {
+   "image": "idrid_training_IDRiD_121",
+   "patient": "idrid_training_IDRiD_121",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0015899999998509884,
+    0.1257600039243698,
+    0.765250027179718,
+    0.10740000009536743
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9852
+  },
+  {
+   "image": "idrid_training_IDRiD_122",
+   "patient": "idrid_training_IDRiD_122",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0031300000846385956,
+    0.03181999921798706,
+    0.8969299793243408,
+    0.06810999661684036
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9869
+  },
+  {
+   "image": "idrid_training_IDRiD_123",
+   "patient": "idrid_training_IDRiD_123",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0018100000452250242,
+    0.02150999940931797,
+    0.4712800085544586,
+    0.5054000020027161
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.964
+  },
+  {
+   "image": "idrid_training_IDRiD_124",
+   "patient": "idrid_training_IDRiD_124",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0024900001008063555,
+    0.6828799843788147,
+    0.29848000407218933,
+    0.01614999957382679
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9857
+  },
+  {
+   "image": "idrid_training_IDRiD_125",
+   "patient": "idrid_training_IDRiD_125",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0006000000284984708,
+    0.0272000003606081,
+    0.677869975566864,
+    0.29433000087738037
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9756
+  },
+  {
+   "image": "idrid_training_IDRiD_126",
+   "patient": "idrid_training_IDRiD_126",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0020000000949949026,
+    0.23855000734329224,
+    0.655489981174469,
+    0.10395999997854233
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9805
+  },
+  {
+   "image": "idrid_training_IDRiD_127",
+   "patient": "idrid_training_IDRiD_127",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0017900000093504786,
+    0.046470001339912415,
+    0.44078999757766724,
+    0.5109500288963318
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9631
+  },
+  {
+   "image": "idrid_training_IDRiD_128",
+   "patient": "idrid_training_IDRiD_128",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0009399999980814755,
+    0.014159999787807465,
+    0.7645000219345093,
+    0.22040000557899475
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9785
+  },
+  {
+   "image": "idrid_training_IDRiD_129",
+   "patient": "idrid_training_IDRiD_129",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.014720000326633453,
+    0.8317899703979492,
+    0.1444299966096878,
+    0.009060000069439411
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9918
+  },
+  {
+   "image": "idrid_training_IDRiD_130",
+   "patient": "idrid_training_IDRiD_130",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.011210000142455101,
+    0.5033800005912781,
+    0.46254000067710876,
+    0.022870000451803207
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.991
+  },
+  {
+   "image": "idrid_training_IDRiD_131",
+   "patient": "idrid_training_IDRiD_131",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001769999973475933,
+    0.6522200107574463,
+    0.31898999214172363,
+    0.02701999992132187
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.989
+  },
+  {
+   "image": "idrid_training_IDRiD_132",
+   "patient": "idrid_training_IDRiD_132",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0007999999797903001,
+    0.02411000058054924,
+    0.7007200121879578,
+    0.2743600010871887
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9621
+  },
+  {
+   "image": "idrid_training_IDRiD_133",
+   "patient": "idrid_training_IDRiD_133",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.011549999937415123,
+    0.6144199967384338,
+    0.3472999930381775,
+    0.02672000043094158
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9826
+  },
+  {
+   "image": "idrid_training_IDRiD_134",
+   "patient": "idrid_training_IDRiD_134",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.003860000055283308,
+    0.5395200252532959,
+    0.4367400109767914,
+    0.01988000050187111
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9871
+  },
+  {
+   "image": "idrid_training_IDRiD_135",
+   "patient": "idrid_training_IDRiD_135",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.002259999979287386,
+    0.27132999897003174,
+    0.6625499725341797,
+    0.06386999785900116
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9872
+  },
+  {
+   "image": "idrid_training_IDRiD_136",
+   "patient": "idrid_training_IDRiD_136",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.003640000009909272,
+    0.3006100058555603,
+    0.6555399894714355,
+    0.04021000117063522
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9906
+  },
+  {
+   "image": "idrid_training_IDRiD_137",
+   "patient": "idrid_training_IDRiD_137",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.004809999838471413,
+    0.28453999757766724,
+    0.663100004196167,
+    0.04755000025033951
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9741
+  },
+  {
+   "image": "idrid_training_IDRiD_138",
+   "patient": "idrid_training_IDRiD_138",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.0765099972486496,
+    0.5714300274848938,
+    0.3388800024986267,
+    0.01319000031799078
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9974
+  },
+  {
+   "image": "idrid_training_IDRiD_139",
+   "patient": "idrid_training_IDRiD_139",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7207499742507935,
+    0.20705999433994293,
+    0.05187999829649925,
+    0.020309999585151672
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9961
+  },
+  {
+   "image": "idrid_training_IDRiD_140",
+   "patient": "idrid_training_IDRiD_140",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7122399806976318,
+    0.2574000060558319,
+    0.01892000064253807,
+    0.01143999956548214
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9968
+  },
+  {
+   "image": "idrid_training_IDRiD_141",
+   "patient": "idrid_training_IDRiD_141",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.016599999740719795,
+    0.5835000276565552,
+    0.3866899907588959,
+    0.013209999538958073
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "idrid_training_IDRiD_142",
+   "patient": "idrid_training_IDRiD_142",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.08945000171661377,
+    0.6531699895858765,
+    0.20709000527858734,
+    0.0502999983727932
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.996
+  },
+  {
+   "image": "idrid_training_IDRiD_143",
+   "patient": "idrid_training_IDRiD_143",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5803899765014648,
+    0.3785899877548218,
+    0.02979999966919422,
+    0.011219999752938747
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9937
+  },
+  {
+   "image": "idrid_training_IDRiD_144",
+   "patient": "idrid_training_IDRiD_144",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9124400019645691,
+    0.030090000480413437,
+    0.035339999943971634,
+    0.022129999473690987
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9941
+  },
+  {
+   "image": "idrid_training_IDRiD_145",
+   "patient": "idrid_training_IDRiD_145",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8048800230026245,
+    0.0348300002515316,
+    0.13631999492645264,
+    0.023970000445842743
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9966
+  },
+  {
+   "image": "idrid_training_IDRiD_146",
+   "patient": "idrid_training_IDRiD_146",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.45252999663352966,
+    0.032710000872612,
+    0.08146999776363373,
+    0.4332900047302246
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8561
+  },
+  {
+   "image": "idrid_training_IDRiD_147",
+   "patient": "idrid_training_IDRiD_147",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.869700014591217,
+    0.022929999977350235,
+    0.028720000758767128,
+    0.07864999771118164
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8965
+  },
+  {
+   "image": "idrid_training_IDRiD_148",
+   "patient": "idrid_training_IDRiD_148",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.01641000062227249,
+    0.15275999903678894,
+    0.2719300091266632,
+    0.558899998664856
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9517
+  },
+  {
+   "image": "idrid_training_IDRiD_149",
+   "patient": "idrid_training_IDRiD_149",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.020989999175071716,
+    0.4651600122451782,
+    0.48982998728752136,
+    0.024010000750422478
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9948
+  },
+  {
+   "image": "idrid_training_IDRiD_150",
+   "patient": "idrid_training_IDRiD_150",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.015320000238716602,
+    0.5466799736022949,
+    0.4000900089740753,
+    0.03790999948978424
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9943
+  },
+  {
+   "image": "idrid_training_IDRiD_151",
+   "patient": "idrid_training_IDRiD_151",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.016359999775886536,
+    0.6033999919891357,
+    0.3198600113391876,
+    0.0603800006210804
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9896
+  },
+  {
+   "image": "idrid_training_IDRiD_152",
+   "patient": "idrid_training_IDRiD_152",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.030230000615119934,
+    0.8255400061607361,
+    0.1320199966430664,
+    0.012210000306367874
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9922
+  },
+  {
+   "image": "idrid_training_IDRiD_153",
+   "patient": "idrid_training_IDRiD_153",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.01522000040858984,
+    0.4915199875831604,
+    0.46320998668670654,
+    0.03003999963402748
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9667
+  },
+  {
+   "image": "idrid_training_IDRiD_154",
+   "patient": "idrid_training_IDRiD_154",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.048179998993873596,
+    0.8651800155639648,
+    0.07660999894142151,
+    0.010029999539256096
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9898
+  },
+  {
+   "image": "idrid_training_IDRiD_155",
+   "patient": "idrid_training_IDRiD_155",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.6863300204277039,
+    0.2771500051021576,
+    0.026200000196695328,
+    0.01030999980866909
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9884
+  },
+  {
+   "image": "idrid_training_IDRiD_156",
+   "patient": "idrid_training_IDRiD_156",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.13342000544071198,
+    0.6796900033950806,
+    0.16448000073432922,
+    0.02240999974310398
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9958
+  },
+  {
+   "image": "idrid_training_IDRiD_157",
+   "patient": "idrid_training_IDRiD_157",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.6025500297546387,
+    0.23170000314712524,
+    0.1556600034236908,
+    0.010099999606609344
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9968
+  },
+  {
+   "image": "idrid_training_IDRiD_158",
+   "patient": "idrid_training_IDRiD_158",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.16609999537467957,
+    0.641219973564148,
+    0.17643000185489655,
+    0.016259999945759773
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.991
+  },
+  {
+   "image": "idrid_training_IDRiD_159",
+   "patient": "idrid_training_IDRiD_159",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7272899746894836,
+    0.22454999387264252,
+    0.04004000127315521,
+    0.00810999982059002
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9977
+  },
+  {
+   "image": "idrid_training_IDRiD_160",
+   "patient": "idrid_training_IDRiD_160",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.010200000368058681,
+    0.815530002117157,
+    0.163100004196167,
+    0.011169999837875366
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9878
+  },
+  {
+   "image": "idrid_training_IDRiD_161",
+   "patient": "idrid_training_IDRiD_161",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.39612001180648804,
+    0.40182000398635864,
+    0.1874600052833557,
+    0.014589999802410603
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9957
+  },
+  {
+   "image": "idrid_training_IDRiD_162",
+   "patient": "idrid_training_IDRiD_162",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7315999865531921,
+    0.15588000416755676,
+    0.09064999967813492,
+    0.021870000287890434
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9641
+  },
+  {
+   "image": "idrid_training_IDRiD_163",
+   "patient": "idrid_training_IDRiD_163",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.034449998289346695,
+    0.611519992351532,
+    0.30605998635292053,
+    0.047970000654459
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9807
+  },
+  {
+   "image": "idrid_training_IDRiD_164",
+   "patient": "idrid_training_IDRiD_164",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.018939999863505363,
+    0.5074099898338318,
+    0.4573099911212921,
+    0.016349999234080315
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9953
+  },
+  {
+   "image": "idrid_training_IDRiD_165",
+   "patient": "idrid_training_IDRiD_165",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.048250000923871994,
+    0.7456799745559692,
+    0.1936199963092804,
+    0.012450000271201134
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.994
+  },
+  {
+   "image": "idrid_training_IDRiD_166",
+   "patient": "idrid_training_IDRiD_166",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.01576000079512596,
+    0.7501800060272217,
+    0.21371999382972717,
+    0.020339999347925186
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9931
+  },
+  {
+   "image": "idrid_training_IDRiD_167",
+   "patient": "idrid_training_IDRiD_167",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.02201000042259693,
+    0.7822200059890747,
+    0.1844400018453598,
+    0.01133000012487173
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.992
+  },
+  {
+   "image": "idrid_training_IDRiD_168",
+   "patient": "idrid_training_IDRiD_168",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.38899001479148865,
+    0.26353999972343445,
+    0.29357001185417175,
+    0.05389000102877617
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9973
+  },
+  {
+   "image": "idrid_training_IDRiD_169",
+   "patient": "idrid_training_IDRiD_169",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.34953001141548157,
+    0.20444999635219574,
+    0.4267500042915344,
+    0.019269999116659164
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9955
+  },
+  {
+   "image": "idrid_training_IDRiD_170",
+   "patient": "idrid_training_IDRiD_170",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.18738999962806702,
+    0.6352199912071228,
+    0.15592999756336212,
+    0.021460000425577164
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9904
+  },
+  {
+   "image": "idrid_training_IDRiD_171",
+   "patient": "idrid_training_IDRiD_171",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.15995000302791595,
+    0.7932500243186951,
+    0.03680000081658363,
+    0.009999999776482582
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9907
+  },
+  {
+   "image": "idrid_training_IDRiD_172",
+   "patient": "idrid_training_IDRiD_172",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.035590000450611115,
+    0.6917200088500977,
+    0.2625499963760376,
+    0.01013999991118908
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9976
+  },
+  {
+   "image": "idrid_training_IDRiD_173",
+   "patient": "idrid_training_IDRiD_173",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.22529999911785126,
+    0.5054200291633606,
+    0.2553099989891052,
+    0.013969999738037586
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9886
+  },
+  {
+   "image": "idrid_training_IDRiD_174",
+   "patient": "idrid_training_IDRiD_174",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.42072001099586487,
+    0.5199099779129028,
+    0.05079000070691109,
+    0.008580000139772892
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9937
+  },
+  {
+   "image": "idrid_training_IDRiD_175",
+   "patient": "idrid_training_IDRiD_175",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.3492699861526489,
+    0.5835400223731995,
+    0.0602400004863739,
+    0.006949999835342169
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "idrid_training_IDRiD_176",
+   "patient": "idrid_training_IDRiD_176",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.1467600017786026,
+    0.5948200225830078,
+    0.18978999555110931,
+    0.06864000111818314
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9929
+  },
+  {
+   "image": "idrid_training_IDRiD_177",
+   "patient": "idrid_training_IDRiD_177",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.027329999953508377,
+    0.7407299876213074,
+    0.22085000574588776,
+    0.01107999961823225
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9943
+  },
+  {
+   "image": "idrid_training_IDRiD_178",
+   "patient": "idrid_training_IDRiD_178",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0012700000079348683,
+    0.07069999724626541,
+    0.4532400071620941,
+    0.4747900068759918
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9882
+  },
+  {
+   "image": "idrid_training_IDRiD_179",
+   "patient": "idrid_training_IDRiD_179",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9574999809265137,
+    0.03531000018119812,
+    0.0026499999221414328,
+    0.004540000110864639
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9982
+  },
+  {
+   "image": "idrid_training_IDRiD_180",
+   "patient": "idrid_training_IDRiD_180",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.006180000025779009,
+    0.01768999919295311,
+    0.07805000245571136,
+    0.8980799913406372
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9953
+  },
+  {
+   "image": "idrid_training_IDRiD_181",
+   "patient": "idrid_training_IDRiD_181",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.84375,
+    0.12835000455379486,
+    0.011500000022351742,
+    0.01641000062227249
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9934
+  },
+  {
+   "image": "idrid_training_IDRiD_182",
+   "patient": "idrid_training_IDRiD_182",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8908600211143494,
+    0.04329000040888786,
+    0.030150000005960464,
+    0.0357000008225441
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9981
+  },
+  {
+   "image": "idrid_training_IDRiD_183",
+   "patient": "idrid_training_IDRiD_183",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.11083000153303146,
+    0.6355400085449219,
+    0.24150000512599945,
+    0.012140000239014626
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9969
+  },
+  {
+   "image": "idrid_training_IDRiD_184",
+   "patient": "idrid_training_IDRiD_184",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9274899959564209,
+    0.05243999883532524,
+    0.011819999665021896,
+    0.008259999565780163
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.995
+  },
+  {
+   "image": "idrid_training_IDRiD_185",
+   "patient": "idrid_training_IDRiD_185",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.003220000071451068,
+    0.17125000059604645,
+    0.7740399837493896,
+    0.05149000138044357
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9917
+  },
+  {
+   "image": "idrid_training_IDRiD_186",
+   "patient": "idrid_training_IDRiD_186",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0008699999889358878,
+    0.028720000758767128,
+    0.8787599802017212,
+    0.09165000170469284
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.992
+  },
+  {
+   "image": "idrid_training_IDRiD_187",
+   "patient": "idrid_training_IDRiD_187",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.008349999785423279,
+    0.33476999402046204,
+    0.5991299748420715,
+    0.057750001549720764
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9938
+  },
+  {
+   "image": "idrid_training_IDRiD_188",
+   "patient": "idrid_training_IDRiD_188",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.013199999928474426,
+    0.27437999844551086,
+    0.6909300088882446,
+    0.021490000188350677
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9926
+  },
+  {
+   "image": "idrid_training_IDRiD_189",
+   "patient": "idrid_training_IDRiD_189",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0004400000034365803,
+    0.007269999943673611,
+    0.057739999145269394,
+    0.9345499873161316
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9901
+  },
+  {
+   "image": "idrid_training_IDRiD_190",
+   "patient": "idrid_training_IDRiD_190",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7620000243186951,
+    0.22134999930858612,
+    0.008259999565780163,
+    0.008390000090003014
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.996
+  },
+  {
+   "image": "idrid_training_IDRiD_191",
+   "patient": "idrid_training_IDRiD_191",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00675999978557229,
+    0.040070001035928726,
+    0.628849983215332,
+    0.3243100047111511
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9619
+  },
+  {
+   "image": "idrid_training_IDRiD_192",
+   "patient": "idrid_training_IDRiD_192",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0032399999909102917,
+    0.010520000010728836,
+    0.30101001262664795,
+    0.6852399706840515
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9902
+  },
+  {
+   "image": "idrid_training_IDRiD_193",
+   "patient": "idrid_training_IDRiD_193",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7076500058174133,
+    0.2657400071620941,
+    0.013199999928474426,
+    0.013419999741017818
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9937
+  },
+  {
+   "image": "idrid_training_IDRiD_194",
+   "patient": "idrid_training_IDRiD_194",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.2217700034379959,
+    0.724590003490448,
+    0.04520000144839287,
+    0.008449999615550041
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9973
+  },
+  {
+   "image": "idrid_training_IDRiD_195",
+   "patient": "idrid_training_IDRiD_195",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8521400094032288,
+    0.13616999983787537,
+    0.006200000178068876,
+    0.005489999894052744
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9981
+  },
+  {
+   "image": "idrid_training_IDRiD_196",
+   "patient": "idrid_training_IDRiD_196",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0006200000061653554,
+    0.06999000161886215,
+    0.836430013179779,
+    0.09296000003814697
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9932
+  },
+  {
+   "image": "idrid_training_IDRiD_197",
+   "patient": "idrid_training_IDRiD_197",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8951200246810913,
+    0.08529999852180481,
+    0.00827999971807003,
+    0.011300000362098217
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9972
+  },
+  {
+   "image": "idrid_training_IDRiD_198",
+   "patient": "idrid_training_IDRiD_198",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.7684500217437744,
+    0.20418000221252441,
+    0.014739999547600746,
+    0.012629999779164791
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "idrid_training_IDRiD_199",
+   "patient": "idrid_training_IDRiD_199",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5393400192260742,
+    0.43700000643730164,
+    0.014990000054240227,
+    0.008670000359416008
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9968
+  },
+  {
+   "image": "idrid_training_IDRiD_200",
+   "patient": "idrid_training_IDRiD_200",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9425299763679504,
+    0.04187000170350075,
+    0.005619999952614307,
+    0.009970000013709068
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9942
+  },
+  {
+   "image": "idrid_training_IDRiD_201",
+   "patient": "idrid_training_IDRiD_201",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.8696200251579285,
+    0.10120999813079834,
+    0.012450000271201134,
+    0.01672999933362007
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9929
+  },
+  {
+   "image": "idrid_training_IDRiD_202",
+   "patient": "idrid_training_IDRiD_202",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7791399955749512,
+    0.16541999578475952,
+    0.04318000003695488,
+    0.012260000221431255
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9942
+  },
+  {
+   "image": "idrid_training_IDRiD_203",
+   "patient": "idrid_training_IDRiD_203",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.05493000149726868,
+    0.809719979763031,
+    0.12291999906301498,
+    0.012430000118911266
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9925
+  },
+  {
+   "image": "idrid_training_IDRiD_204",
+   "patient": "idrid_training_IDRiD_204",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8116999864578247,
+    0.17163999378681183,
+    0.00865000020712614,
+    0.008019999600946903
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9959
+  },
+  {
+   "image": "idrid_training_IDRiD_205",
+   "patient": "idrid_training_IDRiD_205",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.846310019493103,
+    0.13207000494003296,
+    0.012109999544918537,
+    0.009510000236332417
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.994
+  },
+  {
+   "image": "idrid_training_IDRiD_206",
+   "patient": "idrid_training_IDRiD_206",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8829200267791748,
+    0.10047999769449234,
+    0.00571999978274107,
+    0.010879999957978725
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9947
+  },
+  {
+   "image": "idrid_training_IDRiD_207",
+   "patient": "idrid_training_IDRiD_207",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001979999942705035,
+    0.2293500006198883,
+    0.6958400011062622,
+    0.07282999902963638
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.991
+  },
+  {
+   "image": "idrid_training_IDRiD_208",
+   "patient": "idrid_training_IDRiD_208",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.4721499979496002,
+    0.4931899905204773,
+    0.025830000638961792,
+    0.008829999715089798
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.996
+  },
+  {
+   "image": "idrid_training_IDRiD_209",
+   "patient": "idrid_training_IDRiD_209",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8779799938201904,
+    0.10382000356912613,
+    0.011920000426471233,
+    0.006289999932050705
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9955
+  },
+  {
+   "image": "idrid_training_IDRiD_210",
+   "patient": "idrid_training_IDRiD_210",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7849199771881104,
+    0.19359000027179718,
+    0.012260000221431255,
+    0.009229999966919422
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.992
+  },
+  {
+   "image": "idrid_training_IDRiD_211",
+   "patient": "idrid_training_IDRiD_211",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.6889600157737732,
+    0.28878000378608704,
+    0.013269999995827675,
+    0.008990000002086163
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.994
+  },
+  {
+   "image": "idrid_training_IDRiD_212",
+   "patient": "idrid_training_IDRiD_212",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9387800097465515,
+    0.04506000131368637,
+    0.007720000110566616,
+    0.008449999615550041
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9887
+  },
+  {
+   "image": "idrid_training_IDRiD_213",
+   "patient": "idrid_training_IDRiD_213",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9457299709320068,
+    0.036890000104904175,
+    0.005909999832510948,
+    0.011470000259578228
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9967
+  },
+  {
+   "image": "idrid_training_IDRiD_214",
+   "patient": "idrid_training_IDRiD_214",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8678200244903564,
+    0.10905999690294266,
+    0.012719999998807907,
+    0.010400000028312206
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9853
+  },
+  {
+   "image": "idrid_training_IDRiD_215",
+   "patient": "idrid_training_IDRiD_215",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.1890600025653839,
+    0.7596700191497803,
+    0.04357000067830086,
+    0.007699999958276749
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9943
+  },
+  {
+   "image": "idrid_training_IDRiD_216",
+   "patient": "idrid_training_IDRiD_216",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.044280000030994415,
+    0.1930599957704544,
+    0.7390599846839905,
+    0.023600000888109207
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9961
+  },
+  {
+   "image": "idrid_training_IDRiD_217",
+   "patient": "idrid_training_IDRiD_217",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8331900238990784,
+    0.14811000227928162,
+    0.009060000069439411,
+    0.009639999829232693
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.996
+  },
+  {
+   "image": "idrid_training_IDRiD_218",
+   "patient": "idrid_training_IDRiD_218",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8135600090026855,
+    0.1706099957227707,
+    0.007639999967068434,
+    0.008190000429749489
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9949
+  },
+  {
+   "image": "idrid_training_IDRiD_219",
+   "patient": "idrid_training_IDRiD_219",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9114400148391724,
+    0.07677999883890152,
+    0.004550000187009573,
+    0.007240000180900097
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9948
+  },
+  {
+   "image": "idrid_training_IDRiD_220",
+   "patient": "idrid_training_IDRiD_220",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8514400124549866,
+    0.12053000181913376,
+    0.013030000030994415,
+    0.014999999664723873
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9915
+  },
+  {
+   "image": "idrid_training_IDRiD_221",
+   "patient": "idrid_training_IDRiD_221",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8366699814796448,
+    0.1491200029850006,
+    0.00773000018671155,
+    0.006479999981820583
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9948
+  },
+  {
+   "image": "idrid_training_IDRiD_222",
+   "patient": "idrid_training_IDRiD_222",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9190800189971924,
+    0.0659400001168251,
+    0.006899999920278788,
+    0.008080000057816505
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9958
+  },
+  {
+   "image": "idrid_training_IDRiD_223",
+   "patient": "idrid_training_IDRiD_223",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.82218998670578,
+    0.1656699925661087,
+    0.007340000011026859,
+    0.004800000227987766
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9878
+  },
+  {
+   "image": "idrid_training_IDRiD_224",
+   "patient": "idrid_training_IDRiD_224",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001230000052601099,
+    0.00559999980032444,
+    0.3028799891471863,
+    0.6902999877929688
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9615
+  },
+  {
+   "image": "idrid_training_IDRiD_225",
+   "patient": "idrid_training_IDRiD_225",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8993099927902222,
+    0.08888000249862671,
+    0.006570000201463699,
+    0.005239999853074551
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "idrid_training_IDRiD_226",
+   "patient": "idrid_training_IDRiD_226",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.6996399760246277,
+    0.2749899923801422,
+    0.01720000058412552,
+    0.008179999887943268
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9896
+  },
+  {
+   "image": "idrid_training_IDRiD_227",
+   "patient": "idrid_training_IDRiD_227",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8516899943351746,
+    0.12692999839782715,
+    0.012900000438094139,
+    0.008469999767839909
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9909
+  },
+  {
+   "image": "idrid_training_IDRiD_228",
+   "patient": "idrid_training_IDRiD_228",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.78507000207901,
+    0.18491999804973602,
+    0.020980000495910645,
+    0.009039999917149544
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9896
+  },
+  {
+   "image": "idrid_training_IDRiD_229",
+   "patient": "idrid_training_IDRiD_229",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5423499941825867,
+    0.1740799993276596,
+    0.16972999274730682,
+    0.1138399988412857
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9913
+  },
+  {
+   "image": "idrid_training_IDRiD_230",
+   "patient": "idrid_training_IDRiD_230",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8263300061225891,
+    0.14611999690532684,
+    0.014100000262260437,
+    0.013450000435113907
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9981
+  },
+  {
+   "image": "idrid_training_IDRiD_231",
+   "patient": "idrid_training_IDRiD_231",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001120000029914081,
+    0.04853000119328499,
+    0.7969800233840942,
+    0.1533699929714203
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9695
+  },
+  {
+   "image": "idrid_training_IDRiD_232",
+   "patient": "idrid_training_IDRiD_232",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0013299999991431832,
+    0.03367999941110611,
+    0.7393400073051453,
+    0.22564999759197235
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9835
+  },
+  {
+   "image": "idrid_training_IDRiD_233",
+   "patient": "idrid_training_IDRiD_233",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9019700288772583,
+    0.08427000045776367,
+    0.006930000148713589,
+    0.006839999929070473
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9958
+  },
+  {
+   "image": "idrid_training_IDRiD_234",
+   "patient": "idrid_training_IDRiD_234",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8822600245475769,
+    0.10182999819517136,
+    0.006120000034570694,
+    0.009800000116229057
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9952
+  },
+  {
+   "image": "idrid_training_IDRiD_235",
+   "patient": "idrid_training_IDRiD_235",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9307299852371216,
+    0.026089999824762344,
+    0.015610000118613243,
+    0.027569999918341637
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9965
+  },
+  {
+   "image": "idrid_training_IDRiD_236",
+   "patient": "idrid_training_IDRiD_236",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.007569999899715185,
+    0.44749000668525696,
+    0.524150013923645,
+    0.02078000083565712
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9956
+  },
+  {
+   "image": "idrid_training_IDRiD_237",
+   "patient": "idrid_training_IDRiD_237",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001129999989643693,
+    0.19440999627113342,
+    0.7776700258255005,
+    0.02679000049829483
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9943
+  },
+  {
+   "image": "idrid_training_IDRiD_238",
+   "patient": "idrid_training_IDRiD_238",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9474999904632568,
+    0.037870001047849655,
+    0.008059999905526638,
+    0.006570000201463699
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9971
+  },
+  {
+   "image": "idrid_training_IDRiD_239",
+   "patient": "idrid_training_IDRiD_239",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0005799999926239252,
+    0.0012000000569969416,
+    0.0006600000197067857,
+    0.9975600242614746
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.995
+  },
+  {
+   "image": "idrid_training_IDRiD_240",
+   "patient": "idrid_training_IDRiD_240",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0019399999873712659,
+    0.0031999999191612005,
+    0.03220999985933304,
+    0.9626399874687195
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9846
+  },
+  {
+   "image": "idrid_training_IDRiD_241",
+   "patient": "idrid_training_IDRiD_241",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0008200000156648457,
+    0.019139999523758888,
+    0.842490017414093,
+    0.13753999769687653
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9856
+  },
+  {
+   "image": "idrid_training_IDRiD_242",
+   "patient": "idrid_training_IDRiD_242",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0024399999529123306,
+    0.08297000080347061,
+    0.7656800150871277,
+    0.14891000092029572
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9772
+  },
+  {
+   "image": "idrid_training_IDRiD_243",
+   "patient": "idrid_training_IDRiD_243",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8661699891090393,
+    0.11975999921560287,
+    0.008139999583363533,
+    0.005929999984800816
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9971
+  },
+  {
+   "image": "idrid_training_IDRiD_244",
+   "patient": "idrid_training_IDRiD_244",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9518399834632874,
+    0.037620000541210175,
+    0.004679999779909849,
+    0.005859999917447567
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9961
+  },
+  {
+   "image": "idrid_training_IDRiD_245",
+   "patient": "idrid_training_IDRiD_245",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0011599999852478504,
+    0.04301000013947487,
+    0.8431299924850464,
+    0.11270000040531158
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9689
+  },
+  {
+   "image": "idrid_training_IDRiD_246",
+   "patient": "idrid_training_IDRiD_246",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0016700000269338489,
+    0.02710000053048134,
+    0.7934200167655945,
+    0.17780999839305878
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9726
+  },
+  {
+   "image": "idrid_training_IDRiD_247",
+   "patient": "idrid_training_IDRiD_247",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0014299999456852674,
+    0.06323999911546707,
+    0.8775399923324585,
+    0.05778999999165535
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9978
+  },
+  {
+   "image": "idrid_training_IDRiD_248",
+   "patient": "idrid_training_IDRiD_248",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0008900000248104334,
+    0.13117000460624695,
+    0.8567699790000916,
+    0.01116000022739172
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9971
+  },
+  {
+   "image": "idrid_training_IDRiD_249",
+   "patient": "idrid_training_IDRiD_249",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8591700196266174,
+    0.1234000027179718,
+    0.008949999697506428,
+    0.008469999767839909
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9957
+  },
+  {
+   "image": "idrid_training_IDRiD_250",
+   "patient": "idrid_training_IDRiD_250",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9143199920654297,
+    0.07101999968290329,
+    0.00851999968290329,
+    0.006140000186860561
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9972
+  },
+  {
+   "image": "idrid_training_IDRiD_251",
+   "patient": "idrid_training_IDRiD_251",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.868910014629364,
+    0.1039699986577034,
+    0.012179999612271786,
+    0.014949999749660492
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9921
+  },
+  {
+   "image": "idrid_training_IDRiD_252",
+   "patient": "idrid_training_IDRiD_252",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.08355999737977982,
+    0.649429976940155,
+    0.2496899962425232,
+    0.017319999635219574
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9898
+  },
+  {
+   "image": "idrid_training_IDRiD_253",
+   "patient": "idrid_training_IDRiD_253",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0020699999295175076,
+    0.02613000012934208,
+    0.7312800288200378,
+    0.24052000045776367
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9946
+  },
+  {
+   "image": "idrid_training_IDRiD_254",
+   "patient": "idrid_training_IDRiD_254",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0010000000474974513,
+    0.03235999867320061,
+    0.48726001381874084,
+    0.47936999797821045
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9848
+  },
+  {
+   "image": "idrid_training_IDRiD_255",
+   "patient": "idrid_training_IDRiD_255",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.923039972782135,
+    0.058320000767707825,
+    0.008820000104606152,
+    0.009820000268518925
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9965
+  },
+  {
+   "image": "idrid_training_IDRiD_256",
+   "patient": "idrid_training_IDRiD_256",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.699679970741272,
+    0.2800700068473816,
+    0.012350000441074371,
+    0.007910000160336494
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9965
+  },
+  {
+   "image": "idrid_training_IDRiD_257",
+   "patient": "idrid_training_IDRiD_257",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5183500051498413,
+    0.44433000683784485,
+    0.029519999399781227,
+    0.007799999788403511
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9839
+  },
+  {
+   "image": "idrid_training_IDRiD_258",
+   "patient": "idrid_training_IDRiD_258",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7461100220680237,
+    0.23286999762058258,
+    0.013450000435113907,
+    0.007569999899715185
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9959
+  },
+  {
+   "image": "idrid_training_IDRiD_259",
+   "patient": "idrid_training_IDRiD_259",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8303800225257874,
+    0.13642999529838562,
+    0.020729999989271164,
+    0.012470000423491001
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9956
+  },
+  {
+   "image": "idrid_training_IDRiD_260",
+   "patient": "idrid_training_IDRiD_260",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.09653999656438828,
+    0.8609099984169006,
+    0.036070000380277634,
+    0.006479999981820583
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9939
+  },
+  {
+   "image": "idrid_training_IDRiD_261",
+   "patient": "idrid_training_IDRiD_261",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.004629999864846468,
+    0.3442400097846985,
+    0.5915499925613403,
+    0.05956999957561493
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9831
+  },
+  {
+   "image": "idrid_training_IDRiD_262",
+   "patient": "idrid_training_IDRiD_262",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.011900000274181366,
+    0.7514399886131287,
+    0.2243500053882599,
+    0.012310000136494637
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9965
+  },
+  {
+   "image": "idrid_training_IDRiD_263",
+   "patient": "idrid_training_IDRiD_263",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.2619599997997284,
+    0.7068600058555603,
+    0.026799999177455902,
+    0.004379999823868275
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9932
+  },
+  {
+   "image": "idrid_training_IDRiD_264",
+   "patient": "idrid_training_IDRiD_264",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9553700089454651,
+    0.02865999937057495,
+    0.009669999592006207,
+    0.006300000008195639
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9932
+  },
+  {
+   "image": "idrid_training_IDRiD_265",
+   "patient": "idrid_training_IDRiD_265",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.7992500066757202,
+    0.17410999536514282,
+    0.018379999324679375,
+    0.008259999565780163
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "idrid_training_IDRiD_266",
+   "patient": "idrid_training_IDRiD_266",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.40560001134872437,
+    0.5605900287628174,
+    0.0264699999243021,
+    0.007329999934881926
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9946
+  },
+  {
+   "image": "idrid_training_IDRiD_267",
+   "patient": "idrid_training_IDRiD_267",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9566900134086609,
+    0.024289999157190323,
+    0.010359999723732471,
+    0.008670000359416008
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9952
+  },
+  {
+   "image": "idrid_training_IDRiD_268",
+   "patient": "idrid_training_IDRiD_268",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.47905999422073364,
+    0.44780999422073364,
+    0.0611799992620945,
+    0.011959999799728394
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.996
+  },
+  {
+   "image": "idrid_training_IDRiD_269",
+   "patient": "idrid_training_IDRiD_269",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.018319999799132347,
+    0.4076499938964844,
+    0.4920699894428253,
+    0.08196000009775162
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9676
+  },
+  {
+   "image": "idrid_training_IDRiD_270",
+   "patient": "idrid_training_IDRiD_270",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.17282000184059143,
+    0.6320400238037109,
+    0.1771100014448166,
+    0.018039999529719353
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9938
+  },
+  {
+   "image": "idrid_training_IDRiD_271",
+   "patient": "idrid_training_IDRiD_271",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001769999973475933,
+    0.0032999999821186066,
+    0.061560001224279404,
+    0.9333599805831909
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9676
+  },
+  {
+   "image": "idrid_training_IDRiD_272",
+   "patient": "idrid_training_IDRiD_272",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0031500000040978193,
+    0.009189999662339687,
+    0.16586999595165253,
+    0.8217899799346924
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9628
+  },
+  {
+   "image": "idrid_training_IDRiD_273",
+   "patient": "idrid_training_IDRiD_273",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8848199844360352,
+    0.09319999814033508,
+    0.014360000379383564,
+    0.0076299998909235
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9952
+  },
+  {
+   "image": "idrid_training_IDRiD_274",
+   "patient": "idrid_training_IDRiD_274",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9031999707221985,
+    0.06699000298976898,
+    0.02198999933898449,
+    0.007829999551177025
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.997
+  },
+  {
+   "image": "idrid_training_IDRiD_275",
+   "patient": "idrid_training_IDRiD_275",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.699999988079071,
+    0.23768000304698944,
+    0.040150001645088196,
+    0.022180000320076942
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9921
+  },
+  {
+   "image": "idrid_training_IDRiD_276",
+   "patient": "idrid_training_IDRiD_276",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7827799916267395,
+    0.19384999573230743,
+    0.012249999679625034,
+    0.011119999922811985
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9959
+  },
+  {
+   "image": "idrid_training_IDRiD_277",
+   "patient": "idrid_training_IDRiD_277",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.007110000122338533,
+    0.03353000059723854,
+    0.16968999803066254,
+    0.7896599769592285
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9745
+  },
+  {
+   "image": "idrid_training_IDRiD_278",
+   "patient": "idrid_training_IDRiD_278",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002469999948516488,
+    0.023259999230504036,
+    0.457720011472702,
+    0.5165500044822693
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9769
+  },
+  {
+   "image": "idrid_training_IDRiD_280",
+   "patient": "idrid_training_IDRiD_280",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0016700000269338489,
+    0.4666999876499176,
+    0.4953100085258484,
+    0.036329999566078186
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9817
+  },
+  {
+   "image": "idrid_training_IDRiD_281",
+   "patient": "idrid_training_IDRiD_281",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0020000000949949026,
+    0.7309200167655945,
+    0.25826001167297363,
+    0.008820000104606152
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9916
+  },
+  {
+   "image": "idrid_training_IDRiD_282",
+   "patient": "idrid_training_IDRiD_282",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.038690000772476196,
+    0.8767099976539612,
+    0.07840999960899353,
+    0.0061900001019239426
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9934
+  },
+  {
+   "image": "idrid_training_IDRiD_283",
+   "patient": "idrid_training_IDRiD_283",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.003969999961555004,
+    0.8491299748420715,
+    0.13906000554561615,
+    0.007829999551177025
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9822
+  },
+  {
+   "image": "idrid_training_IDRiD_284",
+   "patient": "idrid_training_IDRiD_284",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0037499999161809683,
+    0.7413399815559387,
+    0.24990999698638916,
+    0.004989999812096357
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9946
+  },
+  {
+   "image": "idrid_training_IDRiD_285",
+   "patient": "idrid_training_IDRiD_285",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0049299998208880424,
+    0.03279000148177147,
+    0.2659600079059601,
+    0.6963300108909607
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9908
+  },
+  {
+   "image": "idrid_training_IDRiD_286",
+   "patient": "idrid_training_IDRiD_286",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.004399999976158142,
+    0.015039999969303608,
+    0.15008999407291412,
+    0.8304600119590759
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9889
+  },
+  {
+   "image": "idrid_training_IDRiD_287",
+   "patient": "idrid_training_IDRiD_287",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8549299836158752,
+    0.12494000047445297,
+    0.009460000321269035,
+    0.010660000145435333
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.992
+  },
+  {
+   "image": "idrid_training_IDRiD_288",
+   "patient": "idrid_training_IDRiD_288",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8458499908447266,
+    0.13819000124931335,
+    0.0081599997356534,
+    0.007809999864548445
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9931
+  },
+  {
+   "image": "idrid_training_IDRiD_289",
+   "patient": "idrid_training_IDRiD_289",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001069999998435378,
+    0.005520000122487545,
+    0.07113999873399734,
+    0.9222699999809265
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9883
+  },
+  {
+   "image": "idrid_training_IDRiD_290",
+   "patient": "idrid_training_IDRiD_290",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.7667499780654907,
+    0.2139900028705597,
+    0.01269999984651804,
+    0.006560000125318766
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9944
+  },
+  {
+   "image": "idrid_training_IDRiD_291",
+   "patient": "idrid_training_IDRiD_291",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.23000000417232513,
+    0.7070099711418152,
+    0.05860000103712082,
+    0.004379999823868275
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9973
+  },
+  {
+   "image": "idrid_training_IDRiD_292",
+   "patient": "idrid_training_IDRiD_292",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9218400120735168,
+    0.064970001578331,
+    0.006560000125318766,
+    0.006630000192672014
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9979
+  },
+  {
+   "image": "idrid_training_IDRiD_293",
+   "patient": "idrid_training_IDRiD_293",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.003949999809265137,
+    0.5745099782943726,
+    0.4120500087738037,
+    0.00949000008404255
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9973
+  },
+  {
+   "image": "idrid_training_IDRiD_294",
+   "patient": "idrid_training_IDRiD_294",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0032099999953061342,
+    0.39594998955726624,
+    0.5903300046920776,
+    0.01051000040024519
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9971
+  },
+  {
+   "image": "idrid_training_IDRiD_295",
+   "patient": "idrid_training_IDRiD_295",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8687999844551086,
+    0.11760000139474869,
+    0.006409999914467335,
+    0.007189999800175428
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9939
+  },
+  {
+   "image": "idrid_training_IDRiD_296",
+   "patient": "idrid_training_IDRiD_296",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016299999551847577,
+    0.005849999841302633,
+    0.15723000466823578,
+    0.8352800011634827
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9954
+  },
+  {
+   "image": "idrid_training_IDRiD_297",
+   "patient": "idrid_training_IDRiD_297",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9192500114440918,
+    0.06408999860286713,
+    0.006659999955445528,
+    0.009999999776482582
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9944
+  },
+  {
+   "image": "idrid_training_IDRiD_298",
+   "patient": "idrid_training_IDRiD_298",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8536199927330017,
+    0.12790000438690186,
+    0.008200000040233135,
+    0.010280000045895576
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9959
+  },
+  {
+   "image": "idrid_training_IDRiD_299",
+   "patient": "idrid_training_IDRiD_299",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0005799999926239252,
+    0.0030900000128895044,
+    0.01803000085055828,
+    0.9782999753952026
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9616
+  },
+  {
+   "image": "idrid_training_IDRiD_300",
+   "patient": "idrid_training_IDRiD_300",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0033400000538676977,
+    0.3912700116634369,
+    0.5766800045967102,
+    0.028710000216960907
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.985
+  },
+  {
+   "image": "idrid_training_IDRiD_301",
+   "patient": "idrid_training_IDRiD_301",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.021150000393390656,
+    0.9323700070381165,
+    0.043469998985528946,
+    0.003010000102221966
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9978
+  },
+  {
+   "image": "idrid_training_IDRiD_302",
+   "patient": "idrid_training_IDRiD_302",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.8017600178718567,
+    0.1804399937391281,
+    0.009239999577403069,
+    0.008559999987483025
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9955
+  },
+  {
+   "image": "idrid_training_IDRiD_303",
+   "patient": "idrid_training_IDRiD_303",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0872500017285347,
+    0.5556899905204773,
+    0.30897998809814453,
+    0.048089999705553055
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.995
+  },
+  {
+   "image": "idrid_training_IDRiD_304",
+   "patient": "idrid_training_IDRiD_304",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.036639999598264694,
+    0.8271399736404419,
+    0.126010000705719,
+    0.010209999978542328
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9924
+  },
+  {
+   "image": "idrid_training_IDRiD_305",
+   "patient": "idrid_training_IDRiD_305",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8317899703979492,
+    0.14821000397205353,
+    0.010590000078082085,
+    0.0094200000166893
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.996
+  },
+  {
+   "image": "idrid_training_IDRiD_306",
+   "patient": "idrid_training_IDRiD_306",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001829999964684248,
+    0.02094000019133091,
+    0.6855700016021729,
+    0.29166001081466675
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9953
+  },
+  {
+   "image": "idrid_training_IDRiD_307",
+   "patient": "idrid_training_IDRiD_307",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5371299982070923,
+    0.3554399907588959,
+    0.07171999663114548,
+    0.0357000008225441
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9856
+  },
+  {
+   "image": "idrid_training_IDRiD_308",
+   "patient": "idrid_training_IDRiD_308",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0012199999764561653,
+    0.009730000048875809,
+    0.460970014333725,
+    0.5280699729919434
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.981
+  },
+  {
+   "image": "idrid_training_IDRiD_309",
+   "patient": "idrid_training_IDRiD_309",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016400000313296914,
+    0.013919999822974205,
+    0.4657500088214874,
+    0.5186899900436401
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9654
+  },
+  {
+   "image": "idrid_training_IDRiD_310",
+   "patient": "idrid_training_IDRiD_310",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0007200000109151006,
+    0.06445000320672989,
+    0.8940799832344055,
+    0.04075999930500984
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9957
+  },
+  {
+   "image": "idrid_training_IDRiD_311",
+   "patient": "idrid_training_IDRiD_311",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.005470000207424164,
+    0.7036299705505371,
+    0.28723999857902527,
+    0.0036700000055134296
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9979
+  },
+  {
+   "image": "idrid_training_IDRiD_312",
+   "patient": "idrid_training_IDRiD_312",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7898200154304504,
+    0.19167999923229218,
+    0.01281999982893467,
+    0.005679999943822622
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9977
+  },
+  {
+   "image": "idrid_training_IDRiD_313",
+   "patient": "idrid_training_IDRiD_313",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0017399999778717756,
+    0.05875999853014946,
+    0.6999599933624268,
+    0.2395399957895279
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9784
+  },
+  {
+   "image": "idrid_training_IDRiD_314",
+   "patient": "idrid_training_IDRiD_314",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003160000080242753,
+    0.03939000144600868,
+    0.4215500056743622,
+    0.5358999967575073
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.969
+  },
+  {
+   "image": "idrid_training_IDRiD_315",
+   "patient": "idrid_training_IDRiD_315",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8954100012779236,
+    0.08789999783039093,
+    0.008589999750256538,
+    0.00810999982059002
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9912
+  },
+  {
+   "image": "idrid_training_IDRiD_316",
+   "patient": "idrid_training_IDRiD_316",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8547800183296204,
+    0.12977999448776245,
+    0.005909999832510948,
+    0.009519999846816063
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9953
+  },
+  {
+   "image": "idrid_training_IDRiD_317",
+   "patient": "idrid_training_IDRiD_317",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7961999773979187,
+    0.19113999605178833,
+    0.005830000154674053,
+    0.006829999852925539
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9934
+  },
+  {
+   "image": "idrid_training_IDRiD_318",
+   "patient": "idrid_training_IDRiD_318",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5893499851226807,
+    0.3844499886035919,
+    0.01706000044941902,
+    0.009139999747276306
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9912
+  },
+  {
+   "image": "idrid_training_IDRiD_319",
+   "patient": "idrid_training_IDRiD_319",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.007000000216066837,
+    0.47293001413345337,
+    0.500789999961853,
+    0.019279999658465385
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9929
+  },
+  {
+   "image": "idrid_training_IDRiD_320",
+   "patient": "idrid_training_IDRiD_320",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001500000013038516,
+    0.019020000472664833,
+    0.5274199843406677,
+    0.4520600140094757
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9605
+  },
+  {
+   "image": "idrid_training_IDRiD_321",
+   "patient": "idrid_training_IDRiD_321",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0033199999015778303,
+    0.0251499991863966,
+    0.3599500060081482,
+    0.6115800142288208
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9584
+  },
+  {
+   "image": "idrid_training_IDRiD_322",
+   "patient": "idrid_training_IDRiD_322",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0009699999936856329,
+    0.021050000563263893,
+    0.6483399868011475,
+    0.3296400010585785
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9803
+  },
+  {
+   "image": "idrid_training_IDRiD_323",
+   "patient": "idrid_training_IDRiD_323",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0029200001154094934,
+    0.005859999917447567,
+    0.09241999685764313,
+    0.8988100290298462
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9778
+  },
+  {
+   "image": "idrid_training_IDRiD_324",
+   "patient": "idrid_training_IDRiD_324",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002749999985098839,
+    0.005499999970197678,
+    0.1287200003862381,
+    0.8630300164222717
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9803
+  },
+  {
+   "image": "idrid_training_IDRiD_325",
+   "patient": "idrid_training_IDRiD_325",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0023900000378489494,
+    0.014440000057220459,
+    0.8110299706459045,
+    0.17213000357151031
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9941
+  },
+  {
+   "image": "idrid_training_IDRiD_326",
+   "patient": "idrid_training_IDRiD_326",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0016400000313296914,
+    0.014360000379383564,
+    0.8492100238800049,
+    0.1348000019788742
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9919
+  },
+  {
+   "image": "idrid_training_IDRiD_328",
+   "patient": "idrid_training_IDRiD_328",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00139999995008111,
+    0.03303999826312065,
+    0.7993199825286865,
+    0.16625000536441803
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9858
+  },
+  {
+   "image": "idrid_training_IDRiD_329",
+   "patient": "idrid_training_IDRiD_329",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.005200000014156103,
+    0.05265999957919121,
+    0.5598899722099304,
+    0.3822599947452545
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9814
+  },
+  {
+   "image": "idrid_training_IDRiD_330",
+   "patient": "idrid_training_IDRiD_330",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0017099999822676182,
+    0.023240000009536743,
+    0.42017999291419983,
+    0.5548700094223022
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9772
+  },
+  {
+   "image": "idrid_training_IDRiD_331",
+   "patient": "idrid_training_IDRiD_331",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7114599943161011,
+    0.2583799958229065,
+    0.02005000039935112,
+    0.010110000148415565
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9973
+  },
+  {
+   "image": "idrid_training_IDRiD_332",
+   "patient": "idrid_training_IDRiD_332",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0010999999940395355,
+    0.3274500072002411,
+    0.6461499929428101,
+    0.025299999862909317
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9834
+  },
+  {
+   "image": "idrid_training_IDRiD_334",
+   "patient": "idrid_training_IDRiD_334",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0017500000540167093,
+    0.12803000211715698,
+    0.737779974937439,
+    0.13244999945163727
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9738
+  },
+  {
+   "image": "idrid_training_IDRiD_335",
+   "patient": "idrid_training_IDRiD_335",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.20434999465942383,
+    0.38201001286506653,
+    0.39559000730514526,
+    0.018050000071525574
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9983
+  },
+  {
+   "image": "idrid_training_IDRiD_336",
+   "patient": "idrid_training_IDRiD_336",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.11309000104665756,
+    0.4876300096511841,
+    0.3831000030040741,
+    0.016179999336600304
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9951
+  },
+  {
+   "image": "idrid_training_IDRiD_337",
+   "patient": "idrid_training_IDRiD_337",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0034199999645352364,
+    0.11125999689102173,
+    0.7311000227928162,
+    0.15421999990940094
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9685
+  },
+  {
+   "image": "idrid_training_IDRiD_338",
+   "patient": "idrid_training_IDRiD_338",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.004279999993741512,
+    0.35354000329971313,
+    0.6148399710655212,
+    0.02734999917447567
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9907
+  },
+  {
+   "image": "idrid_training_IDRiD_339",
+   "patient": "idrid_training_IDRiD_339",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001769999973475933,
+    0.042080000042915344,
+    0.812470018863678,
+    0.14368000626564026
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9846
+  },
+  {
+   "image": "idrid_training_IDRiD_340",
+   "patient": "idrid_training_IDRiD_340",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.005140000022947788,
+    0.07553000003099442,
+    0.7610899806022644,
+    0.15824000537395477
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9854
+  },
+  {
+   "image": "idrid_training_IDRiD_341",
+   "patient": "idrid_training_IDRiD_341",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0012199999764561653,
+    0.011789999902248383,
+    0.3180899918079376,
+    0.6689000129699707
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9659
+  },
+  {
+   "image": "idrid_training_IDRiD_342",
+   "patient": "idrid_training_IDRiD_342",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.03053000010550022,
+    0.6497200131416321,
+    0.2983799874782562,
+    0.021369999274611473
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9944
+  },
+  {
+   "image": "idrid_training_IDRiD_343",
+   "patient": "idrid_training_IDRiD_343",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.002460000105202198,
+    0.06038999930024147,
+    0.8465999960899353,
+    0.090549997985363
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9867
+  },
+  {
+   "image": "idrid_training_IDRiD_344",
+   "patient": "idrid_training_IDRiD_344",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003019999945536256,
+    0.013089999556541443,
+    0.7251200079917908,
+    0.258760005235672
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9773
+  },
+  {
+   "image": "idrid_training_IDRiD_345",
+   "patient": "idrid_training_IDRiD_345",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.07586000114679337,
+    0.47189000248908997,
+    0.41741999983787537,
+    0.0348300002515316
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9947
+  },
+  {
+   "image": "idrid_training_IDRiD_346",
+   "patient": "idrid_training_IDRiD_346",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.12723000347614288,
+    0.5605700016021729,
+    0.2994700074195862,
+    0.012719999998807907
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.996
+  },
+  {
+   "image": "idrid_training_IDRiD_347",
+   "patient": "idrid_training_IDRiD_347",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002520000096410513,
+    0.0065899998880922794,
+    0.2734000086784363,
+    0.7174999713897705
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9731
+  },
+  {
+   "image": "idrid_training_IDRiD_348",
+   "patient": "idrid_training_IDRiD_348",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001230000052601099,
+    0.02201000042259693,
+    0.7018499970436096,
+    0.27489998936653137
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9825
+  },
+  {
+   "image": "idrid_training_IDRiD_349",
+   "patient": "idrid_training_IDRiD_349",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0014799999771639705,
+    0.035020001232624054,
+    0.5320900082588196,
+    0.431410014629364
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9826
+  },
+  {
+   "image": "idrid_training_IDRiD_350",
+   "patient": "idrid_training_IDRiD_350",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.003109999932348728,
+    0.04757000133395195,
+    0.5160800218582153,
+    0.4332500100135803
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9778
+  },
+  {
+   "image": "idrid_training_IDRiD_351",
+   "patient": "idrid_training_IDRiD_351",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.00875999964773655,
+    0.5912899971008301,
+    0.3840700089931488,
+    0.015879999846220016
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9959
+  },
+  {
+   "image": "idrid_training_IDRiD_352",
+   "patient": "idrid_training_IDRiD_352",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.06741999834775925,
+    0.6693300008773804,
+    0.24967999756336212,
+    0.013559999875724316
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9962
+  },
+  {
+   "image": "idrid_training_IDRiD_353",
+   "patient": "idrid_training_IDRiD_353",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7415599822998047,
+    0.2272700071334839,
+    0.023280000314116478,
+    0.007890000008046627
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9941
+  },
+  {
+   "image": "idrid_training_IDRiD_354",
+   "patient": "idrid_training_IDRiD_354",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0010499999625608325,
+    0.026119999587535858,
+    0.8498499989509583,
+    0.12297999858856201
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9866
+  },
+  {
+   "image": "idrid_training_IDRiD_355",
+   "patient": "idrid_training_IDRiD_355",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.019610000774264336,
+    0.6708800196647644,
+    0.27935001254081726,
+    0.030160000547766685
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9947
+  },
+  {
+   "image": "idrid_training_IDRiD_356",
+   "patient": "idrid_training_IDRiD_356",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0013000000035390258,
+    0.041450001299381256,
+    0.4759399890899658,
+    0.48131000995635986
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9585
+  },
+  {
+   "image": "idrid_training_IDRiD_357",
+   "patient": "idrid_training_IDRiD_357",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001820000004954636,
+    0.02539999969303608,
+    0.42271000146865845,
+    0.550059974193573
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9488
+  },
+  {
+   "image": "idrid_training_IDRiD_358",
+   "patient": "idrid_training_IDRiD_358",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.04388999938964844,
+    0.7651900053024292,
+    0.17833000421524048,
+    0.012590000405907631
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9962
+  },
+  {
+   "image": "idrid_training_IDRiD_359",
+   "patient": "idrid_training_IDRiD_359",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.014089999720454216,
+    0.6296399831771851,
+    0.3437800109386444,
+    0.012489999644458294
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9923
+  },
+  {
+   "image": "idrid_training_IDRiD_360",
+   "patient": "idrid_training_IDRiD_360",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0016199999954551458,
+    0.03595000132918358,
+    0.60589998960495,
+    0.35653001070022583
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9684
+  },
+  {
+   "image": "idrid_training_IDRiD_361",
+   "patient": "idrid_training_IDRiD_361",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002099999925121665,
+    0.008469999767839909,
+    0.153329998254776,
+    0.8360999822616577
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9464
+  },
+  {
+   "image": "idrid_training_IDRiD_362",
+   "patient": "idrid_training_IDRiD_362",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0014400000218302011,
+    0.00571999978274107,
+    0.22896000742912292,
+    0.7638800144195557
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9817
+  },
+  {
+   "image": "idrid_training_IDRiD_363",
+   "patient": "idrid_training_IDRiD_363",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001829999964684248,
+    0.1296900063753128,
+    0.7506200075149536,
+    0.11785999685525894
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9742
+  },
+  {
+   "image": "idrid_training_IDRiD_364",
+   "patient": "idrid_training_IDRiD_364",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0019199999514967203,
+    0.03246000036597252,
+    0.42215999960899353,
+    0.543470025062561
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9662
+  },
+  {
+   "image": "idrid_training_IDRiD_365",
+   "patient": "idrid_training_IDRiD_365",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.044860001653432846,
+    0.5156000256538391,
+    0.38811999559402466,
+    0.051419999450445175
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9928
+  },
+  {
+   "image": "idrid_training_IDRiD_366",
+   "patient": "idrid_training_IDRiD_366",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0007200000109151006,
+    0.09083999693393707,
+    0.7614799737930298,
+    0.14695000648498535
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9702
+  },
+  {
+   "image": "idrid_training_IDRiD_367",
+   "patient": "idrid_training_IDRiD_367",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.3026300072669983,
+    0.4083000123500824,
+    0.2553800046443939,
+    0.03369000181555748
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.998
+  },
+  {
+   "image": "idrid_training_IDRiD_368",
+   "patient": "idrid_training_IDRiD_368",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016400000313296914,
+    0.017880000174045563,
+    0.7750200033187866,
+    0.20545999705791473
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9922
+  },
+  {
+   "image": "idrid_training_IDRiD_369",
+   "patient": "idrid_training_IDRiD_369",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0020800000056624413,
+    0.012839999981224537,
+    0.4675999879837036,
+    0.5174700021743774
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9809
+  },
+  {
+   "image": "idrid_training_IDRiD_370",
+   "patient": "idrid_training_IDRiD_370",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.02418999932706356,
+    0.5908399820327759,
+    0.3289499878883362,
+    0.05601000040769577
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9867
+  },
+  {
+   "image": "idrid_training_IDRiD_371",
+   "patient": "idrid_training_IDRiD_371",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0010100000072270632,
+    0.053449999541044235,
+    0.827459990978241,
+    0.11808999627828598
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9841
+  },
+  {
+   "image": "idrid_training_IDRiD_372",
+   "patient": "idrid_training_IDRiD_372",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0017800000496208668,
+    0.0801599994301796,
+    0.8012700080871582,
+    0.11678999662399292
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "idrid_training_IDRiD_373",
+   "patient": "idrid_training_IDRiD_373",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.006850000005215406,
+    0.2608200013637543,
+    0.6988400220870972,
+    0.03348999843001366
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9868
+  },
+  {
+   "image": "idrid_training_IDRiD_374",
+   "patient": "idrid_training_IDRiD_374",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.002589999930933118,
+    0.024730000644922256,
+    0.2975600063800812,
+    0.6751199960708618
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9923
+  },
+  {
+   "image": "idrid_training_IDRiD_376",
+   "patient": "idrid_training_IDRiD_376",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0012000000569969416,
+    0.007540000136941671,
+    0.2207300066947937,
+    0.7705299854278564
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9757
+  },
+  {
+   "image": "idrid_training_IDRiD_377",
+   "patient": "idrid_training_IDRiD_377",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0012799999676644802,
+    0.011669999919831753,
+    0.15271000564098358,
+    0.83433997631073
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.988
+  },
+  {
+   "image": "idrid_training_IDRiD_378",
+   "patient": "idrid_training_IDRiD_378",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.010579999536275864,
+    0.6208099722862244,
+    0.3413099944591522,
+    0.027300000190734863
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9868
+  },
+  {
+   "image": "idrid_training_IDRiD_379",
+   "patient": "idrid_training_IDRiD_379",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.04162999987602234,
+    0.8576499819755554,
+    0.08991999924182892,
+    0.01080000028014183
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9909
+  },
+  {
+   "image": "idrid_training_IDRiD_380",
+   "patient": "idrid_training_IDRiD_380",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0012000000569969416,
+    0.09613999724388123,
+    0.8043699860572815,
+    0.09828999638557434
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.975
+  },
+  {
+   "image": "idrid_training_IDRiD_381",
+   "patient": "idrid_training_IDRiD_381",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.017179999500513077,
+    0.688040018081665,
+    0.27241000533103943,
+    0.022379999980330467
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9896
+  },
+  {
+   "image": "idrid_training_IDRiD_382",
+   "patient": "idrid_training_IDRiD_382",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.367900013923645,
+    0.30941998958587646,
+    0.30698999762535095,
+    0.015690000727772713
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.999
+  },
+  {
+   "image": "idrid_training_IDRiD_383",
+   "patient": "idrid_training_IDRiD_383",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0014799999771639705,
+    0.0072200000286102295,
+    0.5038999915122986,
+    0.48739001154899597
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9936
+  },
+  {
+   "image": "idrid_training_IDRiD_384",
+   "patient": "idrid_training_IDRiD_384",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0015399999683722854,
+    0.0045900000259280205,
+    0.3751699924468994,
+    0.6187000274658203
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9825
+  },
+  {
+   "image": "idrid_training_IDRiD_385",
+   "patient": "idrid_training_IDRiD_385",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001550000044517219,
+    0.019269999116659164,
+    0.46661999821662903,
+    0.5125600099563599
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9621
+  },
+  {
+   "image": "idrid_training_IDRiD_386",
+   "patient": "idrid_training_IDRiD_386",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.21363000571727753,
+    0.28088998794555664,
+    0.4657599925994873,
+    0.039719998836517334
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9956
+  },
+  {
+   "image": "idrid_training_IDRiD_387",
+   "patient": "idrid_training_IDRiD_387",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.14776000380516052,
+    0.6121399998664856,
+    0.2053699940443039,
+    0.03472999855875969
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9872
+  },
+  {
+   "image": "idrid_training_IDRiD_388",
+   "patient": "idrid_training_IDRiD_388",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.0031399999279528856,
+    0.5102900266647339,
+    0.44053998589515686,
+    0.04602999985218048
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9914
+  },
+  {
+   "image": "idrid_training_IDRiD_389",
+   "patient": "idrid_training_IDRiD_389",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0013800000306218863,
+    0.0028099999763071537,
+    0.07460000365972519,
+    0.9211999773979187
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9904
+  },
+  {
+   "image": "idrid_training_IDRiD_390",
+   "patient": "idrid_training_IDRiD_390",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0011599999852478504,
+    0.00418000016361475,
+    0.1155100017786026,
+    0.8791499733924866
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9949
+  },
+  {
+   "image": "idrid_training_IDRiD_392",
+   "patient": "idrid_training_IDRiD_392",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0021699999924749136,
+    0.007329999934881926,
+    0.2154799997806549,
+    0.7750200033187866
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9661
+  },
+  {
+   "image": "idrid_training_IDRiD_393",
+   "patient": "idrid_training_IDRiD_393",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.03513000160455704,
+    0.6522600054740906,
+    0.2813799977302551,
+    0.031230000779032707
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9949
+  },
+  {
+   "image": "idrid_training_IDRiD_394",
+   "patient": "idrid_training_IDRiD_394",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001500000013038516,
+    0.003449999960139394,
+    0.12081000208854675,
+    0.8742300271987915
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.973
+  },
+  {
+   "image": "idrid_training_IDRiD_395",
+   "patient": "idrid_training_IDRiD_395",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.039159998297691345,
+    0.6235700249671936,
+    0.31099000573158264,
+    0.02628999948501587
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9896
+  },
+  {
+   "image": "idrid_training_IDRiD_396",
+   "patient": "idrid_training_IDRiD_396",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.39879000186920166,
+    0.5523399710655212,
+    0.031769998371601105,
+    0.017100000753998756
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9908
+  },
+  {
+   "image": "idrid_training_IDRiD_397",
+   "patient": "idrid_training_IDRiD_397",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.004749999847263098,
+    0.07174000144004822,
+    0.665090024471283,
+    0.25843000411987305
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9861
+  },
+  {
+   "image": "idrid_training_IDRiD_398",
+   "patient": "idrid_training_IDRiD_398",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0018400000408291817,
+    0.2763499915599823,
+    0.6049100160598755,
+    0.1168999969959259
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9888
+  },
+  {
+   "image": "idrid_training_IDRiD_399",
+   "patient": "idrid_training_IDRiD_399",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.018309999257326126,
+    0.5752300024032593,
+    0.3923400044441223,
+    0.014120000414550304
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9949
+  },
+  {
+   "image": "idrid_training_IDRiD_400",
+   "patient": "idrid_training_IDRiD_400",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.019200000911951065,
+    0.5230299830436707,
+    0.4385800063610077,
+    0.019179999828338623
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.99
+  },
+  {
+   "image": "idrid_training_IDRiD_401",
+   "patient": "idrid_training_IDRiD_401",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.005849999841302633,
+    0.3292199969291687,
+    0.5395399928092957,
+    0.12538999319076538
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9731
+  },
+  {
+   "image": "idrid_training_IDRiD_402",
+   "patient": "idrid_training_IDRiD_402",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.24094000458717346,
+    0.5673400163650513,
+    0.15549999475479126,
+    0.0362199991941452
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9882
+  },
+  {
+   "image": "idrid_training_IDRiD_403",
+   "patient": "idrid_training_IDRiD_403",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.22729000449180603,
+    0.6043599843978882,
+    0.15386000275611877,
+    0.01448999997228384
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9953
+  },
+  {
+   "image": "idrid_training_IDRiD_404",
+   "patient": "idrid_training_IDRiD_404",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0034799999557435513,
+    0.1257600039243698,
+    0.8299300074577332,
+    0.04081999883055687
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9928
+  },
+  {
+   "image": "idrid_training_IDRiD_405",
+   "patient": "idrid_training_IDRiD_405",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.011409999802708626,
+    0.7472699880599976,
+    0.23340000212192535,
+    0.007910000160336494
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9943
+  },
+  {
+   "image": "idrid_training_IDRiD_406",
+   "patient": "idrid_training_IDRiD_406",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5249199867248535,
+    0.40478000044822693,
+    0.05623000115156174,
+    0.014069999568164349
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9949
+  },
+  {
+   "image": "idrid_training_IDRiD_407",
+   "patient": "idrid_training_IDRiD_407",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0025100000202655792,
+    0.2398499995470047,
+    0.684469997882843,
+    0.0731699988245964
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9764
+  },
+  {
+   "image": "idrid_training_IDRiD_408",
+   "patient": "idrid_training_IDRiD_408",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.018479999154806137,
+    0.632390022277832,
+    0.28060001134872437,
+    0.06853999942541122
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "idrid_training_IDRiD_409",
+   "patient": "idrid_training_IDRiD_409",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.002520000096410513,
+    0.2775000035762787,
+    0.6451299786567688,
+    0.0748400017619133
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9786
+  },
+  {
+   "image": "idrid_training_IDRiD_410",
+   "patient": "idrid_training_IDRiD_410",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0040699997916817665,
+    0.6422299742698669,
+    0.2974500060081482,
+    0.05624999850988388
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9802
+  },
+  {
+   "image": "idrid_training_IDRiD_411",
+   "patient": "idrid_training_IDRiD_411",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.008310000412166119,
+    0.11196999996900558,
+    0.5068100094795227,
+    0.3729200065135956
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9733
+  },
+  {
+   "image": "idrid_training_IDRiD_412",
+   "patient": "idrid_training_IDRiD_412",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0022100000642240047,
+    0.7970100045204163,
+    0.19564999639987946,
+    0.005119999870657921
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9939
+  },
+  {
+   "image": "idrid_training_IDRiD_413",
+   "patient": "idrid_training_IDRiD_413",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.01769999973475933,
+    0.2047799974679947,
+    0.7424499988555908,
+    0.03506999835371971
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9918
+  },
+  {
+   "image": "idrid_testing_IDRiD_001",
+   "patient": "idrid_testing_IDRiD_001",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0021299999207258224,
+    0.006560000125318766,
+    0.0294599998742342,
+    0.9618499875068665
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9596
+  },
+  {
+   "image": "idrid_testing_IDRiD_002",
+   "patient": "idrid_testing_IDRiD_002",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.054179999977350235,
+    0.5341600179672241,
+    0.25387999415397644,
+    0.1577800065279007
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9771
+  },
+  {
+   "image": "idrid_testing_IDRiD_003",
+   "patient": "idrid_testing_IDRiD_003",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.013790000230073929,
+    0.25429001450538635,
+    0.4437499940395355,
+    0.2881700098514557
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9882
+  },
+  {
+   "image": "idrid_testing_IDRiD_004",
+   "patient": "idrid_testing_IDRiD_004",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.009549999609589577,
+    0.03116999939084053,
+    0.055799998342990875,
+    0.9034799933433533
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9957
+  },
+  {
+   "image": "idrid_testing_IDRiD_005",
+   "patient": "idrid_testing_IDRiD_005",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0025400000158697367,
+    0.0228899996727705,
+    0.02449999935925007,
+    0.9500700235366821
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.983
+  },
+  {
+   "image": "idrid_testing_IDRiD_006",
+   "patient": "idrid_testing_IDRiD_006",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0031999999191612005,
+    0.03804999962449074,
+    0.6530600190162659,
+    0.3056899905204773
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9925
+  },
+  {
+   "image": "idrid_testing_IDRiD_007",
+   "patient": "idrid_testing_IDRiD_007",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0022899999748915434,
+    0.04684000089764595,
+    0.5023900270462036,
+    0.4484800100326538
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9599
+  },
+  {
+   "image": "idrid_testing_IDRiD_008",
+   "patient": "idrid_testing_IDRiD_008",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.002749999985098839,
+    0.13917000591754913,
+    0.48833000659942627,
+    0.3697499930858612
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9664
+  },
+  {
+   "image": "idrid_testing_IDRiD_009",
+   "patient": "idrid_testing_IDRiD_009",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.000859999970998615,
+    0.06481999903917313,
+    0.8210999965667725,
+    0.11322999745607376
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9515
+  },
+  {
+   "image": "idrid_testing_IDRiD_010",
+   "patient": "idrid_testing_IDRiD_010",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0033499998971819878,
+    0.043060000985860825,
+    0.6455600261688232,
+    0.30803000926971436
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9908
+  },
+  {
+   "image": "idrid_testing_IDRiD_011",
+   "patient": "idrid_testing_IDRiD_011",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001509999972768128,
+    0.044440001249313354,
+    0.8891100287437439,
+    0.06493999809026718
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9948
+  },
+  {
+   "image": "idrid_testing_IDRiD_012",
+   "patient": "idrid_testing_IDRiD_012",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.006300000008195639,
+    0.7985399961471558,
+    0.18312999606132507,
+    0.012029999867081642
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9925
+  },
+  {
+   "image": "idrid_testing_IDRiD_013",
+   "patient": "idrid_testing_IDRiD_013",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016700000269338489,
+    0.020999999716877937,
+    0.42583999037742615,
+    0.5514900088310242
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9588
+  },
+  {
+   "image": "idrid_testing_IDRiD_014",
+   "patient": "idrid_testing_IDRiD_014",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0011599999852478504,
+    0.07722000032663345,
+    0.7466899752616882,
+    0.17493000626564026
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9781
+  },
+  {
+   "image": "idrid_testing_IDRiD_015",
+   "patient": "idrid_testing_IDRiD_015",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00041000000783242285,
+    0.017669999971985817,
+    0.7899199724197388,
+    0.19200000166893005
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9852
+  },
+  {
+   "image": "idrid_testing_IDRiD_016",
+   "patient": "idrid_testing_IDRiD_016",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0021299999207258224,
+    0.016610000282526016,
+    0.41040998697280884,
+    0.5708500146865845
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9356
+  },
+  {
+   "image": "idrid_testing_IDRiD_017",
+   "patient": "idrid_testing_IDRiD_017",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00019999999494757503,
+    0.024490000680088997,
+    0.8664900064468384,
+    0.10882999747991562
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9927
+  },
+  {
+   "image": "idrid_testing_IDRiD_018",
+   "patient": "idrid_testing_IDRiD_018",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016299999551847577,
+    0.010859999805688858,
+    0.3696500062942505,
+    0.6178500056266785
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.983
+  },
+  {
+   "image": "idrid_testing_IDRiD_019",
+   "patient": "idrid_testing_IDRiD_019",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001509999972768128,
+    0.2430800050497055,
+    0.7223100066184998,
+    0.03308999910950661
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.991
+  },
+  {
+   "image": "idrid_testing_IDRiD_020",
+   "patient": "idrid_testing_IDRiD_020",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0017500000540167093,
+    0.1280899941921234,
+    0.7776200175285339,
+    0.09252999722957611
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9906
+  },
+  {
+   "image": "idrid_testing_IDRiD_021",
+   "patient": "idrid_testing_IDRiD_021",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0009200000204145908,
+    0.020479999482631683,
+    0.8023899793624878,
+    0.17621000111103058
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9722
+  },
+  {
+   "image": "idrid_testing_IDRiD_022",
+   "patient": "idrid_testing_IDRiD_022",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001230000052601099,
+    0.010879999957978725,
+    0.5415599942207336,
+    0.4463300108909607
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9565
+  },
+  {
+   "image": "idrid_testing_IDRiD_023",
+   "patient": "idrid_testing_IDRiD_023",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0002300000051036477,
+    0.025919999927282333,
+    0.8995599746704102,
+    0.07428999990224838
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9946
+  },
+  {
+   "image": "idrid_testing_IDRiD_024",
+   "patient": "idrid_testing_IDRiD_024",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0028899998869746923,
+    0.5998200178146362,
+    0.3810800015926361,
+    0.016209999099373817
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9799
+  },
+  {
+   "image": "idrid_testing_IDRiD_025",
+   "patient": "idrid_testing_IDRiD_025",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016700000269338489,
+    0.006029999814927578,
+    0.11197999864816666,
+    0.8803200125694275
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9707
+  },
+  {
+   "image": "idrid_testing_IDRiD_026",
+   "patient": "idrid_testing_IDRiD_026",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0021299999207258224,
+    0.005239999853074551,
+    0.09387999773025513,
+    0.8987500071525574
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9811
+  },
+  {
+   "image": "idrid_testing_IDRiD_027",
+   "patient": "idrid_testing_IDRiD_027",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003370000049471855,
+    0.1625099927186966,
+    0.6542800068855286,
+    0.17982999980449677
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9847
+  },
+  {
+   "image": "idrid_testing_IDRiD_028",
+   "patient": "idrid_testing_IDRiD_028",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001120000029914081,
+    0.03686999902129173,
+    0.881659984588623,
+    0.08034999668598175
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9919
+  },
+  {
+   "image": "idrid_testing_IDRiD_029",
+   "patient": "idrid_testing_IDRiD_029",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.08681000024080276,
+    0.5920500159263611,
+    0.28894999623298645,
+    0.03220000118017197
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.997
+  },
+  {
+   "image": "idrid_testing_IDRiD_030",
+   "patient": "idrid_testing_IDRiD_030",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.06153000146150589,
+    0.8063899874687195,
+    0.11929000169038773,
+    0.012790000066161156
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9933
+  },
+  {
+   "image": "idrid_testing_IDRiD_031",
+   "patient": "idrid_testing_IDRiD_031",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0020699999295175076,
+    0.12168999761343002,
+    0.5752099752426147,
+    0.3010300099849701
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9599
+  },
+  {
+   "image": "idrid_testing_IDRiD_032",
+   "patient": "idrid_testing_IDRiD_032",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0018599999602884054,
+    0.1425900012254715,
+    0.4927600026130676,
+    0.36278998851776123
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9496
+  },
+  {
+   "image": "idrid_testing_IDRiD_033",
+   "patient": "idrid_testing_IDRiD_033",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0009899999713525176,
+    0.04298999905586243,
+    0.8255100250244141,
+    0.13051000237464905
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9937
+  },
+  {
+   "image": "idrid_testing_IDRiD_034",
+   "patient": "idrid_testing_IDRiD_034",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.000910000002477318,
+    0.03434000164270401,
+    0.7418000102043152,
+    0.22294999659061432
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9882
+  },
+  {
+   "image": "idrid_testing_IDRiD_035",
+   "patient": "idrid_testing_IDRiD_035",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0014799999771639705,
+    0.021889999508857727,
+    0.4563100039958954,
+    0.5203199982643127
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9682
+  },
+  {
+   "image": "idrid_testing_IDRiD_036",
+   "patient": "idrid_testing_IDRiD_036",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0013299999991431832,
+    0.042580001056194305,
+    0.899429976940155,
+    0.05665000155568123
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9943
+  },
+  {
+   "image": "idrid_testing_IDRiD_037",
+   "patient": "idrid_testing_IDRiD_037",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.63850998878479,
+    0.31589001417160034,
+    0.02937999926507473,
+    0.01621999964118004
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9913
+  },
+  {
+   "image": "idrid_testing_IDRiD_038",
+   "patient": "idrid_testing_IDRiD_038",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.028189999982714653,
+    0.7413700222969055,
+    0.20483000576496124,
+    0.025599999353289604
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9955
+  },
+  {
+   "image": "idrid_testing_IDRiD_039",
+   "patient": "idrid_testing_IDRiD_039",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.011260000057518482,
+    0.7818700075149536,
+    0.19290000200271606,
+    0.01396000012755394
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9941
+  },
+  {
+   "image": "idrid_testing_IDRiD_040",
+   "patient": "idrid_testing_IDRiD_040",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002369999885559082,
+    0.1466200053691864,
+    0.47714000940322876,
+    0.37386998534202576
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9818
+  },
+  {
+   "image": "idrid_testing_IDRiD_041",
+   "patient": "idrid_testing_IDRiD_041",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.2973000109195709,
+    0.26754000782966614,
+    0.4086500108242035,
+    0.026510000228881836
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9979
+  },
+  {
+   "image": "idrid_testing_IDRiD_042",
+   "patient": "idrid_testing_IDRiD_042",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0026700000744313,
+    0.025469999760389328,
+    0.4374000132083893,
+    0.5344600081443787
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9466
+  },
+  {
+   "image": "idrid_testing_IDRiD_043",
+   "patient": "idrid_testing_IDRiD_043",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.03294999897480011,
+    0.49331000447273254,
+    0.45186999440193176,
+    0.021870000287890434
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.991
+  },
+  {
+   "image": "idrid_testing_IDRiD_044",
+   "patient": "idrid_testing_IDRiD_044",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7066699862480164,
+    0.25734999775886536,
+    0.028529999777674675,
+    0.007449999917298555
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "idrid_testing_IDRiD_045",
+   "patient": "idrid_testing_IDRiD_045",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.0062699997797608376,
+    0.38214001059532166,
+    0.5569900274276733,
+    0.05460000038146973
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9868
+  },
+  {
+   "image": "idrid_testing_IDRiD_046",
+   "patient": "idrid_testing_IDRiD_046",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0023799999617040157,
+    0.39886999130249023,
+    0.5680199861526489,
+    0.030729999765753746
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9871
+  },
+  {
+   "image": "idrid_testing_IDRiD_047",
+   "patient": "idrid_testing_IDRiD_047",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.018890000879764557,
+    0.7710000276565552,
+    0.1964000016450882,
+    0.01370999962091446
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9951
+  },
+  {
+   "image": "idrid_testing_IDRiD_048",
+   "patient": "idrid_testing_IDRiD_048",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0012100000167265534,
+    0.042899999767541885,
+    0.649150013923645,
+    0.3067300021648407
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9919
+  },
+  {
+   "image": "idrid_testing_IDRiD_049",
+   "patient": "idrid_testing_IDRiD_049",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0007300000288523734,
+    0.018530000001192093,
+    0.9458199739456177,
+    0.03491000086069107
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "idrid_testing_IDRiD_050",
+   "patient": "idrid_testing_IDRiD_050",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.0416099987924099,
+    0.4508799910545349,
+    0.4402100145816803,
+    0.06729999929666519
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9899
+  },
+  {
+   "image": "idrid_testing_IDRiD_051",
+   "patient": "idrid_testing_IDRiD_051",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00039999998989515007,
+    0.0532200001180172,
+    0.9181299805641174,
+    0.02824000082910061
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9961
+  },
+  {
+   "image": "idrid_testing_IDRiD_052",
+   "patient": "idrid_testing_IDRiD_052",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.019099999219179153,
+    0.7465299963951111,
+    0.20486000180244446,
+    0.029510000720620155
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9855
+  },
+  {
+   "image": "idrid_testing_IDRiD_053",
+   "patient": "idrid_testing_IDRiD_053",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001019999966956675,
+    0.0033599999733269215,
+    0.03508000075817108,
+    0.9605500102043152
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9861
+  },
+  {
+   "image": "idrid_testing_IDRiD_054",
+   "patient": "idrid_testing_IDRiD_054",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.011939999647438526,
+    0.5157600045204163,
+    0.46066999435424805,
+    0.011629999615252018
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9924
+  },
+  {
+   "image": "idrid_testing_IDRiD_055",
+   "patient": "idrid_testing_IDRiD_055",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.0357000008225441,
+    0.8974300026893616,
+    0.05916000157594681,
+    0.007710000034421682
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9925
+  },
+  {
+   "image": "idrid_testing_IDRiD_056",
+   "patient": "idrid_testing_IDRiD_056",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.07378999888896942,
+    0.6292600035667419,
+    0.26837998628616333,
+    0.02857000008225441
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.994
+  },
+  {
+   "image": "idrid_testing_IDRiD_057",
+   "patient": "idrid_testing_IDRiD_057",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001339999958872795,
+    0.003109999932348728,
+    0.02232999913394451,
+    0.9732199907302856
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9824
+  },
+  {
+   "image": "idrid_testing_IDRiD_058",
+   "patient": "idrid_testing_IDRiD_058",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.27584999799728394,
+    0.536899983882904,
+    0.13907000422477722,
+    0.048179998993873596
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9886
+  },
+  {
+   "image": "idrid_testing_IDRiD_059",
+   "patient": "idrid_testing_IDRiD_059",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0014900000533089042,
+    0.23830999433994293,
+    0.5792099833488464,
+    0.18098999559879303
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9514
+  },
+  {
+   "image": "idrid_testing_IDRiD_060",
+   "patient": "idrid_testing_IDRiD_060",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.03734999895095825,
+    0.6343799829483032,
+    0.29947999119758606,
+    0.028780000284314156
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9945
+  },
+  {
+   "image": "idrid_testing_IDRiD_061",
+   "patient": "idrid_testing_IDRiD_061",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001930000027641654,
+    0.04791000112891197,
+    0.32016998529434204,
+    0.6299999952316284
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9599
+  },
+  {
+   "image": "idrid_testing_IDRiD_062",
+   "patient": "idrid_testing_IDRiD_062",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0015699999639764428,
+    0.020759999752044678,
+    0.13787999749183655,
+    0.8397899866104126
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9779
+  },
+  {
+   "image": "idrid_testing_IDRiD_063",
+   "patient": "idrid_testing_IDRiD_063",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.43636998534202576,
+    0.44238999485969543,
+    0.10286000370979309,
+    0.018379999324679375
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9949
+  },
+  {
+   "image": "idrid_testing_IDRiD_065",
+   "patient": "idrid_testing_IDRiD_065",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.019910000264644623,
+    0.45458000898361206,
+    0.5089600086212158,
+    0.01655999943614006
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9887
+  },
+  {
+   "image": "idrid_testing_IDRiD_066",
+   "patient": "idrid_testing_IDRiD_066",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0009699999936856329,
+    0.02947000041604042,
+    0.6637499928474426,
+    0.3058199882507324
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.978
+  },
+  {
+   "image": "idrid_testing_IDRiD_067",
+   "patient": "idrid_testing_IDRiD_067",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001339999958872795,
+    0.08589000254869461,
+    0.8027300238609314,
+    0.11004000157117844
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9659
+  },
+  {
+   "image": "idrid_testing_IDRiD_068",
+   "patient": "idrid_testing_IDRiD_068",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.023409999907016754,
+    0.4246399998664856,
+    0.5399799942970276,
+    0.011970000341534615
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9918
+  },
+  {
+   "image": "idrid_testing_IDRiD_069",
+   "patient": "idrid_testing_IDRiD_069",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.01408000010997057,
+    0.6757199764251709,
+    0.3009899854660034,
+    0.009209999814629555
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9956
+  },
+  {
+   "image": "idrid_testing_IDRiD_070",
+   "patient": "idrid_testing_IDRiD_070",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.10089000314474106,
+    0.49966999888420105,
+    0.38109999895095825,
+    0.01834000088274479
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9924
+  },
+  {
+   "image": "idrid_testing_IDRiD_071",
+   "patient": "idrid_testing_IDRiD_071",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.3138599991798401,
+    0.5311899781227112,
+    0.14258000254631042,
+    0.012369999662041664
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "idrid_testing_IDRiD_072",
+   "patient": "idrid_testing_IDRiD_072",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0017099999822676182,
+    0.03962000086903572,
+    0.7661499977111816,
+    0.19253000617027283
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9661
+  },
+  {
+   "image": "idrid_testing_IDRiD_073",
+   "patient": "idrid_testing_IDRiD_073",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.004029999952763319,
+    0.8473700284957886,
+    0.13821999728679657,
+    0.010370000265538692
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9874
+  },
+  {
+   "image": "idrid_testing_IDRiD_074",
+   "patient": "idrid_testing_IDRiD_074",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.20464999973773956,
+    0.7153099775314331,
+    0.05787999927997589,
+    0.02216999977827072
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.986
+  },
+  {
+   "image": "idrid_testing_IDRiD_075",
+   "patient": "idrid_testing_IDRiD_075",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7369700074195862,
+    0.17515000700950623,
+    0.06151000037789345,
+    0.02638000063598156
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9814
+  },
+  {
+   "image": "idrid_testing_IDRiD_076",
+   "patient": "idrid_testing_IDRiD_076",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.3429799973964691,
+    0.5256400108337402,
+    0.11833000183105469,
+    0.013050000183284283
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9977
+  },
+  {
+   "image": "idrid_testing_IDRiD_077",
+   "patient": "idrid_testing_IDRiD_077",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.0449800007045269,
+    0.8072699904441833,
+    0.14026999473571777,
+    0.0074800001457333565
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9968
+  },
+  {
+   "image": "idrid_testing_IDRiD_078",
+   "patient": "idrid_testing_IDRiD_078",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.019829999655485153,
+    0.8507699966430664,
+    0.12447000294923782,
+    0.004939999897032976
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9958
+  },
+  {
+   "image": "idrid_testing_IDRiD_079",
+   "patient": "idrid_testing_IDRiD_079",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.08256000280380249,
+    0.8771799802780151,
+    0.03550000116229057,
+    0.004749999847263098
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9926
+  },
+  {
+   "image": "idrid_testing_IDRiD_080",
+   "patient": "idrid_testing_IDRiD_080",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.841759979724884,
+    0.12502999603748322,
+    0.02355000004172325,
+    0.009650000371038914
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9953
+  },
+  {
+   "image": "idrid_testing_IDRiD_081",
+   "patient": "idrid_testing_IDRiD_081",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.01155999954789877,
+    0.8293200135231018,
+    0.14796000719070435,
+    0.01116000022739172
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9882
+  },
+  {
+   "image": "idrid_testing_IDRiD_082",
+   "patient": "idrid_testing_IDRiD_082",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0044200001284480095,
+    0.7962499856948853,
+    0.18915000557899475,
+    0.01018999982625246
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9904
+  },
+  {
+   "image": "idrid_testing_IDRiD_083",
+   "patient": "idrid_testing_IDRiD_083",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.03474999964237213,
+    0.5957199931144714,
+    0.33616000413894653,
+    0.0333699993789196
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9791
+  },
+  {
+   "image": "idrid_testing_IDRiD_084",
+   "patient": "idrid_testing_IDRiD_084",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.10972999781370163,
+    0.5024899840354919,
+    0.36893001198768616,
+    0.0188400000333786
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9959
+  },
+  {
+   "image": "idrid_testing_IDRiD_085",
+   "patient": "idrid_testing_IDRiD_085",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.01286999974399805,
+    0.5082100033760071,
+    0.44367000460624695,
+    0.03525000065565109
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9923
+  },
+  {
+   "image": "idrid_testing_IDRiD_086",
+   "patient": "idrid_testing_IDRiD_086",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.004579999949783087,
+    0.8509600162506104,
+    0.13309000432491302,
+    0.011359999887645245
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9931
+  },
+  {
+   "image": "idrid_testing_IDRiD_087",
+   "patient": "idrid_testing_IDRiD_087",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0011599999852478504,
+    0.0902400016784668,
+    0.5640699863433838,
+    0.34452998638153076
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9663
+  },
+  {
+   "image": "idrid_testing_IDRiD_088",
+   "patient": "idrid_testing_IDRiD_088",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0020099999383091927,
+    0.011549999937415123,
+    0.3134300112724304,
+    0.673009991645813
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9623
+  },
+  {
+   "image": "idrid_testing_IDRiD_089",
+   "patient": "idrid_testing_IDRiD_089",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0047599999234080315,
+    0.024979999288916588,
+    0.3524799942970276,
+    0.6177700161933899
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9894
+  },
+  {
+   "image": "idrid_testing_IDRiD_090",
+   "patient": "idrid_testing_IDRiD_090",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8427500128746033,
+    0.13603000342845917,
+    0.014659999869763851,
+    0.006560000125318766
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9975
+  },
+  {
+   "image": "idrid_testing_IDRiD_091",
+   "patient": "idrid_testing_IDRiD_091",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.001120000029914081,
+    0.02167999930679798,
+    0.6708099842071533,
+    0.3063899874687195
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9691
+  },
+  {
+   "image": "idrid_testing_IDRiD_092",
+   "patient": "idrid_testing_IDRiD_092",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.3058199882507324,
+    0.5681399703025818,
+    0.11599999666213989,
+    0.010040000081062317
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9946
+  },
+  {
+   "image": "idrid_testing_IDRiD_093",
+   "patient": "idrid_testing_IDRiD_093",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.008320000022649765,
+    0.5240799784660339,
+    0.4466699957847595,
+    0.02092999964952469
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9871
+  },
+  {
+   "image": "idrid_testing_IDRiD_094",
+   "patient": "idrid_testing_IDRiD_094",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.03075999952852726,
+    0.28874000906944275,
+    0.6341699957847595,
+    0.04633000120520592
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9841
+  },
+  {
+   "image": "idrid_testing_IDRiD_095",
+   "patient": "idrid_testing_IDRiD_095",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.030239999294281006,
+    0.4879800081253052,
+    0.4555700123310089,
+    0.02621000073850155
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9903
+  },
+  {
+   "image": "idrid_testing_IDRiD_096",
+   "patient": "idrid_testing_IDRiD_096",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.10016000270843506,
+    0.7832800149917603,
+    0.10936000198125839,
+    0.007189999800175428
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9839
+  },
+  {
+   "image": "idrid_testing_IDRiD_097",
+   "patient": "idrid_testing_IDRiD_097",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.012930000200867653,
+    0.16920000314712524,
+    0.5949699878692627,
+    0.22291000187397003
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9761
+  },
+  {
+   "image": "idrid_testing_IDRiD_098",
+   "patient": "idrid_testing_IDRiD_098",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.008150000125169754,
+    0.3054499924182892,
+    0.5982499718666077,
+    0.08815000206232071
+   ],
+   "gradable": false,
+   "issues": [
+    "blur"
+   ],
+   "quality_score": 0.9609
+  },
+  {
+   "image": "idrid_testing_IDRiD_099",
+   "patient": "idrid_testing_IDRiD_099",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.015540000051259995,
+    0.5133200287818909,
+    0.39678001403808594,
+    0.07435999810695648
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9896
+  },
+  {
+   "image": "idrid_testing_IDRiD_100",
+   "patient": "idrid_testing_IDRiD_100",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.010180000215768814,
+    0.862030029296875,
+    0.11569999903440475,
+    0.012090000323951244
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9757
+  },
+  {
+   "image": "idrid_testing_IDRiD_101",
+   "patient": "idrid_testing_IDRiD_101",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.004029999952763319,
+    0.6672599911689758,
+    0.3045499920845032,
+    0.024159999564290047
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9736
+  },
+  {
+   "image": "idrid_testing_IDRiD_102",
+   "patient": "idrid_testing_IDRiD_102",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.00139999995008111,
+    0.08708000183105469,
+    0.8505300283432007,
+    0.060989998281002045
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9805
+  },
+  {
+   "image": "idrid_testing_IDRiD_103",
+   "patient": "idrid_testing_IDRiD_103",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.09686999768018723,
+    0.7714999914169312,
+    0.11990000307559967,
+    0.011730000376701355
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9921
+  }
+ ]
+}

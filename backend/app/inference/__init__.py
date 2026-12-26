@@ -213,6 +213,13 @@ def model_info() -> dict:
         "trained_on": meta["trained_on"],
         "limitations": [
             f"Training sources: {meta['trained_on']}. Internal evaluation grouped the 204 hackathon images by patient.",
+            *(["On outside photos at the 0.59 threshold, before quality rejection, it flagged 159/164 referable images on "
+               "DeepDRiD (evaluation split) but only 306/457 on Messidor-2, so about a third were missed there. "
+               "It also flagged 28/236 non-referable DeepDRiD images.",
+               "Severe disease is often graded as moderate (79 of 110 severe or proliferative images on Messidor-2).",
+               "The quality check lets some poor photos through: it accepted 174 of 427 poor photos on the MSHF test set.",
+               "Trained partly on OIA-DDR (CC BY-NC-SA 4.0): non-commercial research use only."]
+              if meta["version"] == "efficientnet_b0-384-ens15-20261225-a02e1998" else []),
             *(["At the current 0.53 threshold, stored DeepDRiD challenge scores flagged 112/164 referable images "
                "(68.3%) before quality rejection. Only 59/400 photos passed the quality check. Among those, "
                "16/29 referable images were flagged. On the validation split, 80/400 photos passed."]

@@ -87,7 +87,7 @@ export default function Landing() {
         <h2 className="text-h1">What it is not</h2>
         <div className="mt-6 grid md:grid-cols-2 gap-x-12 gap-y-4 max-w-[980px] text-ink-2">
           <p>It is a research prototype and screening aid, not an approved diagnostic device. A clinician makes every final decision.</p>
-          <p>The model was trained on 3,866 photographs: 204 from the hackathon’s public study and 3,662 from the public APTOS 2019 dataset. It is evaluated only on hackathon patients it never saw in training. The figures, including where it is weak, are on the Model page.</p>
+          <p>The model was trained on 13,431 photographs: 204 from the hackathon’s public study, 3,662 from APTOS 2019 and 9,565 from OIA-DDR. It is evaluated on hackathon patients it never saw in training, and on separate public datasets. The figures, including where it is weak, are on the Model page.</p>
           <p>The heatmap shows where the model looked. It does not detect or confirm individual lesions.</p>
           <p>The assistant answers from recorded screenings and model outputs only. It cannot diagnose, prescribe, or change records.</p>
         </div>

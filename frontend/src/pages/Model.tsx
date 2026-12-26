@@ -94,7 +94,7 @@ export default function Model() {
                 <p className="text-micro text-ink-3 mt-2">
                   {tp
                     ? <>The current model flags a referable-DR score at or above {tp.referable}. Threshold selection targeted {pct(tp.target_sensitivity)} sensitivity. Each validation fold used a threshold selected on separate patients. Across those folds, the classifier flagged {positivesCaught} of {validation?.positives} referable images and {falseFlags} other images. AUC and calibration error describe the underlying scores.</>
-                    : 'The threshold is set to keep sensitivity at or above 90% on validation data, because missing referable disease costs more than an extra referral.'}
+                    : `Each fold used a threshold chosen on separate patients, aiming for at least 90% sensitivity; the figures above are what it reached on held-out patients. The app uses ${m.thresholds?.referable}, the median of those thresholds.`}
                 </p>
               </div>
               <div className="grid lg:grid-cols-[auto_1fr] gap-8 items-start">

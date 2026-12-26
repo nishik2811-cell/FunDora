@@ -39,13 +39,20 @@ Patient-grouped cross-validation on the hackathon data (no patient in both train
 
 | | Value |
 |---|---|
-| Referable DR AUC | **0.91** |
-| Sensitivity / specificity at threshold 0.53 (nested estimate) | **88.8% / 67.3%** |
-| Macular oedema AUC | 0.82 |
-| External test, DeepDRiD (new camera) referable AUC | **0.94** |
+| Referable DR AUC | **0.93** |
+| Sensitivity / specificity (threshold chosen per fold) | **83.9% / 75.5%** |
+| Macular oedema AUC | 0.85 |
 
-Known limits: mild DR is rarely detected (7 training examples), and the threshold and quality gate need recalibration
-for new cameras. Full evaluation: [docs/ml.md](docs/ml.md).
+Tested on public datasets it never trained on, at the app's threshold (0.59):
+
+| | Referable AUC | Sensitivity | Specificity |
+|---|---|---|---|
+| DeepDRiD (evaluation split) | **0.98** | 97% | 88% |
+| IDRiD | **0.95** | 84% | 97% |
+| Messidor-2 | **0.95** | 67% | 97% |
+
+Known limits: a third of referable eyes were missed on Messidor-2, mild DR is unreliable, severe DR is often graded
+moderate, and some poor-quality photos pass the quality gate. Full evaluation: [docs/ml.md](docs/ml.md).
 
 ## Quick start
 
@@ -76,6 +83,8 @@ React · TypeScript · Tailwind · FastAPI · SQLAlchemy · LangGraph · PyTorch
 
 ## Data and licence
 
-No datasets, patient images or model weights are in this repository. The model was trained on the hackathon data plus
-APTOS 2019 (Kaggle competition data), and tested externally on DeepDRiD. See [docs/data-sources.md](docs/data-sources.md).
+No datasets, patient images or model weights are in this repository. The model was trained on the hackathon data,
+APTOS 2019 (Kaggle competition data) and [OIA-DDR](https://github.com/nkicsl/DDR-dataset)
+([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)), so the weights are for **non-commercial research
+only**. It was tested on DeepDRiD, IDRiD and Messidor-2. See [docs/data-sources.md](docs/data-sources.md).
 Code licence: not chosen yet (all rights reserved by default).

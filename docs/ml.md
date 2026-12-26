@@ -44,9 +44,32 @@ Frozen-feature baselines (`features.py` + `cv.py`) are kept for comparison.
   Inside each outer training fold, an inner grouped validation split (patients disjoint) drives early stopping
   (patience 6), temperature scaling per head, and thresholds: referable threshold = highest that keeps inner-validation
   sensitivity ≥ 90%. Thresholds are applied unchanged to the outer fold. **Only outer-fold predictions are reported.**
-- **Current model** uses 15 EfficientNet-B0 members. Within each fold, averaging logits across seeds and both image views precedes temperature scaling. Deployment averages the five resulting probability vectors. Internal evaluation scores each patient with the fold that excluded them.
+- **The served model** uses 15 EfficientNet-B0 members. Within each fold, averaging logits across seeds and both image views precedes temperature scaling. Deployment averages the five resulting probability vectors. Internal evaluation scores each patient with the fold that excluded them.
 
 ## Current release and external evaluation
+
+`efficientnet_b0-384-ens15-20261225-a02e1998`, served since 2026-12-26 with pipeline `fundora-serve-2` and a referable threshold of 0.59 (median of the fold thresholds). Same architecture, folds and seeds as the previous release, with two changes: 9,565 OIA-DDR train and valid images were added to the training folds, and training ran for up to 25 epochs instead of 12 (early stopping in both). The gains below therefore cannot be credited to the added images alone. Acceptance rules were written before scoring. Each model is shown at its own cut-off (0.53 previous, 0.59 current), on all graded images before quality rejection, previous → current:
+
+| Test set | Referable AUC | Sensitivity | Specificity | Grade QWK (4 classes) |
+|---|---|---|---|---|
+| Hackathon cross-validation (192) | 0.911 → 0.934 (n.s.) | see below | see below | 0.504 → 0.565 (n.s.) |
+| DeepDRiD evaluation (400) | 0.937 → **0.977** | 68.3% → 97.0% | 96.6% → 88.1% | 0.759 → 0.769 |
+| DeepDRiD validation (400) | 0.938 → **0.967** | 69.4% → 95.6% | 98.2% → 85.0% | 0.793 → 0.741 |
+| IDRiD (508) | 0.956 → 0.954 (n.s.) | 78.6% → 84.0% | 97.4% → 96.8% | 0.767 → **0.806** |
+| Messidor-2 (1,744) | 0.906 → **0.946** | 41.4% → 67.0% | 98.6% → 96.5% | 0.645 → **0.749** |
+| OIA-DDR test (3,759), same source as its training data | 0.887 → **0.965** | 31.4% → 68.1% | 99.3% → 98.8% | 0.495 → **0.817** |
+
+Bold: 95% CI of the paired bootstrap difference excludes 0; n.s.: it does not. The DeepDRiD QWK differences were not tested. In hackathon cross-validation at per-fold cut-offs the current model reaches 83.9% sensitivity and 75.5% specificity; no nested estimate exists for its 0.59 cut-off.
+
+- **Still weak:** a third of referable eyes in Messidor-2 and OIA-DDR are missed, and many severe eyes are graded moderate (79 of 110 in Messidor-2).
+- **Worse on the hackathon data (small counts):** severe/PDR F1 fell from 0.40 to 0.23 (7 images) and the ranking of ungradable photos from AUC 0.914 to 0.778 (12 images).
+- **Quality check (MSHF, `ml/gate_eval.py`), previous → current:** good photos rejected, portable 33 → 5 of 83, clinic 243 → 55 of 292; poor photos accepted, portable 8 → 74 of 219, clinic 0 → 100 of 208.
+- **Averaging both models: rejected.** It raised QWK on DeepDRiD, where the idea came from, but on Messidor-2 it was significantly worse than the current model alone.
+- **Per-clinic cut-off for the previous model (`ml/site_threshold.py`): failed its preset rule.** With 200 labelled images, median sensitivity on quality-accepted OIA-DDR images was 64.7% (required: 80%) at 88.8% specificity.
+
+The application withholds grades for rejected photos and queues them for human review. Reports for each test set are in `ml/reports/external_*_efficientnet_b0-384-ens15-20261225-a02e1998.json`.
+
+### Previous release (threshold 0.53)
 
 `efficientnet_b0-384-ens15-20261118-823cc532-t053` uses pipeline `fundora-serve-2` and a referable score threshold of 0.53. The 15 weight hashes and all per-fold calibrations match the preceding artifact. Grade predictions and image-quality decisions use the same rules as before this threshold change.
 
@@ -59,6 +82,15 @@ Threshold selection used four inner patient folds within each of five outer fold
 | Challenge evaluation | 59/400 | 112/164 (68.3%) | 228/236 (96.6%) | 16 / 13 / 28 / 2 |
 | Validation | 80/400 | 125/180 (69.4%) | 216/220 (98.2%) | 21 / 21 / 38 / 0 |
 
+**OIA-DDR official test split (4,105 images; 3,759 with a grade).** Same model at 0.53; DDR was not used for training or threshold selection. DDR publishes no patient IDs, so the confidence interval is per image. [Scores](../ml/reports/external_ddr_test.json)
+
+| Images | Referable AUC | Sensitivity | Specificity |
+|---|---:|---:|---:|
+| All graded (3,759) | 0.887 (95% CI 0.877–0.898) | 531/1690 (31.4%) | 2055/2069 (99.3%) |
+| Accepted by the quality check (2,269) | 0.863 (0.846–0.878) | 172/802 (21.4%) | 1457/1467 (99.3%) |
+
+Ranking partly transfers, but the 0.53 threshold does not: it misses most moderate disease (21% flagged) and about 28% of severe NPDR/PDR. The quality check rejected all 346 ungradable images and also 1,490 of 3,759 gradable ones. This result is why OIA-DDR was added to training.
+
 The application withholds grades for rejected photos. A queue entry records a request for human review. Detection and follow-up outcomes for those images remain unknown. The internal 90% sensitivity target and external quality coverage remain important limitations for the demo.
 
 ## Results
@@ -69,6 +101,7 @@ Outer-fold results, patient-grouped 5-fold CV (204 images). "Ref" = referable DR
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | EfficientNet-B0, fine-tuned, single seed (CPU, previously served) | 0.850 | 0.834 | 0.83 / 0.55 | 0.800 | 0.813 | 0.762 | 0.916 | 0.694 | 0.371 | 0.459 |
 | EfficientNet-B0, frozen features + logistic head | 0.826 | 0.863 | 0.90 / 0.45 | 0.843 | 0.802 | 0.725 | 0.960 | 0.698 | 0.411 | 0.431 |
+| **EfficientNet-B0 + APTOS 2019 + OIA-DDR (training folds only), 3 seeds per fold (served)** | **0.934** | 0.873 | 0.84 / 0.76 | 0.928 | **0.850** | 0.769 | 0.778 | 0.725 | 0.415 | 0.565 |
 | **EfficientNet-B0 + APTOS 2019 (training folds only), 3 seeds per fold (original thresholds)** | **0.911** | 0.859 | 0.81 / 0.78 | 0.893 | **0.824** | 0.727 | 0.914 | 0.738 | 0.455 | 0.504 |
 | EfficientNet-B0, 3-seed ensemble per fold (served before APTOS) | **0.897** | 0.889 | **0.87 / 0.76** | 0.853 | 0.800 | 0.720 | 0.946 | 0.726 | 0.359 | 0.543 |
 | EfficientNet-B0, single seed (GPU rerun) | 0.895 | 0.872 | 0.86 / 0.67 | 0.845 | 0.799 | 0.738 | 0.960 | 0.730 | 0.365 | 0.577 |
@@ -96,8 +129,8 @@ a gain elsewhere). Original threshold artifact `efficientnet_b0-384-ens15-202611
 chosen threshold is 0.81 (thresholds are fitted on ~33 inner-validation patients per fold and are noisy); the gradable
 ranking dipped slightly, while the deterministic quality checks still apply to every image.
 RETFound (gated weights, user's HF account) was tried and **not** adopted: at its native 224 px it trailed ImageNet-B0
-both fine-tuned (0.756) and frozen (0.737), most likely because microaneurysm-scale detail is lost. OIA-DDR is pending:
-Google Drive's public-download quota blocked it.
+both fine-tuned (0.756) and frozen (0.737), most likely because microaneurysm-scale detail is lost. OIA-DDR has since been
+obtained; the model trained with it is the [current release](#current-release-and-external-evaluation).
 
 **Model choice (2026-11-18, Phase A).** Patient-level paired bootstrap (`ml/compare.py`), 3-seed B0 ensemble minus the
 previous served model: referable AUC **+0.047 (95% CI +0.015 to +0.082, significant)**, DME −0.013 [−0.052, +0.025],
@@ -129,7 +162,7 @@ The brief gives a benchmark F1 of 0.88. Its label definition, averaging method a
 
 ## Not implemented (and why)
 
-- **Lesion detection/segmentation** requires pixel or lesion annotations. The current training set supplies image-level grades. IDRiD is reserved for external evaluation.
+- **Lesion detection/segmentation** requires pixel or lesion annotations. The current training set supplies image-level grades. IDRiD is used for external evaluation only.
 - **Progression prediction**: no longitudinal labels. History shows recorded grades only.
 - **ONNX/offline inference**: gradient Grad-CAM needs the PyTorch graph. An ONNX classifier is a possible later path
   once prediction parity is tested; offline mode is not claimed.

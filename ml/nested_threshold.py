@@ -50,8 +50,7 @@ def main():
     g = grade.numpy()
     strat = np.where(g >= 2, 1, np.where(g >= 0, 0, 2))
     if a.extra:
-        _, xe, ge, de, qe = F.load(Path(a.extra), a.size)
-        x = F.torch.cat([x, xe]); grade = F.torch.cat([grade, ge]); dme = F.torch.cat([dme, de]); gradable = F.torch.cat([gradable, qe])
+        x, grade, dme, gradable = F.add_external(a.extra, a.size, x, grade, dme, gradable)
         extra_idx = np.arange(n, len(x))
     else:
         extra_idx = np.arange(0)

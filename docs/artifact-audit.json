@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-18",
+  "checked_on": "2026-12-26",
   "training": {
     "rows": 204,
     "sha256": "cfb2baea43e51133a1a5d3069be68a76e26a79b12548e83ae57e2c25a95bf4fc"
@@ -9,83 +9,83 @@
     "sha256": "d0db17ba60abb363931b7897617bd602c3436d5317a336361ff0acdf488de9e2",
     "exact_training_row_matches": 5
   },
-  "served_version": "efficientnet_b0-384-ens15-20261118-823cc532-t053",
-  "metadata_sha256": "1e997ba688fc328e72b5b8b00c87c8a3c509994491a26474e70101367563e85b",
+  "served_version": "efficientnet_b0-384-ens15-20261225-a02e1998",
+  "metadata_sha256": "3ab67b4fc464f5789cb94b5ffa3d9d5f477c9daa8357f6fc382247a00a9f560c",
   "members": [
     {
       "file": "fold0_seed0.pt",
       "fold": 0,
-      "sha256": "b3d14b0e9001b997f2adc1a9212d6432193b168e25ac0e14b1e8c0f25050a138"
+      "sha256": "9bc0d33a46745269cacb89adefacdb594a16f4f4e085c67a01248b01e25829f9"
     },
     {
       "file": "fold0_seed1.pt",
       "fold": 0,
-      "sha256": "c4df660576dd9f7c7a2ab3e037861c9e5974a536317034083af4ad77ffa4a1fa"
+      "sha256": "8777cc9de4208ed2a82e1496acce4047cfca235d1c2399f604e567115b8efa69"
     },
     {
       "file": "fold0_seed2.pt",
       "fold": 0,
-      "sha256": "17df0a3d17954ce31ac0c019b0cbdef57f78bdf937751d09fc9baa5d1f2dc524"
+      "sha256": "a389b05d6ba9c6d838dc9845165279eb30adda9209a22be78ad225d85bd5005a"
     },
     {
       "file": "fold1_seed0.pt",
       "fold": 1,
-      "sha256": "f1123441b34c4e1c853f2b484be857e3d130f10ab1840c4f0b721e160acb1b84"
+      "sha256": "5bfaf3940699fb1abfa9722db58e902428a8c1f58725a39eb46bec4fc7d48796"
     },
     {
       "file": "fold1_seed1.pt",
       "fold": 1,
-      "sha256": "b01165797980ecab2d12246d5439b870243bf188e49f8708649891273d4d07e7"
+      "sha256": "b5f7f2d87a8442ecc526b7abfad1be13927eab663c6e311452f5747a4b886277"
     },
     {
       "file": "fold1_seed2.pt",
       "fold": 1,
-      "sha256": "73ee459c43f34806e00b431e637f571cd7d06ac05dc13f3d3e42ec89dd6e3d16"
+      "sha256": "dc5d887948de4bf6c0777a68dfe94439d5131f81b755a958e755dcecbafddb21"
     },
     {
       "file": "fold2_seed0.pt",
       "fold": 2,
-      "sha256": "8e2fbb1c597dcfdc25118d388bc2d2e5b863d3692e48ff1ad009f4828004b3d6"
+      "sha256": "62e1b6d09737095339a06f51d7c31ce14543b7a93c001420cd5f324b6439ea19"
     },
     {
       "file": "fold2_seed1.pt",
       "fold": 2,
-      "sha256": "ef268d7891c0324a97e2f7214dd7994949142ff21547b79b283070e1cd080a91"
+      "sha256": "01de805756db31bccddf6924cc487550b7cf16b4350d1a6aa1442459a34f9bbd"
     },
     {
       "file": "fold2_seed2.pt",
       "fold": 2,
-      "sha256": "4ed877497edf0ea588a79ff19bfb47a739d53d93c8b46c91ba7e71abafc29748"
+      "sha256": "f521a14129c8f0c4307604a524df8add54dcdfaf12bf5abd6d345719e9ca608e"
     },
     {
       "file": "fold3_seed0.pt",
       "fold": 3,
-      "sha256": "901f26b34e157920bcca9f39590fcb4d0338c96c0fccd7d9c07ab57a42a50dcb"
+      "sha256": "8447881c65227120a4ed83d01aabc58380dd0caa5d1a70aa2284e062979e2461"
     },
     {
       "file": "fold3_seed1.pt",
       "fold": 3,
-      "sha256": "ad13bdd4df9a9c6bd95c9fda60219a77fa318461399a7f8d8eac066b9954b2f9"
+      "sha256": "e9d6508ab0f58ba2cf6712790768f1224603fb5e7c427883804b330b12d56b62"
     },
     {
       "file": "fold3_seed2.pt",
       "fold": 3,
-      "sha256": "519442065d4489b492d016dea316abfcd3d8754b55145acb5abcb9fc1516c60a"
+      "sha256": "feddb7050d71f52eca2cdbf004330eb10cf0ede698fd98f836940d1730925847"
     },
     {
       "file": "fold4_seed0.pt",
       "fold": 4,
-      "sha256": "1d27bc65266812a13cd474a4873388cda02064b2563d916cd2dd36b3113f187f"
+      "sha256": "368f83ab2297b572cbbb23a438e0461b08ba4f8c7d1dc37592ee7c56e5192242"
     },
     {
       "file": "fold4_seed1.pt",
       "fold": 4,
-      "sha256": "7395d85b31d49c38079af94201e08b3aef43571bea32f5a0da5560edbbef2fbf"
+      "sha256": "f0268dc958cc59777176d0a8f9846b4fb2e549e8993f71ec81405745ba32fb68"
     },
     {
       "file": "fold4_seed2.pt",
       "fold": 4,
-      "sha256": "8dab4e64c7f56f556ff4cc112a1b799ca0e3f75c000b585d6b7750dbea54a57c"
+      "sha256": "735ca15605f220b47f38b580ab7625922157e1362b3d546eae99d6e030c45756"
     }
   ],
   "inference_source_sha256": {
@@ -94,7 +94,7 @@
     "backend/app/inference/net.py": "3139a5f2d4ea5ed8dcae911b78fe731b8ebaf10d505b9fdd0c1c303ae6a08678"
   },
   "pipeline_note": "Each new screening stores its workflow pipeline version. Earlier records without a captured value remain unversioned.",
-  "previous_version": "efficientnet_b0-384-ens15-20261118-823cc532",
+  "previous_version": "efficientnet_b0-384-ens15-20261118-823cc532-t053",
   "pipeline_version": "fundora-serve-2",
-  "referable_threshold": 0.53
+  "referable_threshold": 0.59
 }

@@ -12,7 +12,7 @@ training, and [Ollama](https://ollama.com) for the free local Copilot.
 Model weights are not stored in git (about 240 MB). Either:
 
 - **Download** `fundora-model.zip` from this repository's **Releases** page and unzip it into `ml/models/`, or
-- **Train** it yourself (needs the hackathon parquet and a Kaggle token for APTOS; see [ml/models/README.md](ml/models/README.md)
+- **Train** it yourself (needs the hackathon parquet and a Kaggle token for APTOS, and OIA-DDR; see [ml/models/README.md](ml/models/README.md)
   and [docs/ml.md](docs/ml.md)):
 
 ```bash
@@ -21,8 +21,9 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
 .venv/bin/python decode.py /path/to/dr-training-dataset.parquet data
 .venv/bin/python fetch_aptos.py /path/to/storage/aptos
-.venv/bin/python finetune.py cv efficientnet_b0.ra_in1k --size 384 --epochs 12 --seeds 3 --extra /path/to/storage/aptos --tag b0_384_aptos_s3 --save
-.venv/bin/python finetune.py export b0_384_aptos_s3   # then write the printed version into models/CURRENT
+.venv/bin/python fetch_ddr.py /path/to/ddr.zip /path/to/storage/ddr   # OIA-DDR; download steps are at the top of the script
+.venv/bin/python finetune.py cv efficientnet_b0.ra_in1k --size 384 --epochs 25 --bs 16 --seeds 3 --extra /path/to/storage/aptos,/path/to/storage/ddr/ddr_train --tag b0_384_aptos_ddr_s3 --save
+.venv/bin/python finetune.py export b0_384_aptos_ddr_s3   # then write the printed version into models/CURRENT
 ```
 
 For GPU training, install torch from the CUDA index that matches your driver instead of the CPU one. Training picks up
