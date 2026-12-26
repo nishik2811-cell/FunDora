@@ -16,6 +16,8 @@ import csv
 import json
 import os
 import time
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -51,12 +53,14 @@ def _prep(args):
     return np.asarray(Image.fromarray(crop).resize((size, size), Image.BICUBIC)).transpose(2, 0, 1)
 
 
-def load(data: Path, size: int):
-    """Decode + retina-crop every image (parallel across CPU cores; external sets have thousands of images)."""
+def load(data: Path, size: int, x=None):
+    """Decode + retina-crop every image (parallel across CPU cores; external sets have thousands of images), into `x` if given."""
     from multiprocessing import Pool
     rows = list(csv.DictReader(open(data / "labels.csv")))
     jobs = [(data / "images" / r["file"], size) for r in rows]
-    x = torch.empty((len(jobs), 3, size, size), dtype=torch.uint8)  # filled in place: thousands of images, one copy
+    if x is None:
+        x = torch.empty((len(jobs), 3, size, size), dtype=torch.uint8)
+    assert len(x) == len(jobs)  # filled in place: thousands of images, one copy
     if len(jobs) > 500:
         with Pool(12) as pool:
             for i, im in enumerate(pool.imap(_prep, jobs, chunksize=32)):
@@ -77,15 +81,14 @@ def add_external(extra: str, size: int, x, *labels):
     """Append comma-separated external dataset dirs after our own images."""
     dirs = [Path(e) for e in extra.split(",")]
     at = len(x)
-    total = at + sum(len(list(csv.DictReader(open(d / "labels.csv")))) for d in dirs)
+    sizes = [len(list(csv.DictReader(open(d / "labels.csv")))) for d in dirs]
+    total = at + sum(sizes)
     own, x = x, torch.empty((total, *x.shape[1:]), dtype=torch.uint8)
     x[:at] = own
-    for d in dirs:  # one set at a time, so memory never holds every set twice
-        _, xe, *more = load(d, size)
-        x[at:at + len(xe)] = xe
-        at += len(xe)
+    for d, k in zip(dirs, sizes):  # straight into its place, so memory never holds a set twice
+        _, _, *more = load(d, size, x[at:at + k])
+        at += k
         labels = [torch.cat([a, b]) for a, b in zip(labels, more)]
-        del xe
     assert at == total == len(labels[0])
     return x, *labels
 
@@ -113,6 +116,21 @@ def to_input(x_uint8, train):
     if train:
         x = torch.stack([AUG(i) for i in x])
     return ((x - NORM_MEAN) / NORM_STD).contiguous(memory_format=torch.channels_last)
+
+
+def batches(x, perm, bs):
+    """Augmented batches in order, prepared a few steps ahead by a single thread so the GPU doesn't wait. One thread draws the
+    random numbers in the same order as preparing them in the loop, so the batches are identical."""
+    idx = [b for b in (perm[i:i + bs] for i in range(0, len(perm), bs)) if len(b) > 1]
+    with ThreadPoolExecutor(1) as pool:
+        jobs = deque()
+        for b in idx:
+            jobs.append((b, pool.submit(lambda b: to_input(x[b], True), b)))
+            if len(jobs) > 3:
+                b0, j = jobs.popleft()
+                yield b0, j.result()
+        for b0, j in jobs:
+            yield b0, j.result()
 
 
 def losses(out, grade, dme, gradable, w_grade):
@@ -168,12 +186,9 @@ def train(name, x, grade, dme, gradable, tr, va, epochs, seed, log, lr=2e-4, bs=
     for ep in range(epochs):
         model.train()
         perm = np.random.permutation(tr)
-        for i in range(0, len(perm), bs):
-            b = perm[i:i + bs]
-            if len(b) < 2:
-                continue
+        for b, xb in batches(x, perm, bs):
             with AMP:
-                out = model(to_input(x[b], True).to(DEVICE))
+                out = model(xb.to(DEVICE))
             out = [o.float() for o in out]
             loss = losses(out, grade[b].to(DEVICE), dme[b].to(DEVICE), gradable[b].to(DEVICE), w_grade)
             opt.zero_grad()

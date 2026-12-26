@@ -1,0 +1,125 @@
+{
+ "dataset": "APTOS 2019, tenth kept for choosing the severe cut-off; not a test",
+ "model_version": "efficientnet_b0-384-ens15-20261226-00694f73",
+ "threshold_referable": 0.71,
+ "grade_support_5class": [
+  181,
+  37,
+  100,
+  19,
+  30
+ ],
+ "all_images": {
+  "subset": "all images (quality gate ignored)",
+  "n_images": 367,
+  "n_patients": 367,
+  "referable_prevalence": 0.406,
+  "referable_auc": 0.985,
+  "referable_auc_ci95": [
+   0.973,
+   0.994
+  ],
+  "referable_sensitivity": 0.799,
+  "referable_specificity": 0.972,
+  "referable_f1": 0.869,
+  "referable_confusion": [
+   [
+    212,
+    6
+   ],
+   [
+    30,
+    119
+   ]
+  ],
+  "any_dr_auc": 1.0,
+  "grade4_weighted_f1": 0.887,
+  "grade4_macro_f1": 0.827,
+  "grade4_qwk": 0.953,
+  "grade4_confusion": [
+   [
+    179,
+    2,
+    0,
+    0
+   ],
+   [
+    1,
+    29,
+    6,
+    1
+   ],
+   [
+    0,
+    13,
+    77,
+    10
+   ],
+   [
+    0,
+    0,
+    9,
+    40
+   ]
+  ]
+ },
+ "gate_passed": {
+  "subset": "images the app's quality gate accepts",
+  "n_images": 300,
+  "n_patients": 300,
+  "referable_prevalence": 0.387,
+  "referable_auc": 0.991,
+  "referable_auc_ci95": [
+   0.982,
+   0.997
+  ],
+  "referable_sensitivity": 0.862,
+  "referable_specificity": 0.973,
+  "referable_f1": 0.905,
+  "referable_confusion": [
+   [
+    179,
+    5
+   ],
+   [
+    16,
+    100
+   ]
+  ],
+  "any_dr_auc": 1.0,
+  "grade4_weighted_f1": 0.891,
+  "grade4_macro_f1": 0.83,
+  "grade4_qwk": 0.958,
+  "grade4_confusion": [
+   [
+    153,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    23,
+    6,
+    0
+   ],
+   [
+    0,
+    9,
+    57,
+    8
+   ],
+   [
+    0,
+    0,
+    8,
+    34
+   ]
+  ]
+ },
+ "quality_gate": {
+  "rejected": 67,
+  "of": 367
+ },
+ "per_image_note": "Per-image rows are kept out of git: APTOS 2019 is under competition terms. Rerun ml/external_eval.py to regenerate them."
+}

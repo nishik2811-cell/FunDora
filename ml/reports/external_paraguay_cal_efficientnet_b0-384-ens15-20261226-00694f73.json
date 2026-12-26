@@ -1,0 +1,4482 @@
+{
+ "dataset": "Asunci\u00f3n hospital, part kept for choosing the severe cut-off (CC BY 4.0); not a test",
+ "model_version": "efficientnet_b0-384-ens15-20261226-00694f73",
+ "threshold_referable": 0.71,
+ "grade_support_5class": [
+  131,
+  1,
+  15,
+  67,
+  46
+ ],
+ "all_images": {
+  "subset": "all images (quality gate ignored)",
+  "n_images": 260,
+  "n_patients": 260,
+  "referable_prevalence": 0.492,
+  "referable_auc": 0.999,
+  "referable_auc_ci95": [
+   0.997,
+   1.0
+  ],
+  "referable_sensitivity": 0.977,
+  "referable_specificity": 0.985,
+  "referable_f1": 0.98,
+  "referable_confusion": [
+   [
+    130,
+    2
+   ],
+   [
+    3,
+    125
+   ]
+  ],
+  "any_dr_auc": 0.998,
+  "grade4_weighted_f1": 0.929,
+  "grade4_macro_f1": 0.617,
+  "grade4_qwk": 0.949,
+  "grade4_confusion": [
+   [
+    127,
+    0,
+    0,
+    4
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    7,
+    8
+   ],
+   [
+    1,
+    0,
+    3,
+    109
+   ]
+  ]
+ },
+ "gate_passed": {
+  "subset": "images the app's quality gate accepts",
+  "n_images": 97,
+  "n_patients": 97,
+  "referable_prevalence": 0.577,
+  "referable_auc": 0.998,
+  "referable_auc_ci95": [
+   0.994,
+   1.0
+  ],
+  "referable_sensitivity": 0.982,
+  "referable_specificity": 0.976,
+  "referable_f1": 0.982,
+  "referable_confusion": [
+   [
+    40,
+    1
+   ],
+   [
+    1,
+    55
+   ]
+  ],
+  "any_dr_auc": 0.995,
+  "grade4_weighted_f1": 0.911,
+  "grade4_macro_f1": 0.634,
+  "grade4_qwk": 0.902,
+  "grade4_confusion": [
+   [
+    37,
+    0,
+    0,
+    3
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    3,
+    2
+   ],
+   [
+    1,
+    0,
+    1,
+    49
+   ]
+  ]
+ },
+ "quality_gate": {
+  "rejected": 163,
+  "of": 260
+ },
+ "per_image": [
+  {
+   "image": "paraguay_1_107",
+   "patient": "paraguay_1_107",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9673200249671936,
+    0.017400000244379044,
+    0.005750000011175871,
+    0.009530000388622284
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9897
+  },
+  {
+   "image": "paraguay_1_109",
+   "patient": "paraguay_1_109",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9618300199508667,
+    0.02184000052511692,
+    0.0059899999760091305,
+    0.010339999571442604
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9876
+  },
+  {
+   "image": "paraguay_1_116",
+   "patient": "paraguay_1_116",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9673500061035156,
+    0.018219999969005585,
+    0.0034199999645352364,
+    0.011009999550879002
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9879
+  },
+  {
+   "image": "paraguay_1_12",
+   "patient": "paraguay_1_12",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.24081000685691833,
+    0.09997999668121338,
+    0.19205999374389648,
+    0.4671500027179718
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9841
+  },
+  {
+   "image": "paraguay_1_121",
+   "patient": "paraguay_1_121",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9439100027084351,
+    0.04052000120282173,
+    0.005679999943822622,
+    0.009890000335872173
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9969
+  },
+  {
+   "image": "paraguay_1_125",
+   "patient": "paraguay_1_125",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9673299789428711,
+    0.019370000809431076,
+    0.006149999797344208,
+    0.007149999961256981
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9857
+  },
+  {
+   "image": "paraguay_1_129",
+   "patient": "paraguay_1_129",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9840099811553955,
+    0.008980000391602516,
+    0.003289999905973673,
+    0.0037299999967217445
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.988
+  },
+  {
+   "image": "paraguay_1_132",
+   "patient": "paraguay_1_132",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9730499982833862,
+    0.014530000276863575,
+    0.002940000034868717,
+    0.00949000008404255
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9949
+  },
+  {
+   "image": "paraguay_1_138",
+   "patient": "paraguay_1_138",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9149100184440613,
+    0.07018999755382538,
+    0.008919999934732914,
+    0.005979999899864197
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9978
+  },
+  {
+   "image": "paraguay_1_14",
+   "patient": "paraguay_1_14",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7312099933624268,
+    0.05172999948263168,
+    0.1646299958229065,
+    0.05243000015616417
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9877
+  },
+  {
+   "image": "paraguay_1_140",
+   "patient": "paraguay_1_140",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9721300005912781,
+    0.016950000077486038,
+    0.0041600000113248825,
+    0.00675999978557229
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9966
+  },
+  {
+   "image": "paraguay_1_144",
+   "patient": "paraguay_1_144",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9680100083351135,
+    0.02012999914586544,
+    0.005109999794512987,
+    0.006750000175088644
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9918
+  },
+  {
+   "image": "paraguay_1_15",
+   "patient": "paraguay_1_15",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7095699906349182,
+    0.058010000735521317,
+    0.17640000581741333,
+    0.05601000040769577
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9677
+  },
+  {
+   "image": "paraguay_1_153",
+   "patient": "paraguay_1_153",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9724900126457214,
+    0.0203000009059906,
+    0.003010000102221966,
+    0.004209999926388264
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9955
+  },
+  {
+   "image": "paraguay_1_155",
+   "patient": "paraguay_1_155",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9647700190544128,
+    0.02126999944448471,
+    0.004920000210404396,
+    0.009039999917149544
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9912
+  },
+  {
+   "image": "paraguay_1_166",
+   "patient": "paraguay_1_166",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9483799934387207,
+    0.037050001323223114,
+    0.007379999849945307,
+    0.007189999800175428
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9951
+  },
+  {
+   "image": "paraguay_1_168",
+   "patient": "paraguay_1_168",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9501799941062927,
+    0.02710000053048134,
+    0.007410000078380108,
+    0.015300000086426735
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9924
+  },
+  {
+   "image": "paraguay_1_175",
+   "patient": "paraguay_1_175",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9527699947357178,
+    0.022339999675750732,
+    0.00786999985575676,
+    0.017020000144839287
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "paraguay_1_177",
+   "patient": "paraguay_1_177",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9694700241088867,
+    0.021779999136924744,
+    0.00406000018119812,
+    0.004689999856054783
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9969
+  },
+  {
+   "image": "paraguay_1_179",
+   "patient": "paraguay_1_179",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9542800188064575,
+    0.028669999912381172,
+    0.005810000002384186,
+    0.011239999905228615
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9957
+  },
+  {
+   "image": "paraguay_1_180",
+   "patient": "paraguay_1_180",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9740599989891052,
+    0.01351999957114458,
+    0.00394000019878149,
+    0.00848000030964613
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9932
+  },
+  {
+   "image": "paraguay_1_182",
+   "patient": "paraguay_1_182",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9737300276756287,
+    0.012740000151097775,
+    0.004269999917596579,
+    0.009259999729692936
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9944
+  },
+  {
+   "image": "paraguay_1_186",
+   "patient": "paraguay_1_186",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9160299897193909,
+    0.04594000056385994,
+    0.013899999670684338,
+    0.024129999801516533
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9913
+  },
+  {
+   "image": "paraguay_1_189",
+   "patient": "paraguay_1_189",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9688799977302551,
+    0.01413000002503395,
+    0.0067900000140070915,
+    0.010200000368058681
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9864
+  },
+  {
+   "image": "paraguay_1_19",
+   "patient": "paraguay_1_19",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9080899953842163,
+    0.03288000077009201,
+    0.03635000064969063,
+    0.022690000012516975
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9954
+  },
+  {
+   "image": "paraguay_1_192",
+   "patient": "paraguay_1_192",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9657300114631653,
+    0.02119000069797039,
+    0.005929999984800816,
+    0.007149999961256981
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9948
+  },
+  {
+   "image": "paraguay_1_193",
+   "patient": "paraguay_1_193",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9472100138664246,
+    0.0218299999833107,
+    0.017410000786185265,
+    0.01355000026524067
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9936
+  },
+  {
+   "image": "paraguay_1_202",
+   "patient": "paraguay_1_202",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9470300078392029,
+    0.029120000079274178,
+    0.011540000326931477,
+    0.012310000136494637
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9964
+  },
+  {
+   "image": "paraguay_1_207",
+   "patient": "paraguay_1_207",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7842900156974792,
+    0.017410000786185265,
+    0.03420000150799751,
+    0.16408999264240265
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9979
+  },
+  {
+   "image": "paraguay_1_210",
+   "patient": "paraguay_1_210",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9530799984931946,
+    0.028610000386834145,
+    0.005880000069737434,
+    0.012439999729394913
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9932
+  },
+  {
+   "image": "paraguay_1_214",
+   "patient": "paraguay_1_214",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9607399702072144,
+    0.019430000334978104,
+    0.004559999797493219,
+    0.015259999781847
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9914
+  },
+  {
+   "image": "paraguay_1_219",
+   "patient": "paraguay_1_219",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.967710018157959,
+    0.017139999195933342,
+    0.004860000219196081,
+    0.010289999656379223
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.993
+  },
+  {
+   "image": "paraguay_1_220",
+   "patient": "paraguay_1_220",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9683600068092346,
+    0.017570000141859055,
+    0.0065299998968839645,
+    0.007540000136941671
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9869
+  },
+  {
+   "image": "paraguay_1_221",
+   "patient": "paraguay_1_221",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9746400117874146,
+    0.013989999890327454,
+    0.003329999977722764,
+    0.008030000142753124
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9828
+  },
+  {
+   "image": "paraguay_1_231",
+   "patient": "paraguay_1_231",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9386900067329407,
+    0.0399399995803833,
+    0.013770000077784061,
+    0.007600000128149986
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9864
+  },
+  {
+   "image": "paraguay_1_235",
+   "patient": "paraguay_1_235",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9205700159072876,
+    0.050450000911951065,
+    0.013260000385344028,
+    0.015720000490546227
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9858
+  },
+  {
+   "image": "paraguay_1_239",
+   "patient": "paraguay_1_239",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9343600273132324,
+    0.04448999837040901,
+    0.013249999843537807,
+    0.007890000008046627
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9793
+  },
+  {
+   "image": "paraguay_1_24",
+   "patient": "paraguay_1_24",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9699299931526184,
+    0.019659999758005142,
+    0.003470000112429261,
+    0.006940000224858522
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9941
+  },
+  {
+   "image": "paraguay_1_240",
+   "patient": "paraguay_1_240",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9812399744987488,
+    0.008179999887943268,
+    0.005950000137090683,
+    0.004629999864846468
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9864
+  },
+  {
+   "image": "paraguay_1_242",
+   "patient": "paraguay_1_242",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9746099710464478,
+    0.01624000072479248,
+    0.004220000002533197,
+    0.0049299998208880424
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9655
+  },
+  {
+   "image": "paraguay_1_243",
+   "patient": "paraguay_1_243",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9760199785232544,
+    0.015799999237060547,
+    0.003530000103637576,
+    0.004650000017136335
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.9792
+  },
+  {
+   "image": "paraguay_1_259",
+   "patient": "paraguay_1_259",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9331700205802917,
+    0.046160001307725906,
+    0.009220000356435776,
+    0.011459999717772007
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.992
+  },
+  {
+   "image": "paraguay_1_264",
+   "patient": "paraguay_1_264",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9151600003242493,
+    0.037470001727342606,
+    0.023259999230504036,
+    0.024119999259710312
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9588
+  },
+  {
+   "image": "paraguay_1_267",
+   "patient": "paraguay_1_267",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9548500180244446,
+    0.030700000002980232,
+    0.0073899999260902405,
+    0.0070500001311302185
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.9938
+  },
+  {
+   "image": "paraguay_1_27",
+   "patient": "paraguay_1_27",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9355499744415283,
+    0.041349999606609344,
+    0.01759999990463257,
+    0.005489999894052744
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9955
+  },
+  {
+   "image": "paraguay_1_271",
+   "patient": "paraguay_1_271",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8138899803161621,
+    0.07109999656677246,
+    0.10196000337600708,
+    0.013050000183284283
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.8843
+  },
+  {
+   "image": "paraguay_1_272",
+   "patient": "paraguay_1_272",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9537699818611145,
+    0.024730000644922256,
+    0.00791999977082014,
+    0.013580000028014183
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9873
+  },
+  {
+   "image": "paraguay_1_273",
+   "patient": "paraguay_1_273",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9518300294876099,
+    0.02418000064790249,
+    0.006020000204443932,
+    0.017969999462366104
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9829
+  },
+  {
+   "image": "paraguay_1_280",
+   "patient": "paraguay_1_280",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9629899859428406,
+    0.021059999242424965,
+    0.005979999899864197,
+    0.009960000403225422
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9903
+  },
+  {
+   "image": "paraguay_1_285",
+   "patient": "paraguay_1_285",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9582700133323669,
+    0.026520000770688057,
+    0.0067900000140070915,
+    0.008419999852776527
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9915
+  },
+  {
+   "image": "paraguay_1_289",
+   "patient": "paraguay_1_289",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9637699723243713,
+    0.022520000115036964,
+    0.004650000017136335,
+    0.009060000069439411
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9865
+  },
+  {
+   "image": "paraguay_1_290",
+   "patient": "paraguay_1_290",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9077100157737732,
+    0.04236000031232834,
+    0.02126000076532364,
+    0.028669999912381172
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9821
+  },
+  {
+   "image": "paraguay_1_296",
+   "patient": "paraguay_1_296",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9501500129699707,
+    0.039159998297691345,
+    0.00482999999076128,
+    0.005859999917447567
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "paraguay_1_310",
+   "patient": "paraguay_1_310",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8583999872207642,
+    0.04187000170350075,
+    0.05793000012636185,
+    0.04180999845266342
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9878
+  },
+  {
+   "image": "paraguay_1_311",
+   "patient": "paraguay_1_311",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8875600099563599,
+    0.036740001291036606,
+    0.04303000122308731,
+    0.032669998705387115
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.759
+  },
+  {
+   "image": "paraguay_1_327",
+   "patient": "paraguay_1_327",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9606000185012817,
+    0.014999999664723873,
+    0.00761000020429492,
+    0.016790000721812248
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9961
+  },
+  {
+   "image": "paraguay_1_330",
+   "patient": "paraguay_1_330",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9101899862289429,
+    0.04969000071287155,
+    0.021150000393390656,
+    0.018969999626278877
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9614
+  },
+  {
+   "image": "paraguay_1_338",
+   "patient": "paraguay_1_338",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.920740008354187,
+    0.029430000111460686,
+    0.02150999940931797,
+    0.02833000011742115
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.983
+  },
+  {
+   "image": "paraguay_1_339",
+   "patient": "paraguay_1_339",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.615119993686676,
+    0.04318000003695488,
+    0.09903000295162201,
+    0.2426699995994568
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9762
+  },
+  {
+   "image": "paraguay_1_342",
+   "patient": "paraguay_1_342",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.38273000717163086,
+    0.14000999927520752,
+    0.23330999910831451,
+    0.2439499944448471
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9653
+  },
+  {
+   "image": "paraguay_1_347",
+   "patient": "paraguay_1_347",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9450799822807312,
+    0.029260000213980675,
+    0.013220000080764294,
+    0.012439999729394913
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9614
+  },
+  {
+   "image": "paraguay_1_350",
+   "patient": "paraguay_1_350",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9523000121116638,
+    0.029090000316500664,
+    0.009940000250935555,
+    0.008670000359416008
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9878
+  },
+  {
+   "image": "paraguay_1_354",
+   "patient": "paraguay_1_354",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9602500200271606,
+    0.026979999616742134,
+    0.005539999809116125,
+    0.007240000180900097
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.9828
+  },
+  {
+   "image": "paraguay_1_356",
+   "patient": "paraguay_1_356",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9287899732589722,
+    0.028230000287294388,
+    0.018050000071525574,
+    0.02493000030517578
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9823
+  },
+  {
+   "image": "paraguay_1_358",
+   "patient": "paraguay_1_358",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.870419979095459,
+    0.07626999914646149,
+    0.04077000170946121,
+    0.012539999559521675
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9805
+  },
+  {
+   "image": "paraguay_1_361",
+   "patient": "paraguay_1_361",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9533699750900269,
+    0.026100000366568565,
+    0.011839999817311764,
+    0.0086899995803833
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9918
+  },
+  {
+   "image": "paraguay_1_367",
+   "patient": "paraguay_1_367",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7843499779701233,
+    0.07287999987602234,
+    0.05736999958753586,
+    0.08540000021457672
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9806
+  },
+  {
+   "image": "paraguay_1_369",
+   "patient": "paraguay_1_369",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9236999750137329,
+    0.04328000172972679,
+    0.01754000037908554,
+    0.015479999594390392
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9894
+  },
+  {
+   "image": "paraguay_1_371",
+   "patient": "paraguay_1_371",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9593700170516968,
+    0.024070000275969505,
+    0.0065100002102553844,
+    0.010049999691545963
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9904
+  },
+  {
+   "image": "paraguay_1_372",
+   "patient": "paraguay_1_372",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8827499747276306,
+    0.057500001043081284,
+    0.04041000083088875,
+    0.019349999725818634
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.955
+  },
+  {
+   "image": "paraguay_1_376",
+   "patient": "paraguay_1_376",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.35269999504089355,
+    0.06589999794960022,
+    0.26875001192092896,
+    0.31266000866889954
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9848
+  },
+  {
+   "image": "paraguay_1_384",
+   "patient": "paraguay_1_384",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9480000138282776,
+    0.029009999707341194,
+    0.008179999887943268,
+    0.014820000156760216
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9847
+  },
+  {
+   "image": "paraguay_1_386",
+   "patient": "paraguay_1_386",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9518799781799316,
+    0.024219999089837074,
+    0.012380000203847885,
+    0.01152000017464161
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.9721
+  },
+  {
+   "image": "paraguay_1_392",
+   "patient": "paraguay_1_392",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9447000026702881,
+    0.035349998623132706,
+    0.01286999974399805,
+    0.007079999893903732
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9847
+  },
+  {
+   "image": "paraguay_1_399",
+   "patient": "paraguay_1_399",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9701799750328064,
+    0.013770000077784061,
+    0.003169999923557043,
+    0.012880000285804272
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9838
+  },
+  {
+   "image": "paraguay_1_40",
+   "patient": "paraguay_1_40",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9446700215339661,
+    0.03912999853491783,
+    0.01006999984383583,
+    0.006120000034570694
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.992
+  },
+  {
+   "image": "paraguay_1_400",
+   "patient": "paraguay_1_400",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9756500124931335,
+    0.011490000411868095,
+    0.003539999946951866,
+    0.009320000186562538
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9901
+  },
+  {
+   "image": "paraguay_1_404",
+   "patient": "paraguay_1_404",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9708399772644043,
+    0.020749999210238457,
+    0.0027600000612437725,
+    0.005659999791532755
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9884
+  },
+  {
+   "image": "paraguay_1_410",
+   "patient": "paraguay_1_410",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9762200117111206,
+    0.013340000063180923,
+    0.001879999996162951,
+    0.008569999597966671
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9923
+  },
+  {
+   "image": "paraguay_1_432",
+   "patient": "paraguay_1_432",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.918470025062561,
+    0.04284000024199486,
+    0.01624000072479248,
+    0.022450000047683716
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9775
+  },
+  {
+   "image": "paraguay_1_440",
+   "patient": "paraguay_1_440",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9710900187492371,
+    0.017980000004172325,
+    0.004970000125467777,
+    0.005960000213235617
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9815
+  },
+  {
+   "image": "paraguay_1_442",
+   "patient": "paraguay_1_442",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.926010012626648,
+    0.050700001418590546,
+    0.012719999998807907,
+    0.01056000031530857
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.986
+  },
+  {
+   "image": "paraguay_1_443",
+   "patient": "paraguay_1_443",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9711999893188477,
+    0.015769999474287033,
+    0.004739999771118164,
+    0.00827999971807003
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.9799
+  },
+  {
+   "image": "paraguay_1_445",
+   "patient": "paraguay_1_445",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9332000017166138,
+    0.02881000004708767,
+    0.014139999635517597,
+    0.02384999953210354
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9758
+  },
+  {
+   "image": "paraguay_1_449",
+   "patient": "paraguay_1_449",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9603700041770935,
+    0.01576000079512596,
+    0.007400000002235174,
+    0.016459999606013298
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.972
+  },
+  {
+   "image": "paraguay_1_454",
+   "patient": "paraguay_1_454",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9266899824142456,
+    0.038029998540878296,
+    0.017999999225139618,
+    0.01727999933063984
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9881
+  },
+  {
+   "image": "paraguay_1_458",
+   "patient": "paraguay_1_458",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9226899743080139,
+    0.044190000742673874,
+    0.014229999855160713,
+    0.01889999955892563
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.989
+  },
+  {
+   "image": "paraguay_1_459",
+   "patient": "paraguay_1_459",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9176700115203857,
+    0.0529399998486042,
+    0.016090000048279762,
+    0.013299999758601189
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9963
+  },
+  {
+   "image": "paraguay_1_466",
+   "patient": "paraguay_1_466",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9616900086402893,
+    0.026089999824762344,
+    0.005770000163465738,
+    0.0064500002190470695
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9948
+  },
+  {
+   "image": "paraguay_1_468",
+   "patient": "paraguay_1_468",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9540500044822693,
+    0.030050000175833702,
+    0.007420000154525042,
+    0.00848000030964613
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9957
+  },
+  {
+   "image": "paraguay_1_479",
+   "patient": "paraguay_1_479",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8736799955368042,
+    0.03866000100970268,
+    0.03162999823689461,
+    0.05601999908685684
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9823
+  },
+  {
+   "image": "paraguay_1_48",
+   "patient": "paraguay_1_48",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.980929970741272,
+    0.011850000359117985,
+    0.002319999970495701,
+    0.004889999981969595
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9931
+  },
+  {
+   "image": "paraguay_1_491",
+   "patient": "paraguay_1_491",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9088600277900696,
+    0.05031999945640564,
+    0.018540000542998314,
+    0.022280000150203705
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9626
+  },
+  {
+   "image": "paraguay_1_50",
+   "patient": "paraguay_1_50",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9679200053215027,
+    0.015540000051259995,
+    0.009499999694526196,
+    0.007040000054985285
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9962
+  },
+  {
+   "image": "paraguay_1_500",
+   "patient": "paraguay_1_500",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9536100029945374,
+    0.022949999198317528,
+    0.008750000037252903,
+    0.014689999632537365
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9937
+  },
+  {
+   "image": "paraguay_1_514",
+   "patient": "paraguay_1_514",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7766500115394592,
+    0.017829999327659607,
+    0.052319999784231186,
+    0.15320999920368195
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.1962
+  },
+  {
+   "image": "paraguay_1_516",
+   "patient": "paraguay_1_516",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9714499711990356,
+    0.014499999582767487,
+    0.006949999835342169,
+    0.0071000000461936
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9676
+  },
+  {
+   "image": "paraguay_1_520",
+   "patient": "paraguay_1_520",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.7461699843406677,
+    0.04546999931335449,
+    0.08468999713659286,
+    0.12366999685764313
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.809
+  },
+  {
+   "image": "paraguay_1_522",
+   "patient": "paraguay_1_522",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8483899831771851,
+    0.05649999901652336,
+    0.025939999148249626,
+    0.06916999816894531
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9524
+  },
+  {
+   "image": "paraguay_1_531",
+   "patient": "paraguay_1_531",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.854669988155365,
+    0.04407000169157982,
+    0.049240000545978546,
+    0.05201999843120575
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.9928
+  },
+  {
+   "image": "paraguay_1_536",
+   "patient": "paraguay_1_536",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9063400030136108,
+    0.0371600016951561,
+    0.030549999326467514,
+    0.025949999690055847
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9401
+  },
+  {
+   "image": "paraguay_1_54",
+   "patient": "paraguay_1_54",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9738699793815613,
+    0.01648000068962574,
+    0.005100000184029341,
+    0.004550000187009573
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9909
+  },
+  {
+   "image": "paraguay_1_548",
+   "patient": "paraguay_1_548",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9411600232124329,
+    0.02005000039935112,
+    0.007029999978840351,
+    0.03175999969244003
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9763
+  },
+  {
+   "image": "paraguay_1_561",
+   "patient": "paraguay_1_561",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9252099990844727,
+    0.041600000113248825,
+    0.021530000492930412,
+    0.011660000309348106
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9541
+  },
+  {
+   "image": "paraguay_1_564",
+   "patient": "paraguay_1_564",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9528899788856506,
+    0.02379000000655651,
+    0.007280000019818544,
+    0.016039999201893806
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9918
+  },
+  {
+   "image": "paraguay_1_585",
+   "patient": "paraguay_1_585",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9812800288200378,
+    0.00965999998152256,
+    0.0031999999191612005,
+    0.005859999917447567
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark"
+   ],
+   "quality_score": 0.9697
+  },
+  {
+   "image": "paraguay_1_587",
+   "patient": "paraguay_1_587",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.945330023765564,
+    0.023439999669790268,
+    0.012719999998807907,
+    0.0185100007802248
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9666
+  },
+  {
+   "image": "paraguay_1_59",
+   "patient": "paraguay_1_59",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9416199922561646,
+    0.03740999847650528,
+    0.013740000315010548,
+    0.007230000104755163
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9896
+  },
+  {
+   "image": "paraguay_1_612",
+   "patient": "paraguay_1_612",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.6017699837684631,
+    0.05452999845147133,
+    0.09939000010490417,
+    0.24431000649929047
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.149
+  },
+  {
+   "image": "paraguay_1_62",
+   "patient": "paraguay_1_62",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9606000185012817,
+    0.02517000027000904,
+    0.006279999855905771,
+    0.00795000046491623
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.987
+  },
+  {
+   "image": "paraguay_1_620",
+   "patient": "paraguay_1_620",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.95551997423172,
+    0.029400000348687172,
+    0.005760000087320805,
+    0.009320000186562538
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9921
+  },
+  {
+   "image": "paraguay_1_628",
+   "patient": "paraguay_1_628",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.8478800058364868,
+    0.055240001529455185,
+    0.029580000787973404,
+    0.06729999929666519
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.987
+  },
+  {
+   "image": "paraguay_1_629",
+   "patient": "paraguay_1_629",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9699500203132629,
+    0.020409999415278435,
+    0.003809999907389283,
+    0.005830000154674053
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9885
+  },
+  {
+   "image": "paraguay_1_631",
+   "patient": "paraguay_1_631",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.5993300080299377,
+    0.08189000189304352,
+    0.053700000047683716,
+    0.26506999135017395
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9449
+  },
+  {
+   "image": "paraguay_1_632",
+   "patient": "paraguay_1_632",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9002599716186523,
+    0.051020000129938126,
+    0.027629999443888664,
+    0.0210999995470047
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9863
+  },
+  {
+   "image": "paraguay_1_638",
+   "patient": "paraguay_1_638",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.14751000702381134,
+    0.019819999113678932,
+    0.03872000053524971,
+    0.7939500212669373
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.7554
+  },
+  {
+   "image": "paraguay_1_639",
+   "patient": "paraguay_1_639",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.20356999337673187,
+    0.01981000043451786,
+    0.02758999913930893,
+    0.7490299940109253
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.7236
+  },
+  {
+   "image": "paraguay_1_643",
+   "patient": "paraguay_1_643",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.32293999195098877,
+    0.06212000176310539,
+    0.185139998793602,
+    0.4298099875450134
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9684
+  },
+  {
+   "image": "paraguay_1_651",
+   "patient": "paraguay_1_651",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9015600085258484,
+    0.041689999401569366,
+    0.027529999613761902,
+    0.02920999936759472
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9232
+  },
+  {
+   "image": "paraguay_1_662",
+   "patient": "paraguay_1_662",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9309899806976318,
+    0.011070000007748604,
+    0.016450000926852226,
+    0.04148000106215477
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9712
+  },
+  {
+   "image": "paraguay_1_671",
+   "patient": "paraguay_1_671",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9767000079154968,
+    0.01607999950647354,
+    0.0037899999879300594,
+    0.0034199999645352364
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9936
+  },
+  {
+   "image": "paraguay_1_680",
+   "patient": "paraguay_1_680",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9651700258255005,
+    0.018470000475645065,
+    0.004240000154823065,
+    0.012120000086724758
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9872
+  },
+  {
+   "image": "paraguay_1_681",
+   "patient": "paraguay_1_681",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9663400053977966,
+    0.01638999953866005,
+    0.004819999914616346,
+    0.012439999729394913
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9909
+  },
+  {
+   "image": "paraguay_1_7",
+   "patient": "paraguay_1_7",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9329100251197815,
+    0.04253999888896942,
+    0.015449999831616879,
+    0.009100000374019146
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9911
+  },
+  {
+   "image": "paraguay_1_703",
+   "patient": "paraguay_1_703",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9593700170516968,
+    0.024529999122023582,
+    0.008679999969899654,
+    0.007420000154525042
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9789
+  },
+  {
+   "image": "paraguay_1_704",
+   "patient": "paraguay_1_704",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9708999991416931,
+    0.020109999924898148,
+    0.003710000077262521,
+    0.005289999768137932
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9945
+  },
+  {
+   "image": "paraguay_1_710",
+   "patient": "paraguay_1_710",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9711599946022034,
+    0.01795000024139881,
+    0.0047599999234080315,
+    0.006130000110715628
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9805
+  },
+  {
+   "image": "paraguay_1_76",
+   "patient": "paraguay_1_76",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9682400226593018,
+    0.018079999834299088,
+    0.005379999987781048,
+    0.008299999870359898
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9796
+  },
+  {
+   "image": "paraguay_1_78",
+   "patient": "paraguay_1_78",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9487000107765198,
+    0.03637000173330307,
+    0.005369999911636114,
+    0.009569999761879444
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9938
+  },
+  {
+   "image": "paraguay_1_83",
+   "patient": "paraguay_1_83",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.9185699820518494,
+    0.0421300008893013,
+    0.013629999943077564,
+    0.02566000074148178
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9938
+  },
+  {
+   "image": "paraguay_1_89",
+   "patient": "paraguay_1_89",
+   "grade5": 0,
+   "quality_ok": null,
+   "probs": [
+    0.958299994468689,
+    0.02508999966084957,
+    0.004749999847263098,
+    0.011859999969601631
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9958
+  },
+  {
+   "image": "paraguay_2_713",
+   "patient": "paraguay_2_713",
+   "grade5": 1,
+   "quality_ok": null,
+   "probs": [
+    0.9010599851608276,
+    0.05488000065088272,
+    0.029360000044107437,
+    0.014689999632537365
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9893
+  },
+  {
+   "image": "paraguay_3_718",
+   "patient": "paraguay_3_718",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.015650000423192978,
+    0.04836999997496605,
+    0.6093500256538391,
+    0.3266400098800659
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9881
+  },
+  {
+   "image": "paraguay_3_721",
+   "patient": "paraguay_3_721",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.006769999861717224,
+    0.01590000092983246,
+    0.5745300054550171,
+    0.4027999937534332
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9929
+  },
+  {
+   "image": "paraguay_3_728",
+   "patient": "paraguay_3_728",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.012969999574124813,
+    0.026969999074935913,
+    0.32361000776290894,
+    0.63646000623703
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9814
+  },
+  {
+   "image": "paraguay_3_756",
+   "patient": "paraguay_3_756",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.22713999450206757,
+    0.10514000058174133,
+    0.33761000633239746,
+    0.3301199972629547
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9933
+  },
+  {
+   "image": "paraguay_3_763",
+   "patient": "paraguay_3_763",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.15947000682353973,
+    0.06480000168085098,
+    0.2051600068807602,
+    0.5705699920654297
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9982
+  },
+  {
+   "image": "paraguay_3_764",
+   "patient": "paraguay_3_764",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.01924999989569187,
+    0.03971000015735626,
+    0.5281400084495544,
+    0.41290000081062317
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.993
+  },
+  {
+   "image": "paraguay_3_767",
+   "patient": "paraguay_3_767",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.03520999848842621,
+    0.1576399952173233,
+    0.6238399744033813,
+    0.18331000208854675
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9836
+  },
+  {
+   "image": "paraguay_3_778",
+   "patient": "paraguay_3_778",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.11985000222921371,
+    0.05705000087618828,
+    0.27437999844551086,
+    0.5487099885940552
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9089
+  },
+  {
+   "image": "paraguay_3_783",
+   "patient": "paraguay_3_783",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.010889999568462372,
+    0.021700000390410423,
+    0.477649986743927,
+    0.48976001143455505
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9848
+  },
+  {
+   "image": "paraguay_3_784",
+   "patient": "paraguay_3_784",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.006020000204443932,
+    0.01858999952673912,
+    0.19023999571800232,
+    0.7851600050926208
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9684
+  },
+  {
+   "image": "paraguay_3_793",
+   "patient": "paraguay_3_793",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.03596000000834465,
+    0.027620000764727592,
+    0.18312999606132507,
+    0.7532899975776672
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9364
+  },
+  {
+   "image": "paraguay_3_812",
+   "patient": "paraguay_3_812",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.0213600005954504,
+    0.05347999930381775,
+    0.6434000134468079,
+    0.28176000714302063
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9917
+  },
+  {
+   "image": "paraguay_3_813",
+   "patient": "paraguay_3_813",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.037870001047849655,
+    0.035110000520944595,
+    0.28665000200271606,
+    0.6403700113296509
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9836
+  },
+  {
+   "image": "paraguay_3_814",
+   "patient": "paraguay_3_814",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.14751000702381134,
+    0.09138999879360199,
+    0.37525999546051025,
+    0.3858399987220764
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark"
+   ],
+   "quality_score": 0.9786
+  },
+  {
+   "image": "paraguay_3_826",
+   "patient": "paraguay_3_826",
+   "grade5": 2,
+   "quality_ok": null,
+   "probs": [
+    0.007280000019818544,
+    0.05990999937057495,
+    0.8931499719619751,
+    0.039659999310970306
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9976
+  },
+  {
+   "image": "paraguay_4_1000",
+   "patient": "paraguay_4_1000",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.053050000220537186,
+    0.015949999913573265,
+    0.032419998198747635,
+    0.898580014705658
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9382
+  },
+  {
+   "image": "paraguay_4_1005",
+   "patient": "paraguay_4_1005",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0021899999119341373,
+    0.0047599999234080315,
+    0.011710000224411488,
+    0.9813500046730042
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8198
+  },
+  {
+   "image": "paraguay_4_1032",
+   "patient": "paraguay_4_1032",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.008209999650716782,
+    0.007139999885112047,
+    0.012559999711811543,
+    0.9720900058746338
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9735
+  },
+  {
+   "image": "paraguay_4_828",
+   "patient": "paraguay_4_828",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.1141899973154068,
+    0.052480001002550125,
+    0.4326300024986267,
+    0.40070000290870667
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.8937
+  },
+  {
+   "image": "paraguay_4_829",
+   "patient": "paraguay_4_829",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.034860000014305115,
+    0.03175999969244003,
+    0.3612000048160553,
+    0.5721799731254578
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9056
+  },
+  {
+   "image": "paraguay_4_840",
+   "patient": "paraguay_4_840",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002369999885559082,
+    0.0062699997797608376,
+    0.030300000682473183,
+    0.9610599875450134
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9611
+  },
+  {
+   "image": "paraguay_4_848",
+   "patient": "paraguay_4_848",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.030820000916719437,
+    0.008589999750256538,
+    0.01800999976694584,
+    0.9425899982452393
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9085
+  },
+  {
+   "image": "paraguay_4_851",
+   "patient": "paraguay_4_851",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.03232000023126602,
+    0.016529999673366547,
+    0.04473999887704849,
+    0.9064000248908997
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9206
+  },
+  {
+   "image": "paraguay_4_853",
+   "patient": "paraguay_4_853",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.004240000154823065,
+    0.007329999934881926,
+    0.010940000414848328,
+    0.9774900078773499
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9226
+  },
+  {
+   "image": "paraguay_4_854",
+   "patient": "paraguay_4_854",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0018400000408291817,
+    0.006049999967217445,
+    0.016720000654459,
+    0.9753999710083008
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9822
+  },
+  {
+   "image": "paraguay_4_856",
+   "patient": "paraguay_4_856",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.009429999627172947,
+    0.012009999714791775,
+    0.03920000046491623,
+    0.9393600225448608
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9604
+  },
+  {
+   "image": "paraguay_4_859",
+   "patient": "paraguay_4_859",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0015999999595806003,
+    0.009139999747276306,
+    0.02751000039279461,
+    0.9617499709129333
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9595
+  },
+  {
+   "image": "paraguay_4_866",
+   "patient": "paraguay_4_866",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.011760000139474869,
+    0.018780000507831573,
+    0.12048999965190887,
+    0.8489699959754944
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9763
+  },
+  {
+   "image": "paraguay_4_873",
+   "patient": "paraguay_4_873",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.004889999981969595,
+    0.019600000232458115,
+    0.13008999824523926,
+    0.8454200029373169
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9823
+  },
+  {
+   "image": "paraguay_4_876",
+   "patient": "paraguay_4_876",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003379999892786145,
+    0.005690000019967556,
+    0.05657000094652176,
+    0.9343600273132324
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9707
+  },
+  {
+   "image": "paraguay_4_877",
+   "patient": "paraguay_4_877",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.009349999949336052,
+    0.02435999922454357,
+    0.16746999323368073,
+    0.798829972743988
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9782
+  },
+  {
+   "image": "paraguay_4_886",
+   "patient": "paraguay_4_886",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.004100000020116568,
+    0.03303999826312065,
+    0.19666999578475952,
+    0.7661899924278259
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.956
+  },
+  {
+   "image": "paraguay_4_888",
+   "patient": "paraguay_4_888",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.00430000014603138,
+    0.017729999497532845,
+    0.07298000156879425,
+    0.9049999713897705
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8987
+  },
+  {
+   "image": "paraguay_4_889",
+   "patient": "paraguay_4_889",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.004900000058114529,
+    0.01370999962091446,
+    0.16629000008106232,
+    0.8151000142097473
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9656
+  },
+  {
+   "image": "paraguay_4_891",
+   "patient": "paraguay_4_891",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.004939999897032976,
+    0.008200000040233135,
+    0.026850000023841858,
+    0.9600099921226501
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9807
+  },
+  {
+   "image": "paraguay_4_892",
+   "patient": "paraguay_4_892",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0027799999807029963,
+    0.031050000339746475,
+    0.10802000015974045,
+    0.8581500053405762
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9693
+  },
+  {
+   "image": "paraguay_4_908",
+   "patient": "paraguay_4_908",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.010739999823272228,
+    0.013450000435113907,
+    0.012240000069141388,
+    0.9635599851608276
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9877
+  },
+  {
+   "image": "paraguay_4_909",
+   "patient": "paraguay_4_909",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.026669999584555626,
+    0.03547000139951706,
+    0.1014299988746643,
+    0.8364400267601013
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9766
+  },
+  {
+   "image": "paraguay_4_912",
+   "patient": "paraguay_4_912",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.00865000020712614,
+    0.007430000230669975,
+    0.0069599999114871025,
+    0.9769700169563293
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8873
+  },
+  {
+   "image": "paraguay_4_923",
+   "patient": "paraguay_4_923",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003650000086054206,
+    0.03034999966621399,
+    0.10374999791383743,
+    0.8622599840164185
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9714
+  },
+  {
+   "image": "paraguay_4_927",
+   "patient": "paraguay_4_927",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.008489999920129776,
+    0.015300000086426735,
+    0.20239000022411346,
+    0.773829996585846
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9952
+  },
+  {
+   "image": "paraguay_4_929",
+   "patient": "paraguay_4_929",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.011970000341534615,
+    0.00610999995842576,
+    0.019339999184012413,
+    0.9625800251960754
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9562
+  },
+  {
+   "image": "paraguay_4_931",
+   "patient": "paraguay_4_931",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.5734099745750427,
+    0.02402999997138977,
+    0.01607000082731247,
+    0.3865000009536743
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.804
+  },
+  {
+   "image": "paraguay_4_934",
+   "patient": "paraguay_4_934",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.01257999986410141,
+    0.03353999927639961,
+    0.16798000037670135,
+    0.7859100103378296
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9882
+  },
+  {
+   "image": "paraguay_4_936",
+   "patient": "paraguay_4_936",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.004170000087469816,
+    0.012230000458657742,
+    0.15956999361515045,
+    0.8240299820899963
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9858
+  },
+  {
+   "image": "paraguay_4_939",
+   "patient": "paraguay_4_939",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0024999999441206455,
+    0.006440000142902136,
+    0.0515500009059906,
+    0.9395099878311157
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9757
+  },
+  {
+   "image": "paraguay_4_940",
+   "patient": "paraguay_4_940",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.00395999988541007,
+    0.0067900000140070915,
+    0.03262000158429146,
+    0.9566299915313721
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9671
+  },
+  {
+   "image": "paraguay_4_943",
+   "patient": "paraguay_4_943",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003980000037699938,
+    0.012249999679625034,
+    0.07559999823570251,
+    0.9081699848175049
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9677
+  },
+  {
+   "image": "paraguay_4_946",
+   "patient": "paraguay_4_946",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0017399999778717756,
+    0.004579999949783087,
+    0.0059899999760091305,
+    0.9876899719238281
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9714
+  },
+  {
+   "image": "paraguay_4_950",
+   "patient": "paraguay_4_950",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002940000034868717,
+    0.008779999800026417,
+    0.17736999690532684,
+    0.8109099864959717
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8941
+  },
+  {
+   "image": "paraguay_4_953",
+   "patient": "paraguay_4_953",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0031999999191612005,
+    0.010089999996125698,
+    0.0624300017952919,
+    0.92426997423172
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9699
+  },
+  {
+   "image": "paraguay_4_980",
+   "patient": "paraguay_4_980",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.034380000084638596,
+    0.012640000320971012,
+    0.06859000027179718,
+    0.8843899965286255
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8809
+  },
+  {
+   "image": "paraguay_4_986",
+   "patient": "paraguay_4_986",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0003600000054575503,
+    0.0023399998899549246,
+    0.022019999101758003,
+    0.9752799868583679
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.781
+  },
+  {
+   "image": "paraguay_4_988",
+   "patient": "paraguay_4_988",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.08073999732732773,
+    0.015279999934136868,
+    0.0700099989771843,
+    0.8339599967002869
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.4302
+  },
+  {
+   "image": "paraguay_4_989",
+   "patient": "paraguay_4_989",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.015329999849200249,
+    0.07209999859333038,
+    0.18398000299930573,
+    0.728600025177002
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7362
+  },
+  {
+   "image": "paraguay_4_991",
+   "patient": "paraguay_4_991",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.005189999938011169,
+    0.036159999668598175,
+    0.1490200012922287,
+    0.8096299767494202
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9276
+  },
+  {
+   "image": "paraguay_5_1040",
+   "patient": "paraguay_5_1040",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016499999910593033,
+    0.006500000134110451,
+    0.024140000343322754,
+    0.967710018157959
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9629
+  },
+  {
+   "image": "paraguay_5_1043",
+   "patient": "paraguay_5_1043",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.00203000009059906,
+    0.006779999937862158,
+    0.02944999933242798,
+    0.9617499709129333
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8804
+  },
+  {
+   "image": "paraguay_5_1045",
+   "patient": "paraguay_5_1045",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0018599999602884054,
+    0.003289999905973673,
+    0.022369999438524246,
+    0.9724799990653992
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9873
+  },
+  {
+   "image": "paraguay_5_1049",
+   "patient": "paraguay_5_1049",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0035099999513477087,
+    0.0062500000931322575,
+    0.025599999353289604,
+    0.9646400213241577
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9724
+  },
+  {
+   "image": "paraguay_5_1053",
+   "patient": "paraguay_5_1053",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0017800000496208668,
+    0.004139999859035015,
+    0.004339999984949827,
+    0.9897400140762329
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9829
+  },
+  {
+   "image": "paraguay_5_1068",
+   "patient": "paraguay_5_1068",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.004769999999552965,
+    0.00800000037997961,
+    0.12389999628067017,
+    0.8633300065994263
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9804
+  },
+  {
+   "image": "paraguay_5_1075",
+   "patient": "paraguay_5_1075",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.005100000184029341,
+    0.006289999932050705,
+    0.06401000171899796,
+    0.9246000051498413
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9326
+  },
+  {
+   "image": "paraguay_5_1086",
+   "patient": "paraguay_5_1086",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.003640000009909272,
+    0.006940000224858522,
+    0.07509999722242355,
+    0.914330005645752
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9752
+  },
+  {
+   "image": "paraguay_5_1094",
+   "patient": "paraguay_5_1094",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.007259999867528677,
+    0.0193099994212389,
+    0.2296299934387207,
+    0.7437899708747864
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9961
+  },
+  {
+   "image": "paraguay_5_1095",
+   "patient": "paraguay_5_1095",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.005859999917447567,
+    0.02425999939441681,
+    0.5515699982643127,
+    0.4183099865913391
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9958
+  },
+  {
+   "image": "paraguay_5_1098",
+   "patient": "paraguay_5_1098",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0019600000232458115,
+    0.009510000236332417,
+    0.10749000310897827,
+    0.8810399770736694
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9884
+  },
+  {
+   "image": "paraguay_5_1110",
+   "patient": "paraguay_5_1110",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0015200000489130616,
+    0.00698000006377697,
+    0.07009000331163406,
+    0.9214000105857849
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7331
+  },
+  {
+   "image": "paraguay_5_1111",
+   "patient": "paraguay_5_1111",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.002259999979287386,
+    0.004259999841451645,
+    0.01779000088572502,
+    0.9756900072097778
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8598
+  },
+  {
+   "image": "paraguay_5_1114",
+   "patient": "paraguay_5_1114",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001979999942705035,
+    0.005950000137090683,
+    0.04309999942779541,
+    0.94896000623703
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.962
+  },
+  {
+   "image": "paraguay_5_1120",
+   "patient": "paraguay_5_1120",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0012700000079348683,
+    0.0047900001518428326,
+    0.03290000185370445,
+    0.9610300064086914
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.97
+  },
+  {
+   "image": "paraguay_5_1121",
+   "patient": "paraguay_5_1121",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0031500000040978193,
+    0.004579999949783087,
+    0.01889999955892563,
+    0.9733800292015076
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8577
+  },
+  {
+   "image": "paraguay_5_1129",
+   "patient": "paraguay_5_1129",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.005539999809116125,
+    0.009080000221729279,
+    0.23758000135421753,
+    0.7478100061416626
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9686
+  },
+  {
+   "image": "paraguay_5_1131",
+   "patient": "paraguay_5_1131",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0016199999954551458,
+    0.007269999943673611,
+    0.07727999985218048,
+    0.9138399958610535
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9132
+  },
+  {
+   "image": "paraguay_5_1133",
+   "patient": "paraguay_5_1133",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0023499999660998583,
+    0.008990000002086163,
+    0.10532999783754349,
+    0.8833299875259399
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8754
+  },
+  {
+   "image": "paraguay_5_1147",
+   "patient": "paraguay_5_1147",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0011899999808520079,
+    0.005669999867677689,
+    0.0609700009226799,
+    0.9321699738502502
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7307
+  },
+  {
+   "image": "paraguay_5_1148",
+   "patient": "paraguay_5_1148",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0010999999940395355,
+    0.004139999859035015,
+    0.034370001405477524,
+    0.9603899717330933
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7099
+  },
+  {
+   "image": "paraguay_5_1155",
+   "patient": "paraguay_5_1155",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0014199999859556556,
+    0.007499999832361937,
+    0.029600000008940697,
+    0.9614800214767456
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9435
+  },
+  {
+   "image": "paraguay_5_1159",
+   "patient": "paraguay_5_1159",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0026100000832229853,
+    0.014779999852180481,
+    0.2932699918746948,
+    0.6893399953842163
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9796
+  },
+  {
+   "image": "paraguay_5_1167",
+   "patient": "paraguay_5_1167",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.019109999760985374,
+    0.01996999979019165,
+    0.041450001299381256,
+    0.9194599986076355
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.971
+  },
+  {
+   "image": "paraguay_5_1170",
+   "patient": "paraguay_5_1170",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.001449999981559813,
+    0.01169000007212162,
+    0.17569999396800995,
+    0.8111699819564819
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9359
+  },
+  {
+   "image": "paraguay_5_1172",
+   "patient": "paraguay_5_1172",
+   "grade5": 3,
+   "quality_ok": null,
+   "probs": [
+    0.0015399999683722854,
+    0.008910000324249268,
+    0.21945999562740326,
+    0.7700999975204468
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.841
+  },
+  {
+   "image": "paraguay_6_1185",
+   "patient": "paraguay_6_1185",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0029899999499320984,
+    0.0030499999411404133,
+    0.011029999703168869,
+    0.9829300045967102
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9835
+  },
+  {
+   "image": "paraguay_6_1196",
+   "patient": "paraguay_6_1196",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.010049999691545963,
+    0.022269999608397484,
+    0.2547000050544739,
+    0.7129700183868408
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9929
+  },
+  {
+   "image": "paraguay_6_1202",
+   "patient": "paraguay_6_1202",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002300000051036477,
+    0.005260000005364418,
+    0.010490000247955322,
+    0.9819499850273132
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8941
+  },
+  {
+   "image": "paraguay_6_1203",
+   "patient": "paraguay_6_1203",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0026599999982863665,
+    0.005309999920427799,
+    0.016699999570846558,
+    0.9753400087356567
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9276
+  },
+  {
+   "image": "paraguay_6_1204",
+   "patient": "paraguay_6_1204",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0017900000093504786,
+    0.0038300000596791506,
+    0.02222999930381775,
+    0.9721400141716003
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.8052
+  },
+  {
+   "image": "paraguay_6_1221",
+   "patient": "paraguay_6_1221",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.015329999849200249,
+    0.004220000002533197,
+    0.001930000027641654,
+    0.9785199761390686
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9816
+  },
+  {
+   "image": "paraguay_6_1223",
+   "patient": "paraguay_6_1223",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.04072999954223633,
+    0.009859999641776085,
+    0.005319999996572733,
+    0.9440900087356567
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.988
+  },
+  {
+   "image": "paraguay_6_1228",
+   "patient": "paraguay_6_1228",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.012980000115931034,
+    0.025830000638961792,
+    0.02906000055372715,
+    0.932129979133606
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9814
+  },
+  {
+   "image": "paraguay_6_1230",
+   "patient": "paraguay_6_1230",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.003169999923557043,
+    0.011049999855458736,
+    0.04470999911427498,
+    0.941070020198822
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7749
+  },
+  {
+   "image": "paraguay_6_1231",
+   "patient": "paraguay_6_1231",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.004480000119656324,
+    0.009510000236332417,
+    0.02150999940931797,
+    0.9644899964332581
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7687
+  },
+  {
+   "image": "paraguay_6_1232",
+   "patient": "paraguay_6_1232",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.05257999897003174,
+    0.04701000079512596,
+    0.6748700141906738,
+    0.22553999722003937
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.2394
+  },
+  {
+   "image": "paraguay_6_1237",
+   "patient": "paraguay_6_1237",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0026199999265372753,
+    0.011210000142455101,
+    0.02831999957561493,
+    0.9578499794006348
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9684
+  },
+  {
+   "image": "paraguay_6_1256",
+   "patient": "paraguay_6_1256",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002589999930933118,
+    0.005100000184029341,
+    0.03976000100374222,
+    0.9525399804115295
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "blur"
+   ],
+   "quality_score": 0.8413
+  },
+  {
+   "image": "paraguay_6_1258",
+   "patient": "paraguay_6_1258",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.005919999908655882,
+    0.014650000259280205,
+    0.046459998935461044,
+    0.9329800009727478
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus"
+   ],
+   "quality_score": 0.9428
+  },
+  {
+   "image": "paraguay_6_1266",
+   "patient": "paraguay_6_1266",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.00033000000985339284,
+    0.004000000189989805,
+    0.007420000154525042,
+    0.9882500171661377
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9479
+  },
+  {
+   "image": "paraguay_6_1272",
+   "patient": "paraguay_6_1272",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0035800000187009573,
+    0.006599999964237213,
+    0.03322000056505203,
+    0.95660001039505
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.7208
+  },
+  {
+   "image": "paraguay_6_1279",
+   "patient": "paraguay_6_1279",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001180000021122396,
+    0.0036700000055134296,
+    0.0045900000259280205,
+    0.9905499815940857
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9947
+  },
+  {
+   "image": "paraguay_6_1284",
+   "patient": "paraguay_6_1284",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.011909999884665012,
+    0.008589999750256538,
+    0.007960000075399876,
+    0.9715499877929688
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9649
+  },
+  {
+   "image": "paraguay_6_1285",
+   "patient": "paraguay_6_1285",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.015690000727772713,
+    0.008460000157356262,
+    0.013629999943077564,
+    0.9622200131416321
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9377
+  },
+  {
+   "image": "paraguay_7_1302",
+   "patient": "paraguay_7_1302",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0005200000014156103,
+    0.002859999891370535,
+    0.011669999919831753,
+    0.9849500060081482
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9739
+  },
+  {
+   "image": "paraguay_7_1305",
+   "patient": "paraguay_7_1305",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.00203999993391335,
+    0.006649999879300594,
+    0.0018700000364333391,
+    0.9894300103187561
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9963
+  },
+  {
+   "image": "paraguay_7_1307",
+   "patient": "paraguay_7_1307",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002099999925121665,
+    0.009759999811649323,
+    0.001820000004954636,
+    0.9863200187683105
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.997
+  },
+  {
+   "image": "paraguay_7_1312",
+   "patient": "paraguay_7_1312",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001339999958872795,
+    0.004399999976158142,
+    0.0032099999953061342,
+    0.9910500049591064
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9885
+  },
+  {
+   "image": "paraguay_7_1324",
+   "patient": "paraguay_7_1324",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0019199999514967203,
+    0.009050000458955765,
+    0.004189999774098396,
+    0.9848300218582153
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.997
+  },
+  {
+   "image": "paraguay_7_1325",
+   "patient": "paraguay_7_1325",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.000750000006519258,
+    0.00394000019878149,
+    0.009239999577403069,
+    0.9860600233078003
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9891
+  },
+  {
+   "image": "paraguay_7_1330",
+   "patient": "paraguay_7_1330",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.3628000020980835,
+    0.01962999999523163,
+    0.06094999983906746,
+    0.55663001537323
+   ],
+   "gradable": false,
+   "issues": [
+    "low_quality"
+   ],
+   "quality_score": 0.107
+  },
+  {
+   "image": "paraguay_7_1331",
+   "patient": "paraguay_7_1331",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.000910000002477318,
+    0.005499999970197678,
+    0.0018700000364333391,
+    0.9917200207710266
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9947
+  },
+  {
+   "image": "paraguay_7_1333",
+   "patient": "paraguay_7_1333",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.001979999942705035,
+    0.003530000103637576,
+    0.02160000056028366,
+    0.9728900194168091
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.8696
+  },
+  {
+   "image": "paraguay_7_1339",
+   "patient": "paraguay_7_1339",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0032099999953061342,
+    0.0016700000269338489,
+    0.0010999999940395355,
+    0.9940299987792969
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9458
+  },
+  {
+   "image": "paraguay_7_1343",
+   "patient": "paraguay_7_1343",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.004189999774098396,
+    0.006750000175088644,
+    0.008790000341832638,
+    0.9802799820899963
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9567
+  },
+  {
+   "image": "paraguay_7_1344",
+   "patient": "paraguay_7_1344",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0014799999771639705,
+    0.007309999782592058,
+    0.0007999999797903001,
+    0.9904199838638306
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9826
+  },
+  {
+   "image": "paraguay_7_1348",
+   "patient": "paraguay_7_1348",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.14624999463558197,
+    0.020309999585151672,
+    0.08951999992132187,
+    0.7439200282096863
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.4527
+  },
+  {
+   "image": "paraguay_7_1349",
+   "patient": "paraguay_7_1349",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0019199999514967203,
+    0.002749999985098839,
+    0.0014900000533089042,
+    0.9938399791717529
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9806
+  },
+  {
+   "image": "paraguay_7_1356",
+   "patient": "paraguay_7_1356",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0003699999942909926,
+    0.0015800000401213765,
+    0.000699999975040555,
+    0.9973599910736084
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "blur"
+   ],
+   "quality_score": 0.9695
+  },
+  {
+   "image": "paraguay_7_1359",
+   "patient": "paraguay_7_1359",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.020919999107718468,
+    0.003530000103637576,
+    0.005710000172257423,
+    0.9698299765586853
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.087
+  },
+  {
+   "image": "paraguay_7_1369",
+   "patient": "paraguay_7_1369",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.010660000145435333,
+    0.003640000009909272,
+    0.01217000000178814,
+    0.9735400080680847
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.5799
+  },
+  {
+   "image": "paraguay_7_1381",
+   "patient": "paraguay_7_1381",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.007230000104755163,
+    0.0027099999133497477,
+    0.004370000213384628,
+    0.9856899976730347
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.392
+  },
+  {
+   "image": "paraguay_7_1398",
+   "patient": "paraguay_7_1398",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0014400000218302011,
+    0.004430000204592943,
+    0.0014199999859556556,
+    0.9927200078964233
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9606
+  },
+  {
+   "image": "paraguay_7_1400",
+   "patient": "paraguay_7_1400",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.003289999905973673,
+    0.005779999773949385,
+    0.011020000092685223,
+    0.9799100160598755
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.9416
+  },
+  {
+   "image": "paraguay_7_1403",
+   "patient": "paraguay_7_1403",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0025100000202655792,
+    0.00343000004068017,
+    0.007939999923110008,
+    0.9861299991607666
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.6875
+  },
+  {
+   "image": "paraguay_7_1415",
+   "patient": "paraguay_7_1415",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0005300000193528831,
+    0.005530000198632479,
+    0.001290000043809414,
+    0.9926499724388123
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9977
+  },
+  {
+   "image": "paraguay_7_1417",
+   "patient": "paraguay_7_1417",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0010600000387057662,
+    0.007400000002235174,
+    0.0032599999103695154,
+    0.9882799983024597
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9985
+  },
+  {
+   "image": "paraguay_7_1419",
+   "patient": "paraguay_7_1419",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0007399999885819852,
+    0.004989999812096357,
+    0.001610000035725534,
+    0.9926599860191345
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.998
+  },
+  {
+   "image": "paraguay_7_1421",
+   "patient": "paraguay_7_1421",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002570000011473894,
+    0.002570000011473894,
+    0.004939999897032976,
+    0.9899100065231323
+   ],
+   "gradable": false,
+   "issues": [
+    "not_fundus",
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.6306
+  },
+  {
+   "image": "paraguay_7_1432",
+   "patient": "paraguay_7_1432",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.002050000010058284,
+    0.011859999969601631,
+    0.0027099999133497477,
+    0.9833700060844421
+   ],
+   "gradable": true,
+   "issues": [],
+   "quality_score": 0.9904
+  },
+  {
+   "image": "paraguay_7_1434",
+   "patient": "paraguay_7_1434",
+   "grade5": 4,
+   "quality_ok": null,
+   "probs": [
+    0.0037799999117851257,
+    0.0020800000056624413,
+    0.005470000207424164,
+    0.9886599779129028
+   ],
+   "gradable": false,
+   "issues": [
+    "too_dark",
+    "blur"
+   ],
+   "quality_score": 0.3407
+  }
+ ]
+}

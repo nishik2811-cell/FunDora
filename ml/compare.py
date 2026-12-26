@@ -3,6 +3,9 @@ external_eval.py reports on the same images. For external reports each model is 
 
 Usage: python ml/compare.py reports/finetune_A.json reports/finetune_B.json   (reports B minus A)
        python ml/compare.py reports/external_X.json reports/external_X_<version>.json [cut-off A] [cut-off B]
+       python ml/compare.py severe A1.json[,A2.json] B1.json[,B2.json]  [the same for the next dataset ...]
+Severe-vs-moderate AUC (severe or proliferative against moderate photos, by p(severe)) for each dataset and as the plain average
+over datasets, patients resampled within each dataset. Splits of one dataset are joined with commas.
 A path may also be "one.json+two.json": the plain average of two models, which is what serving both ensembles together gives.
 """
 import csv
@@ -99,5 +102,33 @@ def external(a_path, b_path, thr_a=None, thr_b=None, n_boot=2000):
             print(f"  {name} at {t:.2f}, {what} ({m.sum()}): sensitivity {flag[m & y].mean():.3f}, specificity {(~flag[m & ~y]).mean():.3f}")
 
 
+def severe(*paths, n_boot=2000):
+    rng, diffs, means = np.random.default_rng(0), [], []
+    verdict = lambda d: (lambda lo, hi: f"95% CI of B-A [{lo:+.3f}, {hi:+.3f}]  " + (  # noqa: E731
+        "B better" if lo > 0 else "B worse" if hi < 0 else "no significant difference"))(*np.percentile(d, [2.5, 97.5]))
+    for a_paths, b_paths in zip(paths[::2], paths[1::2], strict=True):
+        ra, rb = ([{**r, "patient": (i, r["patient"])} for i, p in enumerate(ps.split(",")) for r in load(p)["per_image"]
+                   if r["grade5"] >= 2] for ps in (a_paths, b_paths))
+        if [(r["image"], r["grade5"]) for r in ra] != [(r["image"], r["grade5"]) for r in rb]:
+            raise SystemExit("the two reports are not on the same images")
+        y = np.array([r["grade5"] >= 3 for r in ra])
+        a, b = (np.array([r["probs"][3] for r in rs]) for rs in (ra, rb))
+        by = {}
+        for i, r in enumerate(ra):
+            by.setdefault(r["patient"], []).append(i)
+        groups, d = [np.array(g) for g in by.values()], []
+        while len(d) < n_boot:
+            s = np.concatenate([groups[j] for j in rng.integers(0, len(groups), len(groups))])
+            if 0 < y[s].sum() < len(s):
+                d.append(roc_auc_score(y[s], b[s]) - roc_auc_score(y[s], a[s]))
+        diffs.append(d)
+        means.append((roc_auc_score(y, a), roc_auc_score(y, b)))
+        print(f"  {Path(a_paths.split(',')[0]).stem[:40]:40s} {y.sum()} severe, {(~y).sum()} moderate: A {means[-1][0]:.3f}  B {means[-1][1]:.3f}  {verdict(d)}")
+    a, b = np.mean(means, 0)
+    print(f"  {'average of the datasets':40s} A {a:.3f}  B {b:.3f}  {verdict(np.mean(diffs, 0))}")
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "severe":
+        sys.exit(severe(*sys.argv[2:]))
     (external if "external_" in Path(sys.argv[1]).name else main)(*sys.argv[1:])

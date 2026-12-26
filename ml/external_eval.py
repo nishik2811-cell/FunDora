@@ -98,6 +98,9 @@ DDR_LEVEL = {"No DR": 0, "Mild NPDR": 1, "Moderate NPDR": 2, "Severe NPDR": 3, "
 TEST_SETS = {  # source prefix in labels.csv: (report name, description, what quality_ok means)
     "OIA-DDR/test": ("ddr_test", "OIA-DDR official test split (CC BY-NC-SA 4.0)", "DDR class 5 (ungradable)"),
     "IDRiD/": ("idrid", "IDRiD disease grading, both parts (CC BY 4.0)", None),
+    "Asuncion/": ("paraguay_cal", "Asunción hospital, part kept for choosing the severe cut-off (CC BY 4.0); not a test", None),
+    "APTOS2019": ("aptos_cal", "APTOS 2019, tenth kept for choosing the severe cut-off; not a test", None),
+    "OIA-DDR/": ("ddr_train_cal", "OIA-DDR train/valid, tenth kept for choosing the severe cut-off (CC BY-NC-SA 4.0); not a test", "DDR class 5 (ungradable)"),
     "Messidor-2": ("messidor2", "Messidor-2, adjudicated grades (research and education only)", "Messidor-2 adjudicated as ungradable"),
 }
 
@@ -106,8 +109,8 @@ def load_labels(root: Path):
     """A test-only dataset written by fetch_ddr.py or fetch_open.py. Ungradable images only test the quality gate."""
     rows = list(csv.DictReader(open(root / "labels.csv")))
     kind = next((v for k, v in TEST_SETS.items() if all(r["source"].startswith(k) for r in rows)), None)
-    if kind is None:
-        raise SystemExit(f"{root} is not a test-only dataset")
+    if kind is None or (kind[0].endswith("_cal") and root.name != kind[0]):
+        raise SystemExit(f"{root} is not a test-only or set-aside dataset")
     return kind, [{"image": r["id"], "path": root / "images" / r["file"], "patient": r.get("patient") or r["id"],
                    "grade5": DDR_LEVEL[r["dr_category"]],
                    "quality_ok": int(r["dr_category"] != "Ungradable") if kind[2] else None} for r in rows]
